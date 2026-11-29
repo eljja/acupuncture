@@ -1,0 +1,92 @@
+{
+  "body_front": {
+    "image": "assets/body_front.jpg",
+    "aspect_ratio": 0.558,
+    "center_x": 0.50,
+    "center_y": 0.50,
+    "scale_x": 1.00,
+    "scale_y": 0.95,
+    "offset_x": 0.00,
+    "offset_y": -0.005
+  },
+  "body_back": {
+    "image": "assets/body_back.jpg",
+    "aspect_ratio": 0.558,
+    "center_x": 0.50,
+    "center_y": 0.50,
+    "scale_x": 1.00,
+    "scale_y": 0.96,
+    "offset_x": 0.00,
+    "offset_y": -0.005
+  },
+  "hand_palm": {
+    "image": "assets/hand_palm.jpg",
+    "aspect_ratio": 0.747,
+    "center_x": 0.50,
+    "center_y": 0.45,
+    "scale_x": 0.81,
+    "scale_y": 0.94,
+    "offset_x": 0.005,
+    "offset_y": 0.028
+  },
+  "hand_dorsum": {
+    "image": "assets/hand_dorsum.jpg",
+    "aspect_ratio": 0.747,
+    "center_x": 0.50,
+    "center_y": 0.45,
+    "scale_x": 0.82,
+    "scale_y": 0.94,
+    "offset_x": -0.005,
+    "offset_y": 0.028
+  },
+  "foot_sole": {
+    "image": "assets/foot_sole.jpg",
+    "aspect_ratio": 0.671,
+    "center_x": 0.50,
+    "center_y": 0.50,
+    "scale_x": 0.84,
+    "scale_y": 0.91,
+    "offset_x": 0.005,
+    "offset_y": 0.038
+  },
+  "foot_dorsum": {
+    "image": "assets/foot_dorsum.jpg",
+    "aspect_ratio": 0.671,
+    "center_x": 0.50,
+    "center_y": 0.50,
+    "scale_x": 0.80,
+    "scale_y": 0.93,
+    "offset_x": 0.005,
+    "offset_y": 0.03
+  },
+  "head_face": {
+    "image": "assets/head_face.jpg",
+    "aspect_ratio": 0.747,
+    "center_x": 0.50,
+    "center_y": 0.42,
+    "scale_x": 0.95,
+    "scale_y": 0.88,
+    "offset_x": 0.00,
+    "offset_y": -0.055
+  },
+  "ear_lateral": {
+    "image": "assets/ear_lateral.jpg",
+    "aspect_ratio": 0.671,
+    "center_x": 0.50,
+    "center_y": 0.50,
+    "scale_x": 0.94,
+    "scale_y": 0.94,
+    "offset_x": 0.05,
+    "offset_y": -0.015
+  },
+  "body_organs": {
+    "image": "assets/body_organs.jpg",
+    "aspect_ratio": 0.558,
+    "center_x": 0.50,
+    "center_y": 0.50,
+    "scale_x": 1.00,
+    "scale_y": 1.00,
+    "offset_x": 0.00,
+    "offset_y": 0.00
+  }
+}

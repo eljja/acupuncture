@@ -1,0 +1,1815 @@
+[
+  {
+    "source_code": "CV12",
+    "target_code": "KHT-A12",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "위장",
+    "note": "전신 중완혈 ↔ 수지침 A12 (손바닥 정중앙 위장 상응점)"
+  },
+  {
+    "source_code": "CV12",
+    "target_code": "FR-STOMACH",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "위장",
+    "note": "전신 중완혈 ↔ 발바닥 위 반사구"
+  },
+  {
+    "source_code": "KHT-A12",
+    "target_code": "FR-STOMACH",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "위장",
+    "note": "수지침 A12 ↔ 발바닥 위 반사구 (손·발 동시 소화기 케어)"
+  },
+  {
+    "source_code": "CV4",
+    "target_code": "KHT-A4",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "하복부·생식기",
+    "note": "전신 관원혈 ↔ 수지침 A4"
+  },
+  {
+    "source_code": "CV4",
+    "target_code": "FR-REPRODUCTIVE",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "골반·생식선",
+    "note": "전신 관원혈 ↔ 발뒤꿈치 생식선·골반 반사구"
+  },
+  {
+    "source_code": "CV6",
+    "target_code": "KHT-A6",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "하복부·단전",
+    "note": "전신 기해혈 ↔ 수지침 A6"
+  },
+  {
+    "source_code": "CV17",
+    "target_code": "KHT-A18",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "가슴·심포",
+    "note": "전신 단중혈 ↔ 수지침 A18"
+  },
+  {
+    "source_code": "CV17",
+    "target_code": "FR-SOLAR-PLEXUS",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "자율신경·흉복부",
+    "note": "전신 단중혈 ↔ 발바닥 태양신경총 반사구"
+  },
+  {
+    "source_code": "GV20",
+    "target_code": "KHT-A33",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "정수리·대뇌",
+    "note": "전신 백회혈 ↔ 수지침 A33 (중지 끝)"
+  },
+  {
+    "source_code": "GV20",
+    "target_code": "KHT-B27",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "정수리·대뇌",
+    "note": "전신 백회혈 ↔ 수지침 B27 (독기맥 종점)"
+  },
+  {
+    "source_code": "GV20",
+    "target_code": "FR-BRAIN",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "대뇌·두부",
+    "note": "전신 백회혈 ↔ 엄지발가락 대뇌 반사구"
+  },
+  {
+    "source_code": "EX-HN3",
+    "target_code": "KHT-A30",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "이마·전두부",
+    "note": "전신 인당혈 ↔ 수지침 A30"
+  },
+  {
+    "source_code": "EX-HN5",
+    "target_code": "KHT-M3",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "관자놀이·측두부",
+    "note": "전신 태양혈 ↔ 수지침 M3"
+  },
+  {
+    "source_code": "LI4",
+    "target_code": "KHT-D3",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "대장·두면부",
+    "note": "전신 합곡혈 ↔ 수지침 D3"
+  },
+  {
+    "source_code": "LI4",
+    "target_code": "LR3",
+    "relation_type": "synergistic_pair",
+    "target_organ_or_area": "전신 기혈순환(사관혈)",
+    "note": "합곡 + 태충 = 전통 사관혈 배합"
+  },
+  {
+    "source_code": "LI11",
+    "target_code": "KHT-D7",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "대장·팔꿈치",
+    "note": "전신 곡지혈 ↔ 수지침 D7"
+  },
+  {
+    "source_code": "LI20",
+    "target_code": "KHT-A28",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "코·비강",
+    "note": "전신 영향혈 ↔ 수지침 A28 (코 상응점)"
+  },
+  {
+    "source_code": "LI20",
+    "target_code": "FR-SINUS",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "부비동·코",
+    "note": "전신 영향혈 ↔ 발가락 끝 전두동 반사구"
+  },
+  {
+    "source_code": "ST25",
+    "target_code": "KHT-E22",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "대장",
+    "note": "전신 천추혈 ↔ 수지침 E22 (대장모혈)"
+  },
+  {
+    "source_code": "ST25",
+    "target_code": "FR-COLON",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "대장·결장",
+    "note": "전신 천추혈 ↔ 발바닥 대장 반사구"
+  },
+  {
+    "source_code": "ST36",
+    "target_code": "KHT-E38",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "위장·하지",
+    "note": "전신 족삼리 ↔ 수지침 E38"
+  },
+  {
+    "source_code": "SP6",
+    "target_code": "KHT-F6",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "비장·부인과",
+    "note": "전신 삼음교 ↔ 수지침 F6"
+  },
+  {
+    "source_code": "LU1",
+    "target_code": "KHT-C1",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "폐·기관지",
+    "note": "전신 중부혈 ↔ 수지침 C1 (폐모혈)"
+  },
+  {
+    "source_code": "LU1",
+    "target_code": "FR-LUNG",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "폐·기관지",
+    "note": "전신 중부혈 ↔ 발볼 폐·기관지 반사구"
+  },
+  {
+    "source_code": "LU7",
+    "target_code": "KHT-C8",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "폐·경부",
+    "note": "전신 열결혈 ↔ 수지침 C8"
+  },
+  {
+    "source_code": "HT7",
+    "target_code": "KHT-G11",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "심장·정신안정",
+    "note": "전신 신문혈 ↔ 수지침 G11"
+  },
+  {
+    "source_code": "HT7",
+    "target_code": "FR-HEART",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "심장",
+    "note": "전신 신문혈 ↔ 왼발 심장 반사구"
+  },
+  {
+    "source_code": "PC6",
+    "target_code": "KHT-K9",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "심포·자율신경",
+    "note": "전신 내관혈 ↔ 수지침 K9"
+  },
+  {
+    "source_code": "PC6",
+    "target_code": "TE5",
+    "relation_type": "synergistic_pair",
+    "target_organ_or_area": "전완 내외 대칭",
+    "note": "내관과 외관은 손목 안팎 대칭 배합"
+  },
+  {
+    "source_code": "TE5",
+    "target_code": "KHT-L4",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "삼초·측두·귀",
+    "note": "전신 외관혈 ↔ 수지침 L4"
+  },
+  {
+    "source_code": "TE17",
+    "target_code": "KHT-M4",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "귀",
+    "note": "전신 예풍혈 ↔ 수지침 M4 (귀 상응점)"
+  },
+  {
+    "source_code": "TE17",
+    "target_code": "FR-EAR",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "귀",
+    "note": "전신 예풍혈 ↔ 발바닥 귀 반사구"
+  },
+  {
+    "source_code": "GB20",
+    "target_code": "KHT-M5",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "뒷목·후두",
+    "note": "전신 풍지혈 ↔ 수지침 M5"
+  },
+  {
+    "source_code": "GB20",
+    "target_code": "FR-NECK",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "경추·목",
+    "note": "전신 풍지혈 ↔ 발바닥 목 반사구"
+  },
+  {
+    "source_code": "GB21",
+    "target_code": "KHT-M11",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "승모근·어깨",
+    "note": "전신 견정혈 ↔ 수지침 M11"
+  },
+  {
+    "source_code": "GB21",
+    "target_code": "FR-TRAPEZIUS",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "승모근·어깨",
+    "note": "전신 견정혈 ↔ 발볼 승모근 반사구"
+  },
+  {
+    "source_code": "GB34",
+    "target_code": "KHT-M28",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "담낭·근육·무릎",
+    "note": "전신 양릉천 ↔ 수지침 M28"
+  },
+  {
+    "source_code": "BL1",
+    "target_code": "KHT-E2",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "눈",
+    "note": "전신 정명혈 ↔ 수지침 E2 (눈 상응점)"
+  },
+  {
+    "source_code": "BL1",
+    "target_code": "FR-EYE",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "눈",
+    "note": "전신 정명혈 ↔ 발바닥 눈 반사구"
+  },
+  {
+    "source_code": "BL23",
+    "target_code": "KHT-I19",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "허리·신장",
+    "note": "전신 신수혈 ↔ 수지침 I19"
+  },
+  {
+    "source_code": "BL23",
+    "target_code": "FR-SPINE-LUMBAR",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "요추·허리",
+    "note": "전신 신수혈 ↔ 발 내측 요추 반사구"
+  },
+  {
+    "source_code": "BL40",
+    "target_code": "KHT-I33",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "허리·오금",
+    "note": "전신 위중혈 ↔ 수지침 I33"
+  },
+  {
+    "source_code": "BL60",
+    "target_code": "KHT-I38",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "척추·발목",
+    "note": "전신 곤륜혈 ↔ 수지침 I38"
+  },
+  {
+    "source_code": "GV4",
+    "target_code": "KHT-B7",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "요추·명문",
+    "note": "전신 명문혈 ↔ 수지침 B7"
+  },
+  {
+    "source_code": "GV14",
+    "target_code": "KHT-B19",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "제7경추·목",
+    "note": "전신 대추혈 ↔ 수지침 B19"
+  },
+  {
+    "source_code": "KI1",
+    "target_code": "KHT-J1",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "신장·원기",
+    "note": "전신 용천혈 ↔ 수지침 J1"
+  },
+  {
+    "source_code": "KI1",
+    "target_code": "FR-KIDNEY",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "신장",
+    "note": "전신 용천혈 ↔ 발바닥 신장 반사구"
+  },
+  {
+    "source_code": "KI3",
+    "target_code": "KHT-J3",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "신장",
+    "note": "전신 태계혈 ↔ 수지침 J3"
+  },
+  {
+    "source_code": "LR3",
+    "target_code": "KHT-N5",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "간·스트레스",
+    "note": "전신 태충혈 ↔ 수지침 N5"
+  },
+  {
+    "source_code": "LR14",
+    "target_code": "KHT-N18",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "간",
+    "note": "전신 기문혈(간모혈) ↔ 수지침 N18 (간모혈)"
+  },
+  {
+    "source_code": "LR14",
+    "target_code": "FR-LIVER",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "간",
+    "note": "전신 간모혈 ↔ 오른발 간 반사구"
+  },
+  {
+    "source_code": "CV12",
+    "target_code": "EAR-STOMACH",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "위장",
+    "note": "전신 중완혈 ↔ 이혈 위(CO4)"
+  },
+  {
+    "source_code": "KHT-A12",
+    "target_code": "EAR-STOMACH",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "위장",
+    "note": "수지침 A12 ↔ 이혈 위(CO4)"
+  },
+  {
+    "source_code": "HT7",
+    "target_code": "EAR-SHENMEN",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "신경안정·불면",
+    "note": "전신 신문혈 ↔ 이혈 신문(TF4)"
+  },
+  {
+    "source_code": "HT7",
+    "target_code": "EAR-HEART",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "심장",
+    "note": "전신 신문혈 ↔ 이혈 심(CO15)"
+  },
+  {
+    "source_code": "LU1",
+    "target_code": "EAR-LUNG",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "폐·기관지",
+    "note": "전신 중부혈 ↔ 이혈 폐(CO14)"
+  },
+  {
+    "source_code": "LR14",
+    "target_code": "EAR-LIVER",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "간",
+    "note": "전신 기문혈 ↔ 이혈 간(CO12)"
+  },
+  {
+    "source_code": "KI1",
+    "target_code": "EAR-KIDNEY",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "신장",
+    "note": "전신 용천혈 ↔ 이혈 신(CO10)"
+  },
+  {
+    "source_code": "ST25",
+    "target_code": "EAR-LARGE-INTESTINE",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "대장",
+    "note": "전신 천추혈 ↔ 이혈 대장(CO7)"
+  },
+  {
+    "source_code": "LI20",
+    "target_code": "EAR-INNER-NOSE",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "코·비강",
+    "note": "전신 영향혈 ↔ 이혈 내비(TG4)"
+  },
+  {
+    "source_code": "BL1",
+    "target_code": "EAR-EYE",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "눈",
+    "note": "전신 정명혈 ↔ 이혈 눈(LO5)"
+  },
+  {
+    "source_code": "GB20",
+    "target_code": "EAR-CERVICAL",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "경추·목",
+    "note": "전신 풍지혈 ↔ 이혈 경추(AH13)"
+  },
+  {
+    "source_code": "GB21",
+    "target_code": "EAR-SHOULDER",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "어깨",
+    "note": "전신 견정혈 ↔ 이혈 어깨(SF4/5)"
+  },
+  {
+    "source_code": "BL23",
+    "target_code": "EAR-LUMBOSACRAL",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "요추·허리",
+    "note": "전신 신수혈 ↔ 이혈 요천추(AH9)"
+  },
+  {
+    "source_code": "CV4",
+    "target_code": "EAR-UTERUS",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "자궁·생식기",
+    "note": "전신 관원혈 ↔ 이혈 자궁(TF2)"
+  },
+  {
+    "source_code": "GV20",
+    "target_code": "EAR-APEX",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "두부·혈압",
+    "note": "전신 백회혈 ↔ 이혈 이첨(HX6/7)"
+  },
+  {
+    "source_code": "EX-HN5",
+    "target_code": "EAR-TEMPLE",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "측두·편두통",
+    "note": "전신 태양혈 ↔ 이혈 태양(AT2)"
+  },
+  {
+    "source_code": "TE17",
+    "target_code": "EAR-INNER-EAR",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "귀·평형",
+    "note": "전신 예풍혈 ↔ 이혈 내이(LO6)"
+  },
+  {
+    "source_code": "GB30",
+    "target_code": "EAR-SCIATIC",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "좌골신경",
+    "note": "전신 환도혈 ↔ 이혈 좌골신경(AH6)"
+  },
+  {
+    "source_code": "EX-LE5",
+    "target_code": "EAR-KNEE",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "무릎",
+    "note": "전신 슬안혈 ↔ 이혈 무릎(AH4)"
+  },
+  {
+    "source_code": "BL6",
+    "target_code": "BL8",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL6 ↔ BL8)"
+  },
+  {
+    "source_code": "BL9",
+    "target_code": "GV17",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL9 ↔ GV17)"
+  },
+  {
+    "source_code": "BL31",
+    "target_code": "BL32",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL31 ↔ BL32)"
+  },
+  {
+    "source_code": "BL33",
+    "target_code": "BL32",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL33 ↔ BL32)"
+  },
+  {
+    "source_code": "BL38",
+    "target_code": "BL39",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL38 ↔ BL39)"
+  },
+  {
+    "source_code": "BL41",
+    "target_code": "BL12",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL41 ↔ BL12)"
+  },
+  {
+    "source_code": "BL42",
+    "target_code": "BL13",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL42 ↔ BL13)"
+  },
+  {
+    "source_code": "BL42",
+    "target_code": "GV12",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL42 ↔ GV12)"
+  },
+  {
+    "source_code": "BL43",
+    "target_code": "BL14",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL43 ↔ BL14)"
+  },
+  {
+    "source_code": "BL44",
+    "target_code": "BL15",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL44 ↔ BL15)"
+  },
+  {
+    "source_code": "BL44",
+    "target_code": "GV11",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL44 ↔ GV11)"
+  },
+  {
+    "source_code": "BL45",
+    "target_code": "BL16",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL45 ↔ BL16)"
+  },
+  {
+    "source_code": "BL45",
+    "target_code": "GV10",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL45 ↔ GV10)"
+  },
+  {
+    "source_code": "BL46",
+    "target_code": "BL17",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL46 ↔ BL17)"
+  },
+  {
+    "source_code": "BL46",
+    "target_code": "GV9",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL46 ↔ GV9)"
+  },
+  {
+    "source_code": "BL47",
+    "target_code": "BL18",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL47 ↔ BL18)"
+  },
+  {
+    "source_code": "BL47",
+    "target_code": "GV8",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL47 ↔ GV8)"
+  },
+  {
+    "source_code": "BL48",
+    "target_code": "BL19",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL48 ↔ BL19)"
+  },
+  {
+    "source_code": "BL48",
+    "target_code": "GV7",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL48 ↔ GV7)"
+  },
+  {
+    "source_code": "BL49",
+    "target_code": "BL20",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL49 ↔ BL20)"
+  },
+  {
+    "source_code": "BL49",
+    "target_code": "GV6",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL49 ↔ GV6)"
+  },
+  {
+    "source_code": "BL50",
+    "target_code": "BL21",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL50 ↔ BL21)"
+  },
+  {
+    "source_code": "BL51",
+    "target_code": "BL22",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL51 ↔ BL22)"
+  },
+  {
+    "source_code": "BL51",
+    "target_code": "GV5",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL51 ↔ GV5)"
+  },
+  {
+    "source_code": "BL52",
+    "target_code": "BL23",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL52 ↔ BL23)"
+  },
+  {
+    "source_code": "BL52",
+    "target_code": "GV4",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL52 ↔ GV4)"
+  },
+  {
+    "source_code": "BL53",
+    "target_code": "BL28",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL53 ↔ BL28)"
+  },
+  {
+    "source_code": "BL53",
+    "target_code": "BL32",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL53 ↔ BL32)"
+  },
+  {
+    "source_code": "BL58",
+    "target_code": "BL60",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL58 ↔ BL60)"
+  },
+  {
+    "source_code": "BL58",
+    "target_code": "BL57",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL58 ↔ BL57)"
+  },
+  {
+    "source_code": "BL59",
+    "target_code": "BL60",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL59 ↔ BL60)"
+  },
+  {
+    "source_code": "BL61",
+    "target_code": "BL60",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL61 ↔ BL60)"
+  },
+  {
+    "source_code": "BL62",
+    "target_code": "KI6",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (BL62 ↔ KI6)"
+  },
+  {
+    "source_code": "CV21",
+    "target_code": "CV22",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (CV21 ↔ CV22)"
+  },
+  {
+    "source_code": "GB4",
+    "target_code": "ST8",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB4 ↔ ST8)"
+  },
+  {
+    "source_code": "GB4",
+    "target_code": "GB7",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB4 ↔ GB7)"
+  },
+  {
+    "source_code": "GB5",
+    "target_code": "ST8",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB5 ↔ ST8)"
+  },
+  {
+    "source_code": "GB5",
+    "target_code": "GB7",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB5 ↔ GB7)"
+  },
+  {
+    "source_code": "GB6",
+    "target_code": "ST8",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB6 ↔ ST8)"
+  },
+  {
+    "source_code": "GB6",
+    "target_code": "GB7",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB6 ↔ GB7)"
+  },
+  {
+    "source_code": "GB9",
+    "target_code": "GB8",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB9 ↔ GB8)"
+  },
+  {
+    "source_code": "GB10",
+    "target_code": "GB9",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB10 ↔ GB9)"
+  },
+  {
+    "source_code": "GB10",
+    "target_code": "GB12",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB10 ↔ GB12)"
+  },
+  {
+    "source_code": "GB11",
+    "target_code": "GB9",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB11 ↔ GB9)"
+  },
+  {
+    "source_code": "GB11",
+    "target_code": "GB12",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB11 ↔ GB12)"
+  },
+  {
+    "source_code": "GB13",
+    "target_code": "GV24",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB13 ↔ GV24)"
+  },
+  {
+    "source_code": "GB13",
+    "target_code": "ST8",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB13 ↔ ST8)"
+  },
+  {
+    "source_code": "GB15",
+    "target_code": "GV24",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB15 ↔ GV24)"
+  },
+  {
+    "source_code": "GB15",
+    "target_code": "ST8",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB15 ↔ ST8)"
+  },
+  {
+    "source_code": "GB16",
+    "target_code": "GB15",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB16 ↔ GB15)"
+  },
+  {
+    "source_code": "GB17",
+    "target_code": "GB15",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB17 ↔ GB15)"
+  },
+  {
+    "source_code": "GB18",
+    "target_code": "GB17",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB18 ↔ GB17)"
+  },
+  {
+    "source_code": "GB18",
+    "target_code": "BL7",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB18 ↔ BL7)"
+  },
+  {
+    "source_code": "GB19",
+    "target_code": "GB20",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB19 ↔ GB20)"
+  },
+  {
+    "source_code": "GB19",
+    "target_code": "GV17",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB19 ↔ GV17)"
+  },
+  {
+    "source_code": "GB19",
+    "target_code": "BL9",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB19 ↔ BL9)"
+  },
+  {
+    "source_code": "GB20",
+    "target_code": "GV16",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB20 ↔ GV16)"
+  },
+  {
+    "source_code": "GB24",
+    "target_code": "LR14",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB24 ↔ LR14)"
+  },
+  {
+    "source_code": "GB26",
+    "target_code": "LR13",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB26 ↔ LR13)"
+  },
+  {
+    "source_code": "GB26",
+    "target_code": "CV8",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB26 ↔ CV8)"
+  },
+  {
+    "source_code": "GB27",
+    "target_code": "GB26",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB27 ↔ GB26)"
+  },
+  {
+    "source_code": "GB27",
+    "target_code": "CV4",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB27 ↔ CV4)"
+  },
+  {
+    "source_code": "GB28",
+    "target_code": "GB27",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB28 ↔ GB27)"
+  },
+  {
+    "source_code": "GB35",
+    "target_code": "GB36",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB35 ↔ GB36)"
+  },
+  {
+    "source_code": "GB36",
+    "target_code": "GB35",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GB36 ↔ GB35)"
+  },
+  {
+    "source_code": "GV15",
+    "target_code": "GV16",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GV15 ↔ GV16)"
+  },
+  {
+    "source_code": "GV17",
+    "target_code": "BL9",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GV17 ↔ BL9)"
+  },
+  {
+    "source_code": "GV18",
+    "target_code": "GV17",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GV18 ↔ GV17)"
+  },
+  {
+    "source_code": "GV19",
+    "target_code": "GV20",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GV19 ↔ GV20)"
+  },
+  {
+    "source_code": "GV21",
+    "target_code": "GV20",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GV21 ↔ GV20)"
+  },
+  {
+    "source_code": "GV21",
+    "target_code": "GV22",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (GV21 ↔ GV22)"
+  },
+  {
+    "source_code": "HT2",
+    "target_code": "HT1",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (HT2 ↔ HT1)"
+  },
+  {
+    "source_code": "HT2",
+    "target_code": "HT3",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (HT2 ↔ HT3)"
+  },
+  {
+    "source_code": "KI5",
+    "target_code": "KI3",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (KI5 ↔ KI3)"
+  },
+  {
+    "source_code": "KI6",
+    "target_code": "BL62",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (KI6 ↔ BL62)"
+  },
+  {
+    "source_code": "LI6",
+    "target_code": "LI5",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LI6 ↔ LI5)"
+  },
+  {
+    "source_code": "LI6",
+    "target_code": "LI11",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LI6 ↔ LI11)"
+  },
+  {
+    "source_code": "LI7",
+    "target_code": "LI5",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LI7 ↔ LI5)"
+  },
+  {
+    "source_code": "LI7",
+    "target_code": "LI11",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LI7 ↔ LI11)"
+  },
+  {
+    "source_code": "LI8",
+    "target_code": "LI5",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LI8 ↔ LI5)"
+  },
+  {
+    "source_code": "LI8",
+    "target_code": "LI11",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LI8 ↔ LI11)"
+  },
+  {
+    "source_code": "LI8",
+    "target_code": "LI9",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LI8 ↔ LI9)"
+  },
+  {
+    "source_code": "LI9",
+    "target_code": "LI5",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LI9 ↔ LI5)"
+  },
+  {
+    "source_code": "LI9",
+    "target_code": "LI11",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LI9 ↔ LI11)"
+  },
+  {
+    "source_code": "LI10",
+    "target_code": "LI5",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LI10 ↔ LI5)"
+  },
+  {
+    "source_code": "LI10",
+    "target_code": "LI11",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LI10 ↔ LI11)"
+  },
+  {
+    "source_code": "LI11",
+    "target_code": "LU5",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LI11 ↔ LU5)"
+  },
+  {
+    "source_code": "LI13",
+    "target_code": "LI11",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LI13 ↔ LI11)"
+  },
+  {
+    "source_code": "LI13",
+    "target_code": "LI15",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LI13 ↔ LI15)"
+  },
+  {
+    "source_code": "LI14",
+    "target_code": "LI11",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LI14 ↔ LI11)"
+  },
+  {
+    "source_code": "LR3",
+    "target_code": "LR2",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LR3 ↔ LR2)"
+  },
+  {
+    "source_code": "LR4",
+    "target_code": "SP5",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LR4 ↔ SP5)"
+  },
+  {
+    "source_code": "LR4",
+    "target_code": "ST41",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LR4 ↔ ST41)"
+  },
+  {
+    "source_code": "LR5",
+    "target_code": "KI9",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LR5 ↔ KI9)"
+  },
+  {
+    "source_code": "LR7",
+    "target_code": "SP9",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LR7 ↔ SP9)"
+  },
+  {
+    "source_code": "LR10",
+    "target_code": "ST30",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LR10 ↔ ST30)"
+  },
+  {
+    "source_code": "LR11",
+    "target_code": "ST30",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LR11 ↔ ST30)"
+  },
+  {
+    "source_code": "LR14",
+    "target_code": "ST19",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LR14 ↔ ST19)"
+  },
+  {
+    "source_code": "LU1",
+    "target_code": "LU2",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LU1 ↔ LU2)"
+  },
+  {
+    "source_code": "LU1",
+    "target_code": "ST14",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LU1 ↔ ST14)"
+  },
+  {
+    "source_code": "LU1",
+    "target_code": "KI26",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LU1 ↔ KI26)"
+  },
+  {
+    "source_code": "LU1",
+    "target_code": "CV20",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LU1 ↔ CV20)"
+  },
+  {
+    "source_code": "LU2",
+    "target_code": "CV21",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LU2 ↔ CV21)"
+  },
+  {
+    "source_code": "LU2",
+    "target_code": "KI27",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LU2 ↔ KI27)"
+  },
+  {
+    "source_code": "LU2",
+    "target_code": "ST13",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LU2 ↔ ST13)"
+  },
+  {
+    "source_code": "LU3",
+    "target_code": "LU5",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LU3 ↔ LU5)"
+  },
+  {
+    "source_code": "LU5",
+    "target_code": "PC3",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LU5 ↔ PC3)"
+  },
+  {
+    "source_code": "LU6",
+    "target_code": "LU5",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LU6 ↔ LU5)"
+  },
+  {
+    "source_code": "LU6",
+    "target_code": "LU9",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LU6 ↔ LU9)"
+  },
+  {
+    "source_code": "PC4",
+    "target_code": "PC3",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (PC4 ↔ PC3)"
+  },
+  {
+    "source_code": "PC4",
+    "target_code": "PC7",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (PC4 ↔ PC7)"
+  },
+  {
+    "source_code": "PC5",
+    "target_code": "PC7",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (PC5 ↔ PC7)"
+  },
+  {
+    "source_code": "PC6",
+    "target_code": "PC7",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (PC6 ↔ PC7)"
+  },
+  {
+    "source_code": "PC6",
+    "target_code": "TE5",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (PC6 ↔ TE5)"
+  },
+  {
+    "source_code": "PC7",
+    "target_code": "HT7",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (PC7 ↔ HT7)"
+  },
+  {
+    "source_code": "SI4",
+    "target_code": "SI3",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (SI4 ↔ SI3)"
+  },
+  {
+    "source_code": "SI14",
+    "target_code": "BL11",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (SI14 ↔ BL11)"
+  },
+  {
+    "source_code": "SI14",
+    "target_code": "GV13",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (SI14 ↔ GV13)"
+  },
+  {
+    "source_code": "SI16",
+    "target_code": "ST9",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (SI16 ↔ ST9)"
+  },
+  {
+    "source_code": "SI16",
+    "target_code": "LI18",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (SI16 ↔ LI18)"
+  },
+  {
+    "source_code": "SI19",
+    "target_code": "TE21",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (SI19 ↔ TE21)"
+  },
+  {
+    "source_code": "SI19",
+    "target_code": "GB2",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (SI19 ↔ GB2)"
+  },
+  {
+    "source_code": "SP5",
+    "target_code": "LR4",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (SP5 ↔ LR4)"
+  },
+  {
+    "source_code": "SP5",
+    "target_code": "KI6",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (SP5 ↔ KI6)"
+  },
+  {
+    "source_code": "SP8",
+    "target_code": "SP9",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (SP8 ↔ SP9)"
+  },
+  {
+    "source_code": "SP11",
+    "target_code": "SP12",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (SP11 ↔ SP12)"
+  },
+  {
+    "source_code": "SP17",
+    "target_code": "ST18",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (SP17 ↔ ST18)"
+  },
+  {
+    "source_code": "SP17",
+    "target_code": "KI22",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (SP17 ↔ KI22)"
+  },
+  {
+    "source_code": "SP18",
+    "target_code": "ST17",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (SP18 ↔ ST17)"
+  },
+  {
+    "source_code": "SP18",
+    "target_code": "KI23",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (SP18 ↔ KI23)"
+  },
+  {
+    "source_code": "SP19",
+    "target_code": "ST6",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (SP19 ↔ ST6)"
+  },
+  {
+    "source_code": "SP19",
+    "target_code": "KI24",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (SP19 ↔ KI24)"
+  },
+  {
+    "source_code": "SP20",
+    "target_code": "ST15",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (SP20 ↔ ST15)"
+  },
+  {
+    "source_code": "SP20",
+    "target_code": "KI25",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (SP20 ↔ KI25)"
+  },
+  {
+    "source_code": "ST7",
+    "target_code": "GB3",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST7 ↔ GB3)"
+  },
+  {
+    "source_code": "ST9",
+    "target_code": "LI18",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST9 ↔ LI18)"
+  },
+  {
+    "source_code": "ST9",
+    "target_code": "SI16",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST9 ↔ SI16)"
+  },
+  {
+    "source_code": "ST11",
+    "target_code": "ST9",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST11 ↔ ST9)"
+  },
+  {
+    "source_code": "ST19",
+    "target_code": "CV14",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST19 ↔ CV14)"
+  },
+  {
+    "source_code": "ST20",
+    "target_code": "ST25",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST20 ↔ ST25)"
+  },
+  {
+    "source_code": "ST20",
+    "target_code": "ST19",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST20 ↔ ST19)"
+  },
+  {
+    "source_code": "ST20",
+    "target_code": "CV13",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST20 ↔ CV13)"
+  },
+  {
+    "source_code": "ST21",
+    "target_code": "ST25",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST21 ↔ ST25)"
+  },
+  {
+    "source_code": "ST21",
+    "target_code": "ST20",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST21 ↔ ST20)"
+  },
+  {
+    "source_code": "ST21",
+    "target_code": "CV12",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST21 ↔ CV12)"
+  },
+  {
+    "source_code": "ST22",
+    "target_code": "KI18",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST22 ↔ KI18)"
+  },
+  {
+    "source_code": "ST22",
+    "target_code": "CV11",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST22 ↔ CV11)"
+  },
+  {
+    "source_code": "ST23",
+    "target_code": "KI17",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST23 ↔ KI17)"
+  },
+  {
+    "source_code": "ST23",
+    "target_code": "CV10",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST23 ↔ CV10)"
+  },
+  {
+    "source_code": "ST24",
+    "target_code": "CV9",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST24 ↔ CV9)"
+  },
+  {
+    "source_code": "ST26",
+    "target_code": "KI15",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST26 ↔ KI15)"
+  },
+  {
+    "source_code": "ST26",
+    "target_code": "CV7",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST26 ↔ CV7)"
+  },
+  {
+    "source_code": "ST27",
+    "target_code": "KI14",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST27 ↔ KI14)"
+  },
+  {
+    "source_code": "ST27",
+    "target_code": "CV5",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST27 ↔ CV5)"
+  },
+  {
+    "source_code": "ST28",
+    "target_code": "ST25",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST28 ↔ ST25)"
+  },
+  {
+    "source_code": "ST28",
+    "target_code": "ST27",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST28 ↔ ST27)"
+  },
+  {
+    "source_code": "ST28",
+    "target_code": "CV4",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST28 ↔ CV4)"
+  },
+  {
+    "source_code": "ST29",
+    "target_code": "ST25",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST29 ↔ ST25)"
+  },
+  {
+    "source_code": "ST29",
+    "target_code": "ST28",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST29 ↔ ST28)"
+  },
+  {
+    "source_code": "ST29",
+    "target_code": "CV3",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST29 ↔ CV3)"
+  },
+  {
+    "source_code": "ST30",
+    "target_code": "ST25",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST30 ↔ ST25)"
+  },
+  {
+    "source_code": "ST30",
+    "target_code": "CV2",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST30 ↔ CV2)"
+  },
+  {
+    "source_code": "ST33",
+    "target_code": "ST32",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST33 ↔ ST32)"
+  },
+  {
+    "source_code": "ST34",
+    "target_code": "ST33",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST34 ↔ ST33)"
+  },
+  {
+    "source_code": "ST36",
+    "target_code": "ST35",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST36 ↔ ST35)"
+  },
+  {
+    "source_code": "ST36",
+    "target_code": "ST41",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST36 ↔ ST41)"
+  },
+  {
+    "source_code": "ST37",
+    "target_code": "ST35",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST37 ↔ ST35)"
+  },
+  {
+    "source_code": "ST37",
+    "target_code": "ST41",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST37 ↔ ST41)"
+  },
+  {
+    "source_code": "ST38",
+    "target_code": "ST35",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST38 ↔ ST35)"
+  },
+  {
+    "source_code": "ST38",
+    "target_code": "ST41",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST38 ↔ ST41)"
+  },
+  {
+    "source_code": "ST38",
+    "target_code": "ST40",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST38 ↔ ST40)"
+  },
+  {
+    "source_code": "ST39",
+    "target_code": "ST35",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST39 ↔ ST35)"
+  },
+  {
+    "source_code": "ST39",
+    "target_code": "ST41",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST39 ↔ ST41)"
+  },
+  {
+    "source_code": "ST39",
+    "target_code": "GB35",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST39 ↔ GB35)"
+  },
+  {
+    "source_code": "ST39",
+    "target_code": "GB36",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST39 ↔ GB36)"
+  },
+  {
+    "source_code": "ST40",
+    "target_code": "ST38",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (ST40 ↔ ST38)"
+  },
+  {
+    "source_code": "TE4",
+    "target_code": "LI5",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (TE4 ↔ LI5)"
+  },
+  {
+    "source_code": "TE4",
+    "target_code": "SI5",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (TE4 ↔ SI5)"
+  },
+  {
+    "source_code": "TE5",
+    "target_code": "PC6",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (TE5 ↔ PC6)"
+  },
+  {
+    "source_code": "TE7",
+    "target_code": "TE6",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (TE7 ↔ TE6)"
+  },
+  {
+    "source_code": "LI15",
+    "target_code": "TE14",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (LI15 ↔ TE14)"
+  },
+  {
+    "source_code": "TE15",
+    "target_code": "GB21",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (TE15 ↔ GB21)"
+  },
+  {
+    "source_code": "TE15",
+    "target_code": "SI13",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (TE15 ↔ SI13)"
+  },
+  {
+    "source_code": "TE18",
+    "target_code": "TE17",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (TE18 ↔ TE17)"
+  },
+  {
+    "source_code": "TE18",
+    "target_code": "TE20",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (TE18 ↔ TE20)"
+  },
+  {
+    "source_code": "TE19",
+    "target_code": "TE17",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (TE19 ↔ TE17)"
+  },
+  {
+    "source_code": "TE19",
+    "target_code": "TE20",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (TE19 ↔ TE20)"
+  },
+  {
+    "source_code": "TE21",
+    "target_code": "SI19",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (TE21 ↔ SI19)"
+  },
+  {
+    "source_code": "TE23",
+    "target_code": "GB1",
+    "relation_type": "near_acupoint",
+    "target_organ_or_area": "해부학 인접 경혈",
+    "note": "AcuKG 해부학적 인접 경혈 관계 (TE23 ↔ GB1)"
+  }
+]

@@ -1,0 +1,288 @@
+{
+  "traditions": [
+    {
+      "code": "kht",
+      "name_ko": "고려수지침",
+      "name_en": "Koryo Hand Therapy (KHT)",
+      "description": "손을 인체의 축소판으로 보고 14기맥(A~N, 총 345혈)과 상응요법을 통해 자극하는 한국 전통 수지침 체계"
+    },
+    {
+      "code": "tcm_acupressure",
+      "name_ko": "전신 경혈·지압",
+      "name_en": "WHO Standard Acupressure & Meridians",
+      "description": "WHO 표준 14경맥(12정경·임맥·독맥, 총 361혈) 및 경외기혈(EX) 기반의 전신 경혈·지압 체계"
+    },
+    {
+      "code": "foot_reflexology",
+      "name_ko": "발바닥 지압·반사구",
+      "name_en": "Foot Reflexology",
+      "description": "발바닥과 발 내·외측에 인체 장기와 기관이 투영된다는 원리로 구역(Zone)을 자극하는 족부 반사요법"
+    },
+    {
+      "code": "auricular",
+      "name_ko": "이혈·귀 지압",
+      "name_en": "Auriculotherapy (Ear Acupressure)",
+      "description": "귀(이개)를 거꾸로 선 태아 형상으로 보고 내장기·신경·근골격 상응점을 자극하는 WHO 표준 이혈 체계"
+    }
+  ],
+  "body_regions": [
+    {"code": "body", "parent_code": null, "name_ko": "전신", "name_en": "Whole Body", "region_level": 0},
+
+    {"code": "head_neck", "parent_code": "body", "name_ko": "두경부", "name_en": "Head and Neck", "region_level": 1},
+    {"code": "head_top", "parent_code": "head_neck", "name_ko": "두정부·측두부", "name_en": "Crown and Temple", "region_level": 2},
+    {"code": "face", "parent_code": "head_neck", "name_ko": "안면부", "name_en": "Face", "region_level": 2},
+    {"code": "ear", "parent_code": "head_neck", "name_ko": "귀·이개", "name_en": "Ear and Auricle", "region_level": 2},
+    {"code": "ear_helix", "parent_code": "ear", "name_ko": "이륜·주상와·삼각와", "name_en": "Helix, Scapha and Triangular Fossa", "region_level": 3},
+    {"code": "ear_antihelix", "parent_code": "ear", "name_ko": "대이륜(척추·하지선)", "name_en": "Antihelix", "region_level": 3},
+    {"code": "ear_concha", "parent_code": "ear", "name_ko": "이갑강·이갑정(내장기)", "name_en": "Concha", "region_level": 3},
+    {"code": "ear_tragus", "parent_code": "ear", "name_ko": "이주·대이주", "name_en": "Tragus and Antitragus", "region_level": 3},
+    {"code": "ear_lobe", "parent_code": "ear", "name_ko": "이수(귓불)", "name_en": "Earlobe", "region_level": 3},
+    {"code": "neck", "parent_code": "head_neck", "name_ko": "목·후두부", "name_en": "Neck and Occiput", "region_level": 2},
+
+    {"code": "trunk", "parent_code": "body", "name_ko": "체간(몸통)", "name_en": "Trunk", "region_level": 1},
+    {"code": "chest", "parent_code": "trunk", "name_ko": "가슴", "name_en": "Chest", "region_level": 2},
+    {"code": "abdomen", "parent_code": "trunk", "name_ko": "복부", "name_en": "Abdomen", "region_level": 2},
+    {"code": "upper_back", "parent_code": "trunk", "name_ko": "등 상부", "name_en": "Upper Back", "region_level": 2},
+    {"code": "lower_back", "parent_code": "trunk", "name_ko": "허리·등 하부", "name_en": "Lower Back", "region_level": 2},
+    {"code": "sacrum", "parent_code": "trunk", "name_ko": "천골·엉덩이", "name_en": "Sacrum and Buttock", "region_level": 2},
+
+    {"code": "upper_limb", "parent_code": "body", "name_ko": "상지(팔·손)", "name_en": "Upper Limb", "region_level": 1},
+    {"code": "shoulder", "parent_code": "upper_limb", "name_ko": "어깨", "name_en": "Shoulder", "region_level": 2},
+    {"code": "elbow", "parent_code": "upper_limb", "name_ko": "팔꿈치", "name_en": "Elbow", "region_level": 2},
+    {"code": "forearm", "parent_code": "upper_limb", "name_ko": "전완(팔뚝)", "name_en": "Forearm", "region_level": 2},
+    {"code": "wrist", "parent_code": "upper_limb", "name_ko": "손목", "name_en": "Wrist", "region_level": 2},
+    {"code": "hand", "parent_code": "upper_limb", "name_ko": "손", "name_en": "Hand", "region_level": 2},
+    {"code": "hand_palm", "parent_code": "hand", "name_ko": "손바닥(장측)", "name_en": "Palm", "region_level": 3},
+    {"code": "hand_dorsum", "parent_code": "hand", "name_ko": "손등(배측)", "name_en": "Dorsum of Hand", "region_level": 3},
+    {"code": "finger_thumb", "parent_code": "hand", "name_ko": "엄지손가락(제1지)", "name_en": "Thumb", "region_level": 3},
+    {"code": "finger_index", "parent_code": "hand", "name_ko": "검지손가락(제2지)", "name_en": "Index Finger", "region_level": 3},
+    {"code": "finger_middle", "parent_code": "hand", "name_ko": "중지손가락(제3지)", "name_en": "Middle Finger", "region_level": 3},
+    {"code": "finger_ring", "parent_code": "hand", "name_ko": "약지손가락(제4지)", "name_en": "Ring Finger", "region_level": 3},
+    {"code": "finger_pinky", "parent_code": "hand", "name_ko": "소지손가락(제5지)", "name_en": "Little Finger", "region_level": 3},
+
+    {"code": "lower_limb", "parent_code": "body", "name_ko": "하지(다리·발)", "name_en": "Lower Limb", "region_level": 1},
+    {"code": "hip", "parent_code": "lower_limb", "name_ko": "고관절·둔부", "name_en": "Hip", "region_level": 2},
+    {"code": "thigh", "parent_code": "lower_limb", "name_ko": "허벅지", "name_en": "Thigh", "region_level": 2},
+    {"code": "knee", "parent_code": "lower_limb", "name_ko": "무릎", "name_en": "Knee", "region_level": 2},
+    {"code": "lower_leg", "parent_code": "lower_limb", "name_ko": "종아리·정강이", "name_en": "Lower Leg", "region_level": 2},
+    {"code": "ankle", "parent_code": "lower_limb", "name_ko": "발목", "name_en": "Ankle", "region_level": 2},
+    {"code": "foot", "parent_code": "lower_limb", "name_ko": "발", "name_en": "Foot", "region_level": 2},
+    {"code": "foot_sole", "parent_code": "foot", "name_ko": "발바닥(족저)", "name_en": "Sole of Foot", "region_level": 3},
+    {"code": "foot_dorsum", "parent_code": "foot", "name_ko": "발등(족배)", "name_en": "Dorsum of Foot", "region_level": 3},
+    {"code": "foot_medial", "parent_code": "foot", "name_ko": "발 안쪽(내측)", "name_en": "Medial Border of Foot", "region_level": 3},
+    {"code": "foot_lateral", "parent_code": "foot", "name_ko": "발 바깥쪽(외측)", "name_en": "Lateral Border of Foot", "region_level": 3}
+  ],
+  "body_views": [
+    {
+      "code": "hand_palm",
+      "name_ko": "손바닥(장측) 도판",
+      "name_en": "Hand Palmar View",
+      "coordinate_system": "normalized_2d",
+      "aspect_ratio": 0.78,
+      "landmarks": {
+        "thumb_tip": [0.14, 0.44],
+        "index_tip": [0.32, 0.13],
+        "middle_tip": [0.50, 0.05],
+        "ring_tip": [0.67, 0.13],
+        "pinky_tip": [0.82, 0.21],
+        "middle_mcp": [0.50, 0.42],
+        "palm_center": [0.50, 0.62],
+        "wrist_crease_center": [0.50, 0.86]
+      },
+      "description": "왼손 손바닥(또는 오른손 대칭) 정면 기준. 엄지 좌측(x=0.14), 중지 중앙(x=0.50), 소지 우측(x=0.82), 손목주름 y=0.86."
+    },
+    {
+      "code": "hand_dorsum",
+      "name_ko": "손등(배측) 도판",
+      "name_en": "Hand Dorsal View",
+      "coordinate_system": "normalized_2d",
+      "aspect_ratio": 0.78,
+      "landmarks": {
+        "pinky_tip": [0.18, 0.21],
+        "ring_tip": [0.33, 0.13],
+        "middle_tip": [0.50, 0.05],
+        "index_tip": [0.68, 0.13],
+        "thumb_tip": [0.86, 0.44],
+        "middle_mcp": [0.50, 0.43],
+        "dorsum_center": [0.50, 0.63],
+        "wrist_dorsal_center": [0.50, 0.86]
+      },
+      "description": "왼손 손등 정면 기준. 소지 좌측(x=0.18), 중지 중앙(x=0.50), 엄지 우측(x=0.86), 손목 y=0.86."
+    },
+    {
+      "code": "body_front",
+      "name_ko": "인체 전면 도판",
+      "name_en": "Human Body Anterior View",
+      "coordinate_system": "normalized_2d",
+      "aspect_ratio": 0.45,
+      "landmarks": {
+        "crown": [0.50, 0.04],
+        "chin": [0.50, 0.14],
+        "sternum_center": [0.50, 0.30],
+        "navel": [0.50, 0.46],
+        "left_shoulder": [0.32, 0.21],
+        "right_shoulder": [0.68, 0.21],
+        "left_wrist": [0.19, 0.50],
+        "left_knee": [0.42, 0.72],
+        "left_ankle": [0.42, 0.91]
+      },
+      "description": "해부학적 자세 인체 전면 기준(정중선 x=0.50, 정수리 y=0.04, 발바닥 y=0.97)."
+    },
+    {
+      "code": "body_back",
+      "name_ko": "인체 후면 도판",
+      "name_en": "Human Body Posterior View",
+      "coordinate_system": "normalized_2d",
+      "aspect_ratio": 0.45,
+      "landmarks": {
+        "crown": [0.50, 0.04],
+        "occiput": [0.50, 0.13],
+        "c7_prominens": [0.50, 0.19],
+        "lumbar_l2": [0.50, 0.43],
+        "sacrum": [0.50, 0.51],
+        "left_popliteal": [0.42, 0.72],
+        "left_heel": [0.42, 0.94]
+      },
+      "description": "인체 후면 기준(척추 정중선 x=0.50, 대추 y=0.19, 요추 y=0.43, 발뒤꿈치 y=0.94)."
+    },
+    {
+      "code": "head_face",
+      "name_ko": "두부·안면 확대 도판",
+      "name_en": "Head and Face Detail View",
+      "coordinate_system": "normalized_2d",
+      "aspect_ratio": 0.80,
+      "landmarks": {
+        "crown": [0.50, 0.08],
+        "glabella": [0.50, 0.42],
+        "left_eye_inner": [0.42, 0.46],
+        "nose_tip": [0.50, 0.60],
+        "philtrum": [0.50, 0.67],
+        "mouth_corner_left": [0.39, 0.73],
+        "chin": [0.50, 0.88]
+      },
+      "description": "얼굴 및 두부 혈자리 정밀 표기를 위한 확대 정규화 도판."
+    },
+    {
+      "code": "foot_sole",
+      "name_ko": "발바닥(족저) 도판",
+      "name_en": "Foot Plantar View",
+      "coordinate_system": "normalized_2d",
+      "aspect_ratio": 0.46,
+      "landmarks": {
+        "big_toe_tip": [0.34, 0.08],
+        "little_toe_tip": [0.76, 0.18],
+        "ball_center": [0.50, 0.30],
+        "arch_medial": [0.30, 0.52],
+        "midfoot_center": [0.50, 0.54],
+        "heel_center": [0.50, 0.86]
+      },
+      "description": "오른발 발바닥 기준(엄지발가락 좌측/내측 x=0.34, 새끼발가락 우측/외측 x=0.76, 뒤꿈치 y=0.86). 왼발은 x=1-x 대칭."
+    },
+    {
+      "code": "foot_dorsum",
+      "name_ko": "발등(족배) 도판",
+      "name_en": "Foot Dorsal View",
+      "coordinate_system": "normalized_2d",
+      "aspect_ratio": 0.50,
+      "landmarks": {
+        "big_toe_tip": [0.34, 0.08],
+        "second_toe_tip": [0.46, 0.07],
+        "little_toe_tip": [0.76, 0.19],
+        "ankle_front_center": [0.50, 0.78],
+        "medial_malleolus": [0.28, 0.80],
+        "lateral_malleolus": [0.72, 0.80]
+      },
+      "description": "발등 및 발목 전면·내외측 주요 혈자리(태충·태계·곤륜 등) 표기 도판."
+    },
+    {
+      "code": "ear_lateral",
+      "name_ko": "귀 측면(이개) 도판",
+      "name_en": "Auricular Lateral View",
+      "coordinate_system": "normalized_2d",
+      "aspect_ratio": 0.65,
+      "landmarks": {
+        "helix_apex": [0.48, 0.07],
+        "triangular_fossa": [0.42, 0.28],
+        "cymba_conchae": [0.45, 0.44],
+        "cavum_conchae": [0.44, 0.62],
+        "tragus": [0.24, 0.60],
+        "antitragus": [0.42, 0.73],
+        "earlobe_center": [0.40, 0.88]
+      },
+      "description": "오른쪽 귀 외측면 기준. 앞쪽(이주) 좌측(x=0.24), 뒤쪽(이륜) 우측(x=0.78), 귓바퀴 정상 y=0.07, 귓불 하단 y=0.93."
+    }
+  ],
+  "meridians": [
+    {"code": "LU", "tradition_code": "tcm_acupressure", "symbol": "LU", "name_ko": "수태음폐경", "name_hanja": "手太陰肺經", "name_en": "Lung Meridian", "organ_system": "폐·호흡기", "standard_point_count": 11, "corresponding_meridian_code": null, "flow_description": "가슴 상외측(중부)에서 팔 안쪽 앞선을 따라 엄지손가락 끝(소상)으로 주행"},
+    {"code": "LI", "tradition_code": "tcm_acupressure", "symbol": "LI", "name_ko": "수양명대장경", "name_hanja": "手陽明大腸經", "name_en": "Large Intestine Meridian", "organ_system": "대장·두면부", "standard_point_count": 20, "corresponding_meridian_code": null, "flow_description": "검지 끝(상양)에서 손등·팔 바깥쪽·어깨를 거쳐 콧방울 옆(영향)으로 주행"},
+    {"code": "ST", "tradition_code": "tcm_acupressure", "symbol": "ST", "name_ko": "족양명위경", "name_hanja": "足陽明胃經", "name_en": "Stomach Meridian", "organ_system": "위·소화기", "standard_point_count": 45, "corresponding_meridian_code": null, "flow_description": "눈 아래(승읍)에서 얼굴·가슴·복부·다리 앞외측을 지나 둘째발가락 끝(여태)으로 주행"},
+    {"code": "SP", "tradition_code": "tcm_acupressure", "symbol": "SP", "name_ko": "족태음비경", "name_hanja": "足太陰脾經", "name_en": "Spleen Meridian", "organ_system": "비장·소화·부인과", "standard_point_count": 21, "corresponding_meridian_code": null, "flow_description": "엄지발가락 안쪽(은백)에서 다리 안쪽·복부를 따라 옆구리(대포)로 주행"},
+    {"code": "HT", "tradition_code": "tcm_acupressure", "symbol": "HT", "name_ko": "수소음심경", "name_hanja": "手少陰心經", "name_en": "Heart Meridian", "organ_system": "심장·신경정신", "standard_point_count": 9, "corresponding_meridian_code": null, "flow_description": "겨드랑이(극천)에서 팔 안쪽 뒤선을 따라 새끼손가락(소충)으로 주행"},
+    {"code": "SI", "tradition_code": "tcm_acupressure", "symbol": "SI", "name_ko": "수태양소장경", "name_hanja": "手太陽小腸經", "name_en": "Small Intestine Meridian", "organ_system": "소장·어깨·목", "standard_point_count": 19, "corresponding_meridian_code": null, "flow_description": "새끼손가락 외측(소택)에서 팔 뒤쪽·견갑부를 거쳐 귀 앞(청궁)으로 주행"},
+    {"code": "BL", "tradition_code": "tcm_acupressure", "symbol": "BL", "name_ko": "족태양방광경", "name_hanja": "足太陽膀胱經", "name_en": "Bladder Meridian", "organ_system": "방광·척추·배수혈", "standard_point_count": 67, "corresponding_meridian_code": null, "flow_description": "눈 안쪽(정명)에서 머리·등 양옆(배수혈)·다리 뒤쪽을 따라 새끼발가락(지음)으로 주행"},
+    {"code": "KI", "tradition_code": "tcm_acupressure", "symbol": "KI", "name_ko": "족소음신경", "name_hanja": "足少陰腎經", "name_en": "Kidney Meridian", "organ_system": "신장·원기·비뇨생식", "standard_point_count": 27, "corresponding_meridian_code": null, "flow_description": "발바닥(용천)에서 안쪽 복사뼈·다리 내측 뒤선을 따라 가슴(유부)으로 주행"},
+    {"code": "PC", "tradition_code": "tcm_acupressure", "symbol": "PC", "name_ko": "수궐음심포경", "name_hanja": "手厥陰心包經", "name_en": "Pericardium Meridian", "organ_system": "심포·순환·자율신경", "standard_point_count": 9, "corresponding_meridian_code": null, "flow_description": "가슴(천지)에서 팔 안쪽 정중앙을 따라 중지 끝(중충)으로 주행"},
+    {"code": "TE", "tradition_code": "tcm_acupressure", "symbol": "TE", "name_ko": "수소양삼초경", "name_hanja": "手少陽三焦經", "name_en": "Triple Energizer Meridian", "organ_system": "삼초·측두·귀", "standard_point_count": 23, "corresponding_meridian_code": null, "flow_description": "약지 끝(관충)에서 팔 바깥 정중앙·어깨·귀 주위를 거쳐 눈썹 끝(사죽공)으로 주행"},
+    {"code": "GB", "tradition_code": "tcm_acupressure", "symbol": "GB", "name_ko": "족소양담경", "name_hanja": "足少陽膽經", "name_en": "Gallbladder Meridian", "organ_system": "담낭·측두·측면근골격", "standard_point_count": 44, "corresponding_meridian_code": null, "flow_description": "눈 바깥쪽(동자료)에서 측두부·어깨·옆구리·다리 외측을 따라 넷째발가락(족규음)으로 주행"},
+    {"code": "LR", "tradition_code": "tcm_acupressure", "symbol": "LR", "name_ko": "족궐음간경", "name_hanja": "足厥陰肝經", "name_en": "Liver Meridian", "organ_system": "간·스트레스·근육", "standard_point_count": 14, "corresponding_meridian_code": null, "flow_description": "엄지발가락 외측(대돈)에서 발등·다리 안쪽을 따라 갈비뼈 아래(기문)로 주행"},
+    {"code": "CV", "tradition_code": "tcm_acupressure", "symbol": "CV", "name_ko": "임맥", "name_hanja": "任脈", "name_en": "Conception Vessel", "organ_system": "전면 정중선·음경 통괄", "standard_point_count": 24, "corresponding_meridian_code": null, "flow_description": "회음에서 복부·가슴 정중선을 따라 아랫입술 아래(승장)로 주행"},
+    {"code": "GV", "tradition_code": "tcm_acupressure", "symbol": "GV", "name_ko": "독맥", "name_hanja": "督脈", "name_en": "Governing Vessel", "organ_system": "척추 정중선·양경 통괄", "standard_point_count": 28, "corresponding_meridian_code": null, "flow_description": "꼬리뼈(장강)에서 척추 정중선과 정수리(백회)를 거쳐 인중·잇몸(은교)으로 주행"},
+    {"code": "EX", "tradition_code": "tcm_acupressure", "symbol": "EX", "name_ko": "경외기혈", "name_hanja": "經外奇穴", "name_en": "Extra Points", "organ_system": "특수 효능 기혈", "standard_point_count": 48, "corresponding_meridian_code": null, "flow_description": "14경맥에 속하지 않으나 임상 효능이 뚜렷한 WHO 표준 경외기혈"},
+
+    {"code": "KHT-A", "tradition_code": "kht", "symbol": "A", "name_ko": "임기맥", "name_hanja": "任氣脈", "name_en": "KHT Conception Micromeridian", "organ_system": "인체 전면 정중선·내장기", "standard_point_count": 33, "corresponding_meridian_code": "CV", "flow_description": "손바닥 손목주름 중앙(A1)에서 손바닥 정중앙(A12)과 중지 전면 정중선을 따라 중지 끝(A33)까지"},
+    {"code": "KHT-B", "tradition_code": "kht", "symbol": "B", "name_ko": "독기맥", "name_hanja": "督氣脈", "name_en": "KHT Governing Micromeridian", "organ_system": "척추·뇌·후두부", "standard_point_count": 27, "corresponding_meridian_code": "GV", "flow_description": "손등 손목 정중앙(B1)에서 손등과 중지 후면 정중선을 따라 중지 끝(B27)까지"},
+    {"code": "KHT-C", "tradition_code": "kht", "symbol": "C", "name_ko": "폐기맥", "name_hanja": "肺氣脈", "name_en": "KHT Lung Micromeridian", "organ_system": "폐·기관지·피부", "standard_point_count": 13, "corresponding_meridian_code": "LU", "flow_description": "손바닥 상부(C1)에서 약지(제4지) 내측을 따라 약지 끝(C13)까지"},
+    {"code": "KHT-D", "tradition_code": "kht", "symbol": "D", "name_ko": "대장기맥", "name_hanja": "大腸氣脈", "name_en": "KHT Large Intestine Micromeridian", "organ_system": "대장·두통·비염", "standard_point_count": 22, "corresponding_meridian_code": "LI", "flow_description": "손등 약지 끝(D1)에서 약지·손등 외측을 따라 중지 목 부위(D22)까지"},
+    {"code": "KHT-E", "tradition_code": "kht", "symbol": "E", "name_ko": "위기맥", "name_hanja": "胃氣脈", "name_en": "KHT Stomach Micromeridian", "organ_system": "위·소화기·안면", "standard_point_count": 45, "corresponding_meridian_code": "ST", "flow_description": "중지 안면부(E2)에서 손바닥 A기맥 양옆을 지나 검지(제2지) 끝(E45)까지"},
+    {"code": "KHT-F", "tradition_code": "kht", "symbol": "F", "name_ko": "비기맥", "name_hanja": "脾氣脈", "name_en": "KHT Spleen Micromeridian", "organ_system": "비장·췌장·부인과", "standard_point_count": 22, "corresponding_meridian_code": "SP", "flow_description": "검지·소지 말단(F1)에서 손바닥 측면(F19)과 가슴 측부(F22)로 주행"},
+    {"code": "KHT-G", "tradition_code": "kht", "symbol": "G", "name_ko": "심기맥", "name_hanja": "心氣脈", "name_en": "KHT Heart Micromeridian", "organ_system": "심장·혈액순환·정신", "standard_point_count": 15, "corresponding_meridian_code": "HT", "flow_description": "손바닥 심장 상응부에서 제4지·제5지 내측(G7~G15)으로 주행"},
+    {"code": "KHT-H", "tradition_code": "kht", "symbol": "H", "name_ko": "소장기맥", "name_hanja": "小腸氣脈", "name_en": "KHT Small Intestine Micromeridian", "organ_system": "소장·어깨·자궁", "standard_point_count": 14, "corresponding_meridian_code": "SI", "flow_description": "손등 제4·5지 끝(H1)에서 손등 외측·견갑 상응부를 거쳐 귀 부위(H14)까지"},
+    {"code": "KHT-I", "tradition_code": "kht", "symbol": "I", "name_ko": "방광기맥", "name_hanja": "膀胱氣脈", "name_en": "KHT Bladder Micromeridian", "organ_system": "방광·척추 양옆 배수혈", "standard_point_count": 39, "corresponding_meridian_code": "BL", "flow_description": "중지 상부(I1)에서 손등 B기맥 양옆을 따라 소지(제5지) 끝(I39)까지"},
+    {"code": "KHT-J", "tradition_code": "kht", "symbol": "J", "name_ko": "신기맥", "name_hanja": "腎氣脈", "name_en": "KHT Kidney Micromeridian", "organ_system": "신장·원기·부종", "standard_point_count": 38, "corresponding_meridian_code": "KI", "flow_description": "소지 끝(J1)에서 소지 내측·손바닥 하부(J23)를 거쳐 가슴 상부(J38)까지"},
+    {"code": "KHT-K", "tradition_code": "kht", "symbol": "K", "name_ko": "심포기맥", "name_hanja": "心包氣脈", "name_en": "KHT Pericardium Micromeridian", "organ_system": "심포·자율신경·스트레스", "standard_point_count": 15, "corresponding_meridian_code": "PC", "flow_description": "손바닥 가슴 부위에서 약지(제4지) 전면 정중앙을 따라 끝(K15)까지"},
+    {"code": "KHT-L", "tradition_code": "kht", "symbol": "L", "name_ko": "삼초기맥", "name_hanja": "三焦氣脈", "name_en": "KHT Triple Energizer Micromeridian", "organ_system": "삼초·면역·상지통", "standard_point_count": 12, "corresponding_meridian_code": "TE", "flow_description": "손등 약지 끝(L1)에서 약지 후면 중앙을 따라 어깨·귀 부위(L12)까지"},
+    {"code": "KHT-M", "tradition_code": "kht", "symbol": "M", "name_ko": "담기맥", "name_hanja": "膽氣脈", "name_en": "KHT Gallbladder Micromeridian", "organ_system": "담낭·편두통·목어깨", "standard_point_count": 32, "corresponding_meridian_code": "GB", "flow_description": "중지 측두(M1)에서 중지 측면·손등 외측을 지나 검지(제2지) 끝(M32)까지"},
+    {"code": "KHT-N", "tradition_code": "kht", "symbol": "N", "name_ko": "간기맥", "name_hanja": "肝氣脈", "name_en": "KHT Liver Micromeridian", "organ_system": "간·피로·눈·근육", "standard_point_count": 18, "corresponding_meridian_code": "LR", "flow_description": "검지·엄지측에서 손바닥 우측 갈비뼈 상응부(N17, N18)로 주행"},
+
+    {"code": "FR", "tradition_code": "foot_reflexology", "symbol": "FR", "name_ko": "족부 반사구", "name_hanja": "足部反射區", "name_en": "Foot Reflexology Zones", "organ_system": "전신 장기 상응 반사구", "standard_point_count": 48, "corresponding_meridian_code": null, "flow_description": "발가락(두경부) → 발볼(흉부·어깨) → 발아치(복부 내장기) → 발뒤꿈치(골반·생식기)로 투영"},
+    {"code": "EAR", "tradition_code": "auricular", "symbol": "EAR", "name_ko": "이혈(귀 반사점)", "name_hanja": "耳穴", "name_en": "Auricular Points", "organ_system": "전신 상응(거꾸로 선 태아)", "standard_point_count": 45, "corresponding_meridian_code": null, "flow_description": "귓불(두면부) → 대이륜(척추·하지) → 이갑강·이갑정(흉복부 내장기) → 삼각와(골반·신경)로 투영"}
+  ],
+  "symptoms": [
+    {"code": "indigestion", "category": "소화기", "name_ko": "소화불량·급체", "name_en": "Indigestion", "keywords": ["체함", "더부룩함", "위장장애", "속불편", "소화안됨"]},
+    {"code": "gastritis_heartburn", "category": "소화기", "name_ko": "위염·속쓰림", "name_en": "Gastritis and Heartburn", "keywords": ["위통", "위경련", "역류성식도염", "명치통증"]},
+    {"code": "nausea_motion", "category": "소화기", "name_ko": "메스꺼움·멀미", "name_en": "Nausea and Motion Sickness", "keywords": ["구토", "입덧", "어지럼", "차멀미"]},
+    {"code": "constipation", "category": "소화기", "name_ko": "변비", "name_en": "Constipation", "keywords": ["배변곤란", "장운동저하"]},
+    {"code": "diarrhea_ibs", "category": "소화기", "name_ko": "설사·복통", "name_en": "Diarrhea and Abdominal Pain", "keywords": ["배탈", "과민성대장", "장염", "아랫배통증"]},
+
+    {"code": "headache", "category": "신경/정신", "name_ko": "두통", "name_en": "Headache", "keywords": ["머리아픔", "긴장성두통", "앞머리통증", "뒷골당김"]},
+    {"code": "migraine", "category": "신경/정신", "name_ko": "편두통", "name_en": "Migraine", "keywords": ["관자놀이통증", "옆머리통증"]},
+    {"code": "insomnia", "category": "신경/정신", "name_ko": "불면증", "name_en": "Insomnia", "keywords": ["수면장애", "잠안옴", "선잠"]},
+    {"code": "stress_anxiety", "category": "신경/정신", "name_ko": "스트레스·불안·화병", "name_en": "Stress and Anxiety", "keywords": ["가슴답답함", "두근거림", "긴장", "우울", "자율신경실조"]},
+    {"code": "dizziness", "category": "신경/정신", "name_ko": "어지럼증", "name_en": "Dizziness", "keywords": ["현기증", "기립성저혈압", "빈혈"]},
+
+    {"code": "neck_shoulder_pain", "category": "근골격", "name_ko": "어깨결림·목통증", "name_en": "Neck and Shoulder Stiffness", "keywords": ["거북목", "승모근뭉침", "오십견", "담결림", "경추통"]},
+    {"code": "low_back_pain", "category": "근골격", "name_ko": "요통·허리통증", "name_en": "Low Back Pain", "keywords": ["허리아픔", "요추염좌", "디스크보조", "등통증"]},
+    {"code": "knee_leg_pain", "category": "근골격", "name_ko": "무릎·다리통증", "name_en": "Knee and Leg Pain", "keywords": ["종아리쥐", "관절통", "좌골신경통", "다리부종"]},
+    {"code": "arm_wrist_pain", "category": "근골격", "name_ko": "팔·손목통증", "name_en": "Arm and Wrist Pain", "keywords": ["테니스엘보", "손목터널증후군", "손저림"]},
+
+    {"code": "nasal_congestion", "category": "호흡기", "name_ko": "코막힘·비염", "name_en": "Nasal Congestion and Rhinitis", "keywords": ["콧물", "알레르기비염", "축농증", "부비동염"]},
+    {"code": "cough_asthma", "category": "호흡기", "name_ko": "기침·천식·기관지", "name_en": "Cough and Bronchial Care", "keywords": ["가래", "목아픔", "인후통", "숨참"]},
+    {"code": "common_cold", "category": "호흡기", "name_ko": "감기·발열", "name_en": "Common Cold and Fever", "keywords": ["몸살", "오한", "초기감기", "해열"]},
+
+    {"code": "hypertension_support", "category": "순환기", "name_ko": "혈압 관리·순환", "name_en": "Blood Pressure and Circulation", "keywords": ["고혈압보조", "상열감", "뒷목뻣뻣함"]},
+    {"code": "cold_extremities", "category": "순환기", "name_ko": "수족냉증", "name_en": "Cold Hands and Feet", "keywords": ["손발차가움", "혈액순환장애", "말초순환"]},
+    {"code": "palpitation_chest", "category": "순환기", "name_ko": "가슴두근거림·흉통", "name_en": "Palpitation and Chest Tightness", "keywords": ["심계항진", "숨답답함", "협심보조"]},
+
+    {"code": "menstrual_pain", "category": "비뇨/생식", "name_ko": "생리통·부인과", "name_en": "Menstrual Pain and Gynecology", "keywords": ["월경통", "생리불순", "갱년기", "하복부냉증"]},
+    {"code": "edema_urinary", "category": "비뇨/생식", "name_ko": "부종·배뇨장애", "name_en": "Edema and Urinary Care", "keywords": ["붓기", "신장기능", "빈뇨", "방광염보조"]},
+
+    {"code": "eye_fatigue", "category": "안이비인후", "name_ko": "눈의 피로·안구건조", "name_en": "Eye Strain and Dry Eyes", "keywords": ["시력피로", "눈침침함", "눈충혈"]},
+    {"code": "tinnitus_ear", "category": "안이비인후", "name_ko": "이명·귀먹먹함", "name_en": "Tinnitus and Ear Discomfort", "keywords": ["귀울림", "난청보조"]},
+    {"code": "toothache_jaw", "category": "안이비인후", "name_ko": "치통·턱관절통", "name_en": "Toothache and TMJ Pain", "keywords": ["잇몸통증", "안면마비보조", "턱통증"]},
+
+    {"code": "fatigue_vitality", "category": "전신/면역", "name_ko": "피로회복·원기보강", "name_en": "Fatigue Recovery and Vitality", "keywords": ["만성피로", "기력저하", "면역력", "컨디션회복"]},
+    {"code": "liver_detox", "category": "전신/면역", "name_ko": "간 피로·숙취", "name_en": "Liver Fatigue and Hangover", "keywords": ["해독", "피로누적", "술병"]},
+    {"code": "weight_appetite", "category": "전신/면역", "name_ko": "식욕조절·대사", "name_en": "Appetite and Metabolism", "keywords": ["다이어트", "식욕억제", "과식", "신진대사"]},
+    {"code": "skin_allergy", "category": "전신/면역", "name_ko": "피부 트러블·알레르기", "name_en": "Skin and Allergy", "keywords": ["두드러기", "가려움", "습진", "여드름", "아토피보조"]}
+  ]
+}

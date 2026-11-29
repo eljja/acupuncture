@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "acupuncture-db"
+version = "0.1.0"
+description = "Structured database for Koryo Hand Therapy (수지침), TCM acupressure (전신 경혈·지압), and foot reflexology (발바닥 반사구)"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

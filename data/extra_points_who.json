@@ -1,0 +1,1655 @@
+[
+  {
+    "code": "EX-HN1",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "head_top",
+    "name_ko": "사신총",
+    "name_hanja": "四神聰",
+    "name_en": "Sishencong",
+    "aliases": [
+      "Sishencong"
+    ],
+    "is_key_point": true,
+    "anatomical_location": "백회(GV20) 전후좌우 각 1촌 네 지점",
+    "location_method": "백회(GV20) 전후좌우 각 1촌 네 지점",
+    "proportional_measure": "WHO 표준 경외기혈 EX-HN1",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "불면증, 두통, 어지럼증, 기억력·집중력 보조 경외기혈",
+    "coordinates": [
+      {
+        "view_code": "head_face",
+        "x": 0.5,
+        "y": 0.11,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "사신총"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "insomnia",
+        "relevance": 3,
+        "efficacy_detail": "백회와 병용해 불면·신경쇠약 완화"
+      },
+      {
+        "symptom_code": "headache",
+        "relevance": 3,
+        "efficacy_detail": "정수리 두통 및 어지럼증 완화"
+      }
+    ]
+  },
+  {
+    "code": "EX-HN2",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "head_top",
+    "name_ko": "당양",
+    "name_hanja": "當陽",
+    "name_en": "Dangyang",
+    "aliases": [
+      "Dangyang"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "동공 수직선상 앞머리카락 경계 위로 1촌",
+    "location_method": "동공 수직선상 앞머리카락 경계 위로 1촌",
+    "proportional_measure": "WHO 표준 경외기혈 EX-HN2",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "앞머리 두통, 어지럼증, 비염·코막힘 완화",
+    "coordinates": [
+      {
+        "view_code": "head_face",
+        "x": 0.39,
+        "y": 0.25,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "당양"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "headache",
+        "relevance": 2,
+        "efficacy_detail": "전두부 두통 완화"
+      },
+      {
+        "symptom_code": "nasal_congestion",
+        "relevance": 2,
+        "efficacy_detail": "코막힘 완화"
+      }
+    ]
+  },
+  {
+    "code": "EX-HN4",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "face",
+    "name_ko": "어요",
+    "name_hanja": "魚腰",
+    "name_en": "Yuyao",
+    "aliases": [
+      "Yuyao"
+    ],
+    "is_key_point": true,
+    "anatomical_location": "정면을 볼 때 동공 직상방 눈썹 정중앙 오목부",
+    "location_method": "정면을 볼 때 동공 직상방 눈썹 정중앙 오목부",
+    "proportional_measure": "WHO 표준 경외기혈 EX-HN4",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "눈의 피로, 눈꺼풀 떨림, 안구건조 완화 대표 기혈",
+    "coordinates": [
+      {
+        "view_code": "head_face",
+        "x": 0.39,
+        "y": 0.41,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "어요"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "eye_fatigue",
+        "relevance": 3,
+        "efficacy_detail": "안구 피로와 눈꺼풀 경련 완화"
+      }
+    ]
+  },
+  {
+    "code": "EX-HN6",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "ear",
+    "name_ko": "이첨",
+    "name_hanja": "耳尖",
+    "name_en": "Erjian",
+    "aliases": [
+      "Erjian"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "귀를 앞으로 접었을 때 귓바퀴 최상단 정점",
+    "location_method": "귀를 앞으로 접었을 때 귓바퀴 최상단 정점",
+    "proportional_measure": "WHO 표준 경외기혈 EX-HN6",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "눈 충혈, 편두통, 발열, 혈압 상승 안정",
+    "coordinates": [
+      {
+        "view_code": "ear_lateral",
+        "x": 0.48,
+        "y": 0.08,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "이첨"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "hypertension_support",
+        "relevance": 3,
+        "efficacy_detail": "상열감·혈압 상승 완화"
+      },
+      {
+        "symptom_code": "eye_fatigue",
+        "relevance": 2,
+        "efficacy_detail": "눈 충혈 완화"
+      }
+    ]
+  },
+  {
+    "code": "EX-HN7",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "face",
+    "name_ko": "구후",
+    "name_hanja": "球後",
+    "name_en": "Qiuhou",
+    "aliases": [
+      "Qiuhou"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "안와 하연 바깥쪽 1/4과 안쪽 3/4 경계점",
+    "location_method": "안와 하연 바깥쪽 1/4과 안쪽 3/4 경계점",
+    "proportional_measure": "WHO 표준 경외기혈 EX-HN7",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "눈의 피로, 시야 흐림 및 안구 건조 보조",
+    "coordinates": [
+      {
+        "view_code": "head_face",
+        "x": 0.36,
+        "y": 0.5,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "구후"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "eye_fatigue",
+        "relevance": 3,
+        "efficacy_detail": "안구 주변 혈류 개선"
+      }
+    ]
+  },
+  {
+    "code": "EX-HN8",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "face",
+    "name_ko": "상영향(비통)",
+    "name_hanja": "上迎香",
+    "name_en": "Shangyingxiang",
+    "aliases": [
+      "Shangyingxiang"
+    ],
+    "is_key_point": true,
+    "anatomical_location": "코뼈와 코연골 경계 부근 팔자주름 상단 끝",
+    "location_method": "코뼈와 코연골 경계 부근 팔자주름 상단 끝",
+    "proportional_measure": "WHO 표준 경외기혈 EX-HN8",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "알레르기 비염, 코막힘, 축농증 특효 경외기혈",
+    "coordinates": [
+      {
+        "view_code": "head_face",
+        "x": 0.44,
+        "y": 0.56,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "상영향(비통)"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "nasal_congestion",
+        "relevance": 3,
+        "efficacy_detail": "비통혈로 불리며 코막힘 즉각 완화"
+      }
+    ]
+  },
+  {
+    "code": "EX-HN9",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "face",
+    "name_ko": "내영향",
+    "name_hanja": "內迎香",
+    "name_en": "Neiyingxiang",
+    "aliases": [
+      "Neiyingxiang"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "콧구멍 안쪽 점막(비연골 하단) 부위",
+    "location_method": "콧구멍 안쪽 점막(비연골 하단) 부위",
+    "proportional_measure": "WHO 표준 경외기혈 EX-HN9",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "심한 코막힘, 열성 비염 및 눈 충혈 보조(지압은 외부 영향혈 권장)",
+    "coordinates": [
+      {
+        "view_code": "head_face",
+        "x": 0.48,
+        "y": 0.6,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "내영향"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "nasal_congestion",
+        "relevance": 2,
+        "efficacy_detail": "비강 울혈 해소"
+      }
+    ]
+  },
+  {
+    "code": "EX-HN10",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "face",
+    "name_ko": "취천",
+    "name_hanja": "聚泉",
+    "name_en": "Juquan",
+    "aliases": [
+      "Juquan"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "혀 등 정중앙(구강 내 기혈)",
+    "location_method": "혀 등 정중앙(구강 내 기혈)",
+    "proportional_measure": "WHO 표준 경외기혈 EX-HN10",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "기침, 천식 및 구강 건조 보조",
+    "coordinates": [
+      {
+        "view_code": "head_face",
+        "x": 0.5,
+        "y": 0.72,
+        "side": "midline",
+        "precision": "exact",
+        "anchor_landmark": "취천"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "cough_asthma",
+        "relevance": 2,
+        "efficacy_detail": "기침·천식 보조"
+      }
+    ]
+  },
+  {
+    "code": "EX-HN11",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "face",
+    "name_ko": "해천",
+    "name_hanja": "海泉",
+    "name_en": "Haiquan",
+    "aliases": [
+      "Haiquan"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "혀 아래 설소대 중앙(구강 내 기혈)",
+    "location_method": "혀 아래 설소대 중앙(구강 내 기혈)",
+    "proportional_measure": "WHO 표준 경외기혈 EX-HN11",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "구강 건조, 목마름 및 딸꾹질 보조",
+    "coordinates": [
+      {
+        "view_code": "head_face",
+        "x": 0.5,
+        "y": 0.73,
+        "side": "midline",
+        "precision": "exact",
+        "anchor_landmark": "해천"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "nausea_motion",
+        "relevance": 2,
+        "efficacy_detail": "딸꾹질·구역감 보조"
+      }
+    ]
+  },
+  {
+    "code": "EX-HN12",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "face",
+    "name_ko": "금진",
+    "name_hanja": "金津",
+    "name_en": "Jinjin",
+    "aliases": [
+      "Jinjin"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "혀 아래 좌측 정맥 부위",
+    "location_method": "혀 아래 좌측 정맥 부위",
+    "proportional_measure": "WHO 표준 경외기혈 EX-HN12",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "구내염, 인후 부종 및 구토 보조",
+    "coordinates": [
+      {
+        "view_code": "head_face",
+        "x": 0.48,
+        "y": 0.74,
+        "side": "left",
+        "precision": "exact",
+        "anchor_landmark": "금진"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "cough_asthma",
+        "relevance": 2,
+        "efficacy_detail": "인후 부종 보조"
+      }
+    ]
+  },
+  {
+    "code": "EX-HN13",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "face",
+    "name_ko": "옥액",
+    "name_hanja": "玉液",
+    "name_en": "Yuye",
+    "aliases": [
+      "Yuye"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "혀 아래 우측 정맥 부위",
+    "location_method": "혀 아래 우측 정맥 부위",
+    "proportional_measure": "WHO 표준 경외기혈 EX-HN13",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "구내염, 갈증 및 인후 불편감 보조",
+    "coordinates": [
+      {
+        "view_code": "head_face",
+        "x": 0.52,
+        "y": 0.74,
+        "side": "right",
+        "precision": "exact",
+        "anchor_landmark": "옥액"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "cough_asthma",
+        "relevance": 2,
+        "efficacy_detail": "인후 불편감 보조"
+      }
+    ]
+  },
+  {
+    "code": "EX-HN14",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "neck",
+    "name_ko": "예명",
+    "name_hanja": "翳明",
+    "name_en": "Yiming",
+    "aliases": [
+      "Yiming"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "예풍(TE17)에서 뒤쪽으로 1촌, 유양돌기 하연",
+    "location_method": "예풍(TE17)에서 뒤쪽으로 1촌, 유양돌기 하연",
+    "proportional_measure": "WHO 표준 경외기혈 EX-HN14",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "불면증, 이명, 눈 피로 및 어지럼증 완화",
+    "coordinates": [
+      {
+        "view_code": "body_back",
+        "x": 0.45,
+        "y": 0.14,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "예명"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "insomnia",
+        "relevance": 3,
+        "efficacy_detail": "불면증과 신경 긴장 완화"
+      },
+      {
+        "symptom_code": "tinnitus_ear",
+        "relevance": 2,
+        "efficacy_detail": "이명·귀울림 완화"
+      },
+      {
+        "symptom_code": "eye_fatigue",
+        "relevance": 2,
+        "efficacy_detail": "눈 피로 개선"
+      }
+    ]
+  },
+  {
+    "code": "EX-HN15",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "neck",
+    "name_ko": "경백로",
+    "name_hanja": "頸百勞",
+    "name_en": "Jingbailao",
+    "aliases": [
+      "Jingbailao"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "대추(GV14) 위로 2촌, 정중선 양옆 1촌",
+    "location_method": "대추(GV14) 위로 2촌, 정중선 양옆 1촌",
+    "proportional_measure": "WHO 표준 경외기혈 EX-HN15",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "뒷목 뻣뻣함, 거북목, 기침 및 목 결림 완화",
+    "coordinates": [
+      {
+        "view_code": "body_back",
+        "x": 0.48,
+        "y": 0.17,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "경백로"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "neck_shoulder_pain",
+        "relevance": 3,
+        "efficacy_detail": "뒷목 뻣뻣함과 경추 통증 완화"
+      },
+      {
+        "symptom_code": "cough_asthma",
+        "relevance": 2,
+        "efficacy_detail": "만성 기침 보조"
+      }
+    ]
+  },
+  {
+    "code": "EX-HN16",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "neck",
+    "name_ko": "안면",
+    "name_hanja": "安眠",
+    "name_en": "Anmian",
+    "aliases": [
+      "Anmian"
+    ],
+    "is_key_point": true,
+    "anatomical_location": "예풍(TE17)과 풍지(GB20)의 정확히 중간 지점",
+    "location_method": "예풍(TE17)과 풍지(GB20)의 정확히 중간 지점",
+    "proportional_measure": "WHO 표준 경외기혈 EX-HN16",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "불면증, 두통, 어지럼증 및 스트레스 완화 대표 특효혈",
+    "coordinates": [
+      {
+        "view_code": "body_back",
+        "x": 0.44,
+        "y": 0.14,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "안면"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "insomnia",
+        "relevance": 3,
+        "efficacy_detail": "이름 그대로 편안한 수면을 돕는 불면증 특효 기혈"
+      },
+      {
+        "symptom_code": "stress_anxiety",
+        "relevance": 2,
+        "efficacy_detail": "불안·초조 완화"
+      },
+      {
+        "symptom_code": "headache",
+        "relevance": 2,
+        "efficacy_detail": "긴장성 두통 완화"
+      }
+    ]
+  },
+  {
+    "code": "EX-CA1",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "abdomen",
+    "name_ko": "자궁",
+    "name_hanja": "子宮",
+    "name_en": "Zigong",
+    "aliases": [
+      "Zigong"
+    ],
+    "is_key_point": true,
+    "anatomical_location": "하복부 중극(CV3, 배꼽 아래 4촌) 양옆 3촌",
+    "location_method": "하복부 중극(CV3, 배꼽 아래 4촌) 양옆 3촌",
+    "proportional_measure": "WHO 표준 경외기혈 EX-CA1",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "생리통, 생리불순 및 하복부 냉증 특효 경외기혈",
+    "coordinates": [
+      {
+        "view_code": "body_front",
+        "x": 0.45,
+        "y": 0.54,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "자궁"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "menstrual_pain",
+        "relevance": 3,
+        "efficacy_detail": "자궁 순환을 돕는 생리통 대표 기혈"
+      }
+    ]
+  },
+  {
+    "code": "EX-CA2",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "abdomen",
+    "name_ko": "위상",
+    "name_hanja": "胃上",
+    "name_en": "Weishang",
+    "aliases": [
+      "Weishang"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "배꼽 위로 2촌(하완)에서 양옆 4촌",
+    "location_method": "배꼽 위로 2촌(하완)에서 양옆 4촌",
+    "proportional_measure": "WHO 표준 경외기혈 EX-CA2",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "위하수, 소화불량 및 복부 팽만 완화",
+    "coordinates": [
+      {
+        "view_code": "body_front",
+        "x": 0.43,
+        "y": 0.42,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "위상"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "indigestion",
+        "relevance": 2,
+        "efficacy_detail": "만성 소화불량과 복부 팽만 완화"
+      }
+    ]
+  },
+  {
+    "code": "EX-CA3",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "abdomen",
+    "name_ko": "삼각구",
+    "name_hanja": "三角灸",
+    "name_en": "Sanjiaojiu",
+    "aliases": [
+      "Sanjiaojiu"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "배꼽을 정점으로 정삼각형을 그린 아래 양 꼭짓점",
+    "location_method": "배꼽을 정점으로 정삼각형을 그린 아래 양 꼭짓점",
+    "proportional_measure": "WHO 표준 경외기혈 EX-CA3",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "냉복통, 장 산통 및 설사 보조(온열 자극)",
+    "coordinates": [
+      {
+        "view_code": "body_front",
+        "x": 0.47,
+        "y": 0.49,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "삼각구"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "diarrhea_ibs",
+        "relevance": 2,
+        "efficacy_detail": "아랫배 냉통 및 복통 완화"
+      }
+    ]
+  },
+  {
+    "code": "EX-CA4",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "abdomen",
+    "name_ko": "이뇨혈",
+    "name_hanja": "利尿穴",
+    "name_en": "Liniaoxue",
+    "aliases": [
+      "Liniaoxue"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "배꼽과 치골결합 상연의 정중앙(배꼽 아래 2.5촌)",
+    "location_method": "배꼽과 치골결합 상연의 정중앙(배꼽 아래 2.5촌)",
+    "proportional_measure": "WHO 표준 경외기혈 EX-CA4",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "배뇨 곤란, 빈뇨 및 하체 부종 보조",
+    "coordinates": [
+      {
+        "view_code": "body_front",
+        "x": 0.5,
+        "y": 0.5,
+        "side": "midline",
+        "precision": "exact",
+        "anchor_landmark": "이뇨혈"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "edema_urinary",
+        "relevance": 3,
+        "efficacy_detail": "배뇨 기능 및 부종 완화"
+      }
+    ]
+  },
+  {
+    "code": "EX-CA5",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "abdomen",
+    "name_ko": "기문(하복)",
+    "name_hanja": "氣門",
+    "name_en": "Qimen-Abdomen",
+    "aliases": [
+      "Qimen-Abdomen"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "관원(CV4, 배꼽 아래 3촌) 양옆 3촌",
+    "location_method": "관원(CV4, 배꼽 아래 3촌) 양옆 3촌",
+    "proportional_measure": "WHO 표준 경외기혈 EX-CA5",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "하복부 냉증, 생리불순 및 원기 부족 보조",
+    "coordinates": [
+      {
+        "view_code": "body_front",
+        "x": 0.45,
+        "y": 0.52,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "기문(하복)"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "menstrual_pain",
+        "relevance": 2,
+        "efficacy_detail": "하복부 순환 보조"
+      }
+    ]
+  },
+  {
+    "code": "EX-CA6",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "abdomen",
+    "name_ko": "제탁",
+    "name_hanja": "提托",
+    "name_en": "Tituo",
+    "aliases": [
+      "Tituo"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "관원(CV4) 양옆 4촌 하복부 외측",
+    "location_method": "관원(CV4) 양옆 4촌 하복부 외측",
+    "proportional_measure": "WHO 표준 경외기혈 EX-CA6",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "하복부 팽만, 생리통 및 골반 하수감 보조",
+    "coordinates": [
+      {
+        "view_code": "body_front",
+        "x": 0.43,
+        "y": 0.53,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "제탁"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "menstrual_pain",
+        "relevance": 2,
+        "efficacy_detail": "하복부 묵직함 완화"
+      }
+    ]
+  },
+  {
+    "code": "EX-B1",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "upper_back",
+    "name_ko": "정천",
+    "name_hanja": "定喘",
+    "name_en": "Dingchuan",
+    "aliases": [
+      "Dingchuan"
+    ],
+    "is_key_point": true,
+    "anatomical_location": "대추(GV14, 제7경추 아래)에서 양옆 0.5촌",
+    "location_method": "대추(GV14, 제7경추 아래)에서 양옆 0.5촌",
+    "proportional_measure": "WHO 표준 경외기혈 EX-B1",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "기침, 천식, 숨참 및 뒷목 결림 특효 경외기혈",
+    "coordinates": [
+      {
+        "view_code": "body_back",
+        "x": 0.48,
+        "y": 0.19,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "정천"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "cough_asthma",
+        "relevance": 3,
+        "efficacy_detail": "천식과 기침을 진정시키는 특효 기혈"
+      },
+      {
+        "symptom_code": "neck_shoulder_pain",
+        "relevance": 2,
+        "efficacy_detail": "목·어깨 상부 긴장 완화"
+      }
+    ]
+  },
+  {
+    "code": "EX-B2",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "upper_back",
+    "name_ko": "협척(화타협척)",
+    "name_hanja": "夾脊",
+    "name_en": "Jiaji",
+    "aliases": [
+      "Jiaji"
+    ],
+    "is_key_point": true,
+    "anatomical_location": "제1흉추부터 제5요추까지 각 척추 극돌기 아래 양옆 0.5촌(양측 34혈)",
+    "location_method": "제1흉추부터 제5요추까지 각 척추 극돌기 아래 양옆 0.5촌(양측 34혈)",
+    "proportional_measure": "WHO 표준 경외기혈 EX-B2",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "척추 전반 통증, 요통, 등 결림 및 자율신경 조절 핵심 기혈",
+    "coordinates": [
+      {
+        "view_code": "body_back",
+        "x": 0.48,
+        "y": 0.34,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "협척(화타협척)"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "low_back_pain",
+        "relevance": 3,
+        "efficacy_detail": "척추 양옆 심부 근육 이완과 요통 완화"
+      },
+      {
+        "symptom_code": "neck_shoulder_pain",
+        "relevance": 2,
+        "efficacy_detail": "등·어깨 척추 긴장 해소"
+      }
+    ]
+  },
+  {
+    "code": "EX-B3",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "upper_back",
+    "name_ko": "위완하수",
+    "name_hanja": "胃脘下兪",
+    "name_en": "Weiwanxiashu",
+    "aliases": [
+      "Weiwanxiashu"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "제8흉추 극돌기 아래 양옆 1.5촌",
+    "location_method": "제8흉추 극돌기 아래 양옆 1.5촌",
+    "proportional_measure": "WHO 표준 경외기혈 EX-B3",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "위통, 소화불량, 갈증 및 췌장 대사 보조",
+    "coordinates": [
+      {
+        "view_code": "body_back",
+        "x": 0.46,
+        "y": 0.31,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "위완하수"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "gastritis_heartburn",
+        "relevance": 3,
+        "efficacy_detail": "위통·속쓰림 배후 특효혈"
+      },
+      {
+        "symptom_code": "indigestion",
+        "relevance": 2,
+        "efficacy_detail": "소화불량 완화"
+      }
+    ]
+  },
+  {
+    "code": "EX-B4",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "lower_back",
+    "name_ko": "비근",
+    "name_hanja": "痞根",
+    "name_en": "Pigen",
+    "aliases": [
+      "Pigen"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "제1요추 극돌기 아래 양옆 3.5촌",
+    "location_method": "제1요추 극돌기 아래 양옆 3.5촌",
+    "proportional_measure": "WHO 표준 경외기혈 EX-B4",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "허리 옆구리 통증, 소화 정체 및 복부 팽만 완화",
+    "coordinates": [
+      {
+        "view_code": "body_back",
+        "x": 0.43,
+        "y": 0.41,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "비근"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "low_back_pain",
+        "relevance": 2,
+        "efficacy_detail": "요추 상부·옆구리 통증 완화"
+      },
+      {
+        "symptom_code": "indigestion",
+        "relevance": 2,
+        "efficacy_detail": "만성 소화 정체 완화"
+      }
+    ]
+  },
+  {
+    "code": "EX-B5",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "lower_back",
+    "name_ko": "하극수",
+    "name_hanja": "下極兪",
+    "name_en": "Xiajishu",
+    "aliases": [
+      "Xiajishu"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "허리 제3요추 극돌기 바로 아래 정중선",
+    "location_method": "허리 제3요추 극돌기 바로 아래 정중선",
+    "proportional_measure": "WHO 표준 경외기혈 EX-B5",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "요통, 복통, 설사 및 배뇨 불편 완화",
+    "coordinates": [
+      {
+        "view_code": "body_back",
+        "x": 0.5,
+        "y": 0.45,
+        "side": "midline",
+        "precision": "exact",
+        "anchor_landmark": "하극수"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "low_back_pain",
+        "relevance": 3,
+        "efficacy_detail": "요추 중앙 통증 완화"
+      },
+      {
+        "symptom_code": "diarrhea_ibs",
+        "relevance": 2,
+        "efficacy_detail": "장 기능 개선"
+      }
+    ]
+  },
+  {
+    "code": "EX-UE1",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "elbow",
+    "name_ko": "주첨",
+    "name_hanja": "肘尖",
+    "name_en": "Zhoujian",
+    "aliases": [
+      "Zhoujian"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "팔꿈치를 구부렸을 때 가장 뾰족하게 튀어나오는 척골 주두 정점",
+    "location_method": "팔꿈치를 구부렸을 때 가장 뾰족하게 튀어나오는 척골 주두 정점",
+    "proportional_measure": "WHO 표준 경외기혈 EX-UE1",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "팔꿈치 통증, 림프 부종 및 피부 종기 보조",
+    "coordinates": [
+      {
+        "view_code": "body_back",
+        "x": 0.24,
+        "y": 0.37,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "주첨"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "arm_wrist_pain",
+        "relevance": 2,
+        "efficacy_detail": "팔꿈치 관절 불편감 완화"
+      }
+    ]
+  },
+  {
+    "code": "EX-UE2",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "forearm",
+    "name_ko": "이백",
+    "name_hanja": "二白",
+    "name_en": "Erbai",
+    "aliases": [
+      "Erbai"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "손목 안쪽 주름 위 4촌, 요측수근굴근건 양옆 두 지점",
+    "location_method": "손목 안쪽 주름 위 4촌, 요측수근굴근건 양옆 두 지점",
+    "proportional_measure": "WHO 표준 경외기혈 EX-UE2",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "전완 통증, 치질 순환 보조 및 흉부 답답함 완화",
+    "coordinates": [
+      {
+        "view_code": "body_front",
+        "x": 0.21,
+        "y": 0.44,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "이백"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "arm_wrist_pain",
+        "relevance": 2,
+        "efficacy_detail": "팔뚝 앞쪽 피로 완화"
+      }
+    ]
+  },
+  {
+    "code": "EX-UE3",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "wrist",
+    "name_ko": "중천",
+    "name_hanja": "中泉",
+    "name_en": "Zhongquan",
+    "aliases": [
+      "Zhongquan"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "손등 손목 가로주름 위 양계(LI5)와 양지(TE4) 사이 오목부",
+    "location_method": "손등 손목 가로주름 위 양계(LI5)와 양지(TE4) 사이 오목부",
+    "proportional_measure": "WHO 표준 경외기혈 EX-UE3",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "손목 통증, 가슴 답답함 및 위통 보조",
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.6,
+        "y": 0.85,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "중천"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "arm_wrist_pain",
+        "relevance": 3,
+        "efficacy_detail": "손목 관절 시큰거림 완화"
+      },
+      {
+        "symptom_code": "gastritis_heartburn",
+        "relevance": 2,
+        "efficacy_detail": "위경련 보조"
+      }
+    ]
+  },
+  {
+    "code": "EX-UE4",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "finger_middle",
+    "name_ko": "중괴",
+    "name_hanja": "中魁",
+    "name_en": "Zhongkui",
+    "aliases": [
+      "Zhongkui"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "중지 손등 중간 관절(PIP) 정중앙",
+    "location_method": "중지 손등 중간 관절(PIP) 정중앙",
+    "proportional_measure": "WHO 표준 경외기혈 EX-UE4",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "메스꺼움, 딸꾹질, 구토 및 치통 보조",
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.5,
+        "y": 0.29,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "중괴"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "nausea_motion",
+        "relevance": 2,
+        "efficacy_detail": "구역감과 딸꾹질 완화"
+      }
+    ]
+  },
+  {
+    "code": "EX-UE5",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "finger_thumb",
+    "name_ko": "대골공",
+    "name_hanja": "大骨空",
+    "name_en": "Dagukong",
+    "aliases": [
+      "Dagukong"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "엄지손가락 손등 관절 가로주름 정중앙",
+    "location_method": "엄지손가락 손등 관절 가로주름 정중앙",
+    "proportional_measure": "WHO 표준 경외기혈 EX-UE5",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "눈 피로, 눈 충혈 및 구토·설사 보조",
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.84,
+        "y": 0.54,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "대골공"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "eye_fatigue",
+        "relevance": 2,
+        "efficacy_detail": "눈 피로와 충혈 완화"
+      }
+    ]
+  },
+  {
+    "code": "EX-UE6",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "finger_pinky",
+    "name_ko": "소골공",
+    "name_hanja": "小骨空",
+    "name_en": "Xiaogukong",
+    "aliases": [
+      "Xiaogukong"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "새끼손가락 손등 중간 관절(PIP) 정중앙",
+    "location_method": "새끼손가락 손등 중간 관절(PIP) 정중앙",
+    "proportional_measure": "WHO 표준 경외기혈 EX-UE6",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "눈 피로, 인후통 및 손가락 관절 통증 완화",
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.19,
+        "y": 0.34,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "소골공"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "eye_fatigue",
+        "relevance": 2,
+        "efficacy_detail": "눈 피로 보조"
+      },
+      {
+        "symptom_code": "arm_wrist_pain",
+        "relevance": 2,
+        "efficacy_detail": "손가락 뻣뻣함 완화"
+      }
+    ]
+  },
+  {
+    "code": "EX-UE7",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "hand_dorsum",
+    "name_ko": "요통점",
+    "name_hanja": "腰痛點",
+    "name_en": "Yaotongxue",
+    "aliases": [
+      "Yaotongxue"
+    ],
+    "is_key_point": true,
+    "anatomical_location": "손등 제2·3중수골 사이와 제4·5중수골 사이 중점 두 곳",
+    "location_method": "손등 제2·3중수골 사이와 제4·5중수골 사이 중점 두 곳",
+    "proportional_measure": "WHO 표준 경외기혈 EX-UE7",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "급성 요통(허리 삐끗함) 완화의 최대표 손등 특효 기혈",
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.58,
+        "y": 0.65,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "요통점"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "low_back_pain",
+        "relevance": 3,
+        "efficacy_detail": "급성 요추 염좌 시 즉각 활용하는 대표 특효 기혈"
+      }
+    ]
+  },
+  {
+    "code": "EX-UE8",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "hand_dorsum",
+    "name_ko": "외노궁(낙침혈)",
+    "name_hanja": "外勞宮(落枕)",
+    "name_en": "Wailaogong",
+    "aliases": [
+      "Wailaogong"
+    ],
+    "is_key_point": true,
+    "anatomical_location": "손등 제2·3중수골 사이, 손가락 뿌리 관절에서 손목 쪽으로 0.5촌",
+    "location_method": "손등 제2·3중수골 사이, 손가락 뿌리 관절에서 손목 쪽으로 0.5촌",
+    "proportional_measure": "WHO 표준 경외기혈 EX-UE8",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "낙침(자고 일어난 뒤 목 안 돌아감), 어깨결림, 손 저림 특효 기혈",
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.59,
+        "y": 0.54,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "외노궁(낙침혈)"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "neck_shoulder_pain",
+        "relevance": 3,
+        "efficacy_detail": "낙침혈로 불리며 급성 목 뻣뻣함 완화의 최핵심 기혈"
+      },
+      {
+        "symptom_code": "arm_wrist_pain",
+        "relevance": 2,
+        "efficacy_detail": "손등·손가락 저림 완화"
+      }
+    ]
+  },
+  {
+    "code": "EX-UE10",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "hand_palm",
+    "name_ko": "사봉",
+    "name_hanja": "四縫",
+    "name_en": "Sifeng",
+    "aliases": [
+      "Sifeng"
+    ],
+    "is_key_point": true,
+    "anatomical_location": "검지·중지·약지·소지 손바닥 쪽 중간 관절 가로주름 정중앙(4개 지점)",
+    "location_method": "검지·중지·약지·소지 손바닥 쪽 중간 관절 가로주름 정중앙(4개 지점)",
+    "proportional_measure": "WHO 표준 경외기혈 EX-UE10",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "소화불량, 식욕부진, 만성 위장 허약 및 기침 완화 특효 기혈",
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.5,
+        "y": 0.29,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "사봉"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "indigestion",
+        "relevance": 3,
+        "efficacy_detail": "소화불량과 식욕부진 개선 대표 기혈"
+      },
+      {
+        "symptom_code": "cough_asthma",
+        "relevance": 2,
+        "efficacy_detail": "기침·가래 보조"
+      }
+    ]
+  },
+  {
+    "code": "EX-LE1",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "thigh",
+    "name_ko": "관골",
+    "name_hanja": "髖骨",
+    "name_en": "Kuangu",
+    "aliases": [
+      "Kuangu"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "양구(ST34) 양옆 1.5촌(허벅지 하단 무릎 위)",
+    "location_method": "양구(ST34) 양옆 1.5촌(허벅지 하단 무릎 위)",
+    "proportional_measure": "WHO 표준 경외기혈 EX-LE1",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "무릎 통증 및 하지 피로 완화",
+    "coordinates": [
+      {
+        "view_code": "body_front",
+        "x": 0.42,
+        "y": 0.67,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "관골"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "knee_leg_pain",
+        "relevance": 2,
+        "efficacy_detail": "무릎·허벅지 통증 완화"
+      }
+    ]
+  },
+  {
+    "code": "EX-LE2",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "knee",
+    "name_ko": "학정",
+    "name_hanja": "鶴頂",
+    "name_en": "Heding",
+    "aliases": [
+      "Heding"
+    ],
+    "is_key_point": true,
+    "anatomical_location": "무릎뼈(슬개골) 위쪽 테두리 정중앙 오목부",
+    "location_method": "무릎뼈(슬개골) 위쪽 테두리 정중앙 오목부",
+    "proportional_measure": "WHO 표준 경외기혈 EX-LE2",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "무릎 관절 통증, 시큰거림 및 다리 힘 빠짐 완화 대표 기혈",
+    "coordinates": [
+      {
+        "view_code": "body_front",
+        "x": 0.42,
+        "y": 0.7,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "학정"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "knee_leg_pain",
+        "relevance": 3,
+        "efficacy_detail": "무릎 상부 통증 및 관절 기능 회복 대표 기혈"
+      }
+    ]
+  },
+  {
+    "code": "EX-LE3",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "thigh",
+    "name_ko": "백충와",
+    "name_hanja": "百蟲窩",
+    "name_en": "Baichongwo",
+    "aliases": [
+      "Baichongwo"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "혈해(SP10) 위로 1촌, 슬개골 내상연 위 3촌",
+    "location_method": "혈해(SP10) 위로 1촌, 슬개골 내상연 위 3촌",
+    "proportional_measure": "WHO 표준 경외기혈 EX-LE3",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "피부 가려움, 두드러기, 습진 및 무릎 통증 완화",
+    "coordinates": [
+      {
+        "view_code": "body_front",
+        "x": 0.44,
+        "y": 0.65,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "백충와"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "skin_allergy",
+        "relevance": 3,
+        "efficacy_detail": "두드러기·가려움증 완화 대표 기혈"
+      },
+      {
+        "symptom_code": "knee_leg_pain",
+        "relevance": 2,
+        "efficacy_detail": "무릎 통증 보조"
+      }
+    ]
+  },
+  {
+    "code": "EX-LE4",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "knee",
+    "name_ko": "내슬안",
+    "name_hanja": "內膝眼",
+    "name_en": "Neixiyan",
+    "aliases": [
+      "Neixiyan"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "무릎을 굽혔을 때 슬개건 안쪽 오목한 보조개",
+    "location_method": "무릎을 굽혔을 때 슬개건 안쪽 오목한 보조개",
+    "proportional_measure": "WHO 표준 경외기혈 EX-LE4",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "무릎 내측 관절 통증 및 부종 완화",
+    "coordinates": [
+      {
+        "view_code": "body_front",
+        "x": 0.43,
+        "y": 0.72,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "내슬안"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "knee_leg_pain",
+        "relevance": 3,
+        "efficacy_detail": "무릎 관절 통증 완화"
+      }
+    ]
+  },
+  {
+    "code": "EX-LE6",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "lower_leg",
+    "name_ko": "담낭혈",
+    "name_hanja": "膽囊穴",
+    "name_en": "Dannangxue",
+    "aliases": [
+      "Dannangxue"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "양릉천(GB34) 바로 아래 1~2촌 압통점",
+    "location_method": "양릉천(GB34) 바로 아래 1~2촌 압통점",
+    "proportional_measure": "WHO 표준 경외기혈 EX-LE6",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "옆구리 통증, 지방 소화불량 및 담낭 불편감 보조",
+    "coordinates": [
+      {
+        "view_code": "body_front",
+        "x": 0.38,
+        "y": 0.78,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "담낭혈"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "indigestion",
+        "relevance": 2,
+        "efficacy_detail": "기름진 음식 소화불량 완화"
+      },
+      {
+        "symptom_code": "liver_detox",
+        "relevance": 2,
+        "efficacy_detail": "간담 순환 보조"
+      }
+    ]
+  },
+  {
+    "code": "EX-LE7",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "lower_leg",
+    "name_ko": "난미혈",
+    "name_hanja": "闌尾穴",
+    "name_en": "Lanweixue",
+    "aliases": [
+      "Lanweixue"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "족삼리(ST36) 바로 아래 약 2촌 압통점",
+    "location_method": "족삼리(ST36) 바로 아래 약 2촌 압통점",
+    "proportional_measure": "WHO 표준 경외기혈 EX-LE7",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "만성 복통, 소화불량 및 장 기능 조절(급성 충수염은 응급 수술 대상)",
+    "coordinates": [
+      {
+        "view_code": "body_front",
+        "x": 0.39,
+        "y": 0.8,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "난미혈"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "diarrhea_ibs",
+        "relevance": 2,
+        "efficacy_detail": "복통 및 장 기능 보조"
+      },
+      {
+        "symptom_code": "indigestion",
+        "relevance": 2,
+        "efficacy_detail": "소화불량 보조"
+      }
+    ]
+  },
+  {
+    "code": "EX-LE8",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "ankle",
+    "name_ko": "내과첨",
+    "name_hanja": "內踝尖",
+    "name_en": "Neihuaijian",
+    "aliases": [
+      "Neihuaijian"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "안쪽 복사뼈 가장 높이 솟은 정점",
+    "location_method": "안쪽 복사뼈 가장 높이 솟은 정점",
+    "proportional_measure": "WHO 표준 경외기혈 EX-LE8",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "발목 내측 통증, 종아리 쥐 및 치통 보조",
+    "coordinates": [
+      {
+        "view_code": "foot_dorsum",
+        "x": 0.28,
+        "y": 0.8,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "내과첨"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "knee_leg_pain",
+        "relevance": 2,
+        "efficacy_detail": "발목·종아리 경련 완화"
+      }
+    ]
+  },
+  {
+    "code": "EX-LE9",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "ankle",
+    "name_ko": "외과첨",
+    "name_hanja": "外踝尖",
+    "name_en": "Waihuaijian",
+    "aliases": [
+      "Waihuaijian"
+    ],
+    "is_key_point": false,
+    "anatomical_location": "바깥쪽 복사뼈 가장 높이 솟은 정점",
+    "location_method": "바깥쪽 복사뼈 가장 높이 솟은 정점",
+    "proportional_measure": "WHO 표준 경외기혈 EX-LE9",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "발목 외측 피로, 종아리 쥐 및 요통 보조",
+    "coordinates": [
+      {
+        "view_code": "foot_dorsum",
+        "x": 0.72,
+        "y": 0.8,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "외과첨"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "knee_leg_pain",
+        "relevance": 2,
+        "efficacy_detail": "발목·다리 쥐 완화"
+      }
+    ]
+  },
+  {
+    "code": "EX-LE10",
+    "tradition_code": "tcm_acupressure",
+    "meridian_code": "EX",
+    "region_code": "foot_dorsum",
+    "name_ko": "팔풍",
+    "name_hanja": "八風",
+    "name_en": "Bafeng",
+    "aliases": [
+      "Bafeng"
+    ],
+    "is_key_point": true,
+    "anatomical_location": "양발 발가락 사이 물갈퀴 4곳씩 총 8개 지점",
+    "location_method": "양발 발가락 사이 물갈퀴 4곳씩 총 8개 지점",
+    "proportional_measure": "WHO 표준 경외기혈 EX-LE10",
+    "stimulation_method": "손끝이나 지압봉으로 30초~1분간 부드럽게 지압",
+    "cautions": "눈·구강·임산부 복부 등 민감 부위는 과도한 자극 금지",
+    "summary": "발 시림(수족냉증), 발 저림, 발등 부종 및 두통 완화 대표 기혈",
+    "coordinates": [
+      {
+        "view_code": "foot_dorsum",
+        "x": 0.53,
+        "y": 0.25,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "팔풍"
+      }
+    ],
+    "effects": [
+      {
+        "symptom_code": "cold_extremities",
+        "relevance": 3,
+        "efficacy_detail": "발끝 말초 혈류 촉진으로 수족냉증 완화"
+      },
+      {
+        "symptom_code": "knee_leg_pain",
+        "relevance": 2,
+        "efficacy_detail": "발 저림과 부종 완화"
+      }
+    ]
+  }
+]

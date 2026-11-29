@@ -1,0 +1,769 @@
+[
+  {
+    "code": "FR-BRAIN",
+    "tradition_code": "foot_reflexology",
+    "meridian_code": "FR",
+    "region_code": "foot_sole",
+    "name_ko": "대뇌·두부 반사구",
+    "name_hanja": "大腦反射區",
+    "name_en": "Brain Reflex Zone",
+    "aliases": ["엄지발가락 지문부"],
+    "is_key_point": true,
+    "anatomical_location": "엄지발가락 바닥 면 전체(지문부 중심)",
+    "location_method": "엄지발가락 끝 바닥의 도톰한 부위",
+    "proportional_measure": "엄지발가락 원위지절 바닥 전체",
+    "stimulation_method": "엄지손가락이나 지압봉으로 발가락 끝을 3~5초씩 부드럽게 압박",
+    "cautions": "과도한 압박으로 피부 손상 주의",
+    "summary": "두통, 불면증, 스트레스 완화 및 두뇌 피로 회복 반사구",
+    "coordinates": [
+      {
+        "view_code": "foot_sole",
+        "x": 0.34,
+        "y": 0.12,
+        "side": "bilateral",
+        "precision": "zone",
+        "zone_polygon": [[0.27, 0.06], [0.41, 0.06], [0.41, 0.18], [0.27, 0.18]],
+        "anchor_landmark": "엄지발가락 지문 중앙"
+      }
+    ],
+    "effects": [
+      {"symptom_code": "headache", "relevance": 3, "efficacy_detail": "긴장성 두통 및 뇌 피로 완화에 대표적으로 활용"},
+      {"symptom_code": "insomnia", "relevance": 2, "efficacy_detail": "신경 흥분을 가라앉혀 숙면 유도"},
+      {"symptom_code": "stress_anxiety", "relevance": 2, "efficacy_detail": "두뇌 긴장 및 스트레스 완화"}
+    ]
+  },
+  {
+    "code": "FR-SINUS",
+    "tradition_code": "foot_reflexology",
+    "meridian_code": "FR",
+    "region_code": "foot_sole",
+    "name_ko": "전두동(부비동) 반사구",
+    "name_hanja": "前頭洞反射區",
+    "name_en": "Frontal Sinus Reflex Zone",
+    "aliases": ["발가락 끝 반사구"],
+    "is_key_point": false,
+    "anatomical_location": "다섯 발가락 끝단 선단부(발톱 바로 아래 바닥)",
+    "location_method": "각 발가락 가장 끝부분을 차례로 누름",
+    "proportional_measure": "제1~5족지 최선단부",
+    "stimulation_method": "손끝으로 각 발가락 끝을 5회씩 가볍게 꾹꾹 눌러 자극",
+    "cautions": "손톱으로 찌르지 않도록 주의",
+    "summary": "코막힘, 비염, 축농증 및 전두부 두통 완화 반사구",
+    "coordinates": [
+      {
+        "view_code": "foot_sole",
+        "x": 0.56,
+        "y": 0.12,
+        "side": "bilateral",
+        "precision": "zone",
+        "zone_polygon": [[0.43, 0.07], [0.76, 0.14], [0.74, 0.19], [0.43, 0.13]],
+        "anchor_landmark": "2~5번째 발가락 선단부"
+      }
+    ],
+    "effects": [
+      {"symptom_code": "nasal_congestion", "relevance": 3, "efficacy_detail": "부비동 울혈을 완화해 코막힘과 비염 증상 개선"},
+      {"symptom_code": "headache", "relevance": 2, "efficacy_detail": "이마 부위 무거운 두통 완화"}
+    ]
+  },
+  {
+    "code": "FR-NECK",
+    "tradition_code": "foot_reflexology",
+    "meridian_code": "FR",
+    "region_code": "foot_sole",
+    "name_ko": "목(경추) 반사구",
+    "name_hanja": "頸部反射區",
+    "name_en": "Neck Reflex Zone",
+    "aliases": ["엄지발가락 뿌리"],
+    "is_key_point": true,
+    "anatomical_location": "엄지발가락 바닥 뿌리 관절(기저부) 주름 부위",
+    "location_method": "엄지발가락과 발볼이 만나는 목처럼 잘록한 관절 바닥",
+    "proportional_measure": "제1족지 근위지절 기저부",
+    "stimulation_method": "엄지발가락 뿌리를 감싸고 좌우로 돌리며 1~2분 지압",
+    "cautions": "염좌·통풍 발작 시 강한 압박 금지",
+    "summary": "목 뻣뻣함, 거북목, 뒷목 긴장성 두통 완화 반사구",
+    "coordinates": [
+      {
+        "view_code": "foot_sole",
+        "x": 0.34,
+        "y": 0.22,
+        "side": "bilateral",
+        "precision": "zone",
+        "zone_polygon": [[0.27, 0.19], [0.42, 0.19], [0.42, 0.25], [0.27, 0.25]],
+        "anchor_landmark": "엄지발가락 뿌리 주름"
+      }
+    ],
+    "effects": [
+      {"symptom_code": "neck_shoulder_pain", "relevance": 3, "efficacy_detail": "경추 주변 근육 긴장 완화 및 목 통증 개선"},
+      {"symptom_code": "headache", "relevance": 2, "efficacy_detail": "목 결림에서 오는 후두부 두통 완화"}
+    ]
+  },
+  {
+    "code": "FR-EYE",
+    "tradition_code": "foot_reflexology",
+    "meridian_code": "FR",
+    "region_code": "foot_sole",
+    "name_ko": "눈 반사구",
+    "name_hanja": "眼反射區",
+    "name_en": "Eye Reflex Zone",
+    "aliases": ["2·3발가락 뿌리"],
+    "is_key_point": true,
+    "anatomical_location": "둘째·셋째 발가락 기저부(뿌리) 바닥 면",
+    "location_method": "2, 3번째 발가락이 발바닥과 연결되는 관절 아래",
+    "proportional_measure": "제2·3중족지절관절 바닥",
+    "stimulation_method": "엄지 끝으로 뿌리 관절을 좌우로 훑으며 1분간 지압",
+    "cautions": "강하게 문질러 물집이 생기지 않도록 주의",
+    "summary": "눈의 피로, 안구건조, 시야 침침함 완화 반사구",
+    "coordinates": [
+      {
+        "view_code": "foot_sole",
+        "x": 0.50,
+        "y": 0.21,
+        "side": "bilateral",
+        "precision": "zone",
+        "zone_polygon": [[0.43, 0.17], [0.57, 0.17], [0.57, 0.25], [0.43, 0.25]],
+        "anchor_landmark": "2·3발가락 뿌리"
+      }
+    ],
+    "effects": [
+      {"symptom_code": "eye_fatigue", "relevance": 3, "efficacy_detail": "장시간 화면 시청으로 인한 안구 피로와 뻑뻑함 완화"},
+      {"symptom_code": "headache", "relevance": 1, "efficacy_detail": "안구 피로성 두통 보조 완화"}
+    ]
+  },
+  {
+    "code": "FR-EAR",
+    "tradition_code": "foot_reflexology",
+    "meridian_code": "FR",
+    "region_code": "foot_sole",
+    "name_ko": "귀 반사구",
+    "name_hanja": "耳反射區",
+    "name_en": "Ear Reflex Zone",
+    "aliases": ["4·5발가락 뿌리"],
+    "is_key_point": false,
+    "anatomical_location": "넷째·다섯째 발가락 기저부 바닥 면",
+    "location_method": "4, 5번째 발가락이 발바닥과 만나는 관절 아래",
+    "proportional_measure": "제4·5중족지절관절 바닥",
+    "stimulation_method": "검지 관절로 가볍게 눌러주며 좌우 자극",
+    "cautions": "무리한 강도 지양",
+    "summary": "이명, 귀 먹먹함, 평형감각(어지럼증) 보조 반사구",
+    "coordinates": [
+      {
+        "view_code": "foot_sole",
+        "x": 0.67,
+        "y": 0.23,
+        "side": "bilateral",
+        "precision": "zone",
+        "zone_polygon": [[0.59, 0.19], [0.75, 0.20], [0.75, 0.27], [0.59, 0.26]],
+        "anchor_landmark": "4·5발가락 뿌리"
+      }
+    ],
+    "effects": [
+      {"symptom_code": "tinnitus_ear", "relevance": 3, "efficacy_detail": "이명과 귀 주변 혈류 개선 보조"},
+      {"symptom_code": "dizziness", "relevance": 2, "efficacy_detail": "내이 균형 감각 관련 어지럼증 보조 완화"}
+    ]
+  },
+  {
+    "code": "FR-TRAPEZIUS",
+    "tradition_code": "foot_reflexology",
+    "meridian_code": "FR",
+    "region_code": "foot_sole",
+    "name_ko": "승모근·어깨 반사구",
+    "name_hanja": "僧帽筋反射區",
+    "name_en": "Trapezius and Shoulder Reflex Zone",
+    "aliases": ["발볼 상단 띠 구역"],
+    "is_key_point": true,
+    "anatomical_location": "발가락 뿌리 바로 아래 발볼 상단을 가로지르는 띠 모양 구역",
+    "location_method": "엄지발가락 아래에서 새끼발가락 아래까지 발볼 윗부분을 가로로 훑음",
+    "proportional_measure": "발볼 상단 횡대(길이 24~30% 지점)",
+    "stimulation_method": "엄지나 지압봉으로 안쪽에서 바깥쪽으로 밀어내듯 2분간 마사지",
+    "cautions": "굳은살 부위 과도한 마찰 주의",
+    "summary": "어깨결림, 승모근 뭉침, 등 상부 뻐근함 완화 대표 반사구",
+    "coordinates": [
+      {
+        "view_code": "foot_sole",
+        "x": 0.54,
+        "y": 0.27,
+        "side": "bilateral",
+        "precision": "zone",
+        "zone_polygon": [[0.36, 0.24], [0.75, 0.26], [0.75, 0.31], [0.36, 0.29]],
+        "anchor_landmark": "발볼 상단 횡대"
+      }
+    ],
+    "effects": [
+      {"symptom_code": "neck_shoulder_pain", "relevance": 3, "efficacy_detail": "어깨 뭉침과 승모근 긴장 해소에 핵심적으로 활용"}
+    ]
+  },
+  {
+    "code": "FR-LUNG",
+    "tradition_code": "foot_reflexology",
+    "meridian_code": "FR",
+    "region_code": "foot_sole",
+    "name_ko": "폐·기관지 반사구",
+    "name_hanja": "肺氣管支反射區",
+    "name_en": "Lung and Bronchus Reflex Zone",
+    "aliases": ["발볼 중앙 구역"],
+    "is_key_point": true,
+    "anatomical_location": "승모근 반사구 바로 아래, 발볼의 가장 넓고 도톰한 중앙부",
+    "location_method": "2~5번째 발가락 아래 도톰한 발볼 패드 영역",
+    "proportional_measure": "발바닥 길이 29~39% 중앙~외측 영역",
+    "stimulation_method": "주먹의 손가락 관절로 발볼을 아래에서 위로 쓸어올리며 2분 자극",
+    "cautions": "족저근막염 급성 통증 시 강압 금지",
+    "summary": "기침, 가래, 기관지 불편감, 호흡 안정 및 감기 회복 반사구",
+    "coordinates": [
+      {
+        "view_code": "foot_sole",
+        "x": 0.56,
+        "y": 0.34,
+        "side": "bilateral",
+        "precision": "zone",
+        "zone_polygon": [[0.40, 0.30], [0.73, 0.31], [0.72, 0.39], [0.40, 0.39]],
+        "anchor_landmark": "발볼 중앙 패드"
+      }
+    ],
+    "effects": [
+      {"symptom_code": "cough_asthma", "relevance": 3, "efficacy_detail": "기관지와 폐 순환을 도와 기침·가래·호흡 불편감 완화"},
+      {"symptom_code": "common_cold", "relevance": 2, "efficacy_detail": "감기 회복기 호흡기 컨디션 보조"}
+    ]
+  },
+  {
+    "code": "FR-HEART",
+    "tradition_code": "foot_reflexology",
+    "meridian_code": "FR",
+    "region_code": "foot_sole",
+    "name_ko": "심장 반사구",
+    "name_hanja": "心臟反射區",
+    "name_en": "Heart Reflex Zone",
+    "aliases": ["왼발 발볼 외측"],
+    "is_key_point": true,
+    "anatomical_location": "주로 왼발 발바닥 4·5발가락 아래 폐 반사구 하단 영역",
+    "location_method": "왼발 발볼 바깥쪽, 넷째발가락 수직선 아래",
+    "proportional_measure": "왼발 발바닥 길이 34~42% 외측",
+    "stimulation_method": "부드러운 강도로 3~5초씩 천천히 압박(강자극 금지)",
+    "cautions": "심장질환 병력이 있는 경우 매우 약한 강도로만 자극",
+    "summary": "가슴 두근거림, 불안 완화, 혈액순환 및 수족냉증 보조 반사구",
+    "coordinates": [
+      {
+        "view_code": "foot_sole",
+        "x": 0.64,
+        "y": 0.38,
+        "side": "left",
+        "precision": "zone",
+        "zone_polygon": [[0.58, 0.35], [0.71, 0.35], [0.71, 0.42], [0.58, 0.42]],
+        "anchor_landmark": "왼발 4·5발가락 아래 발볼 하단"
+      }
+    ],
+    "effects": [
+      {"symptom_code": "palpitation_chest", "relevance": 3, "efficacy_detail": "가슴 답답함과 두근거림 진정 보조"},
+      {"symptom_code": "stress_anxiety", "relevance": 2, "efficacy_detail": "긴장성 심계항진 및 스트레스 완화"},
+      {"symptom_code": "cold_extremities", "relevance": 2, "efficacy_detail": "말초 혈액순환 촉진 보조"}
+    ]
+  },
+  {
+    "code": "FR-SOLAR-PLEXUS",
+    "tradition_code": "foot_reflexology",
+    "meridian_code": "FR",
+    "region_code": "foot_sole",
+    "name_ko": "태양신경총(복강신경총) 반사구",
+    "name_hanja": "太陽神經叢反射區",
+    "name_en": "Solar Plexus Reflex Zone",
+    "aliases": ["복강신경총", "발바닥 중앙 오목부"],
+    "is_key_point": true,
+    "anatomical_location": "발바닥 정중앙, 발볼 바로 아래 오목하게 들어간 부위(용천혈 주변)",
+    "location_method": "발가락을 오므렸을 때 발바닥 중앙에 가장 깊게 패이는 곳",
+    "proportional_measure": "발바닥 정중앙 상단 1/3 지점",
+    "stimulation_method": "심호흡과 함께 숨을 내쉬며 엄지로 5초간 지그시 누름",
+    "cautions": "통증이 심하면 강도를 줄여 천천히 호흡하며 압박",
+    "summary": "자율신경 안정, 스트레스·불면·위경련 완화 핵심 반사구",
+    "coordinates": [
+      {
+        "view_code": "foot_sole",
+        "x": 0.49,
+        "y": 0.40,
+        "side": "bilateral",
+        "precision": "zone",
+        "zone_polygon": [[0.44, 0.37], [0.55, 0.37], [0.55, 0.44], [0.44, 0.44]],
+        "anchor_landmark": "발볼 바로 아래 정중앙 오목부"
+      }
+    ],
+    "effects": [
+      {"symptom_code": "stress_anxiety", "relevance": 3, "efficacy_detail": "자율신경 긴장을 이완시키는 대표 반사구"},
+      {"symptom_code": "insomnia", "relevance": 3, "efficacy_detail": "교감신경 흥분을 낮춰 수면 질 개선"},
+      {"symptom_code": "gastritis_heartburn", "relevance": 2, "efficacy_detail": "신경성 위통과 명치 답답함 완화"}
+    ]
+  },
+  {
+    "code": "FR-STOMACH",
+    "tradition_code": "foot_reflexology",
+    "meridian_code": "FR",
+    "region_code": "foot_sole",
+    "name_ko": "위 반사구",
+    "name_hanja": "胃反射區",
+    "name_en": "Stomach Reflex Zone",
+    "aliases": ["발바닥 위장 구역"],
+    "is_key_point": true,
+    "anatomical_location": "발바닥 안쪽 아치 상부, 제1중족골 머리 바로 아래 오목한 부위",
+    "location_method": "엄지발가락 아래 볼록한 뼈 바로 밑 부드러운 내측 구역",
+    "proportional_measure": "발바닥 길이 39~47% 내측 영역",
+    "stimulation_method": "엄지 지문으로 위에서 아래로 부드럽게 1~2분간 밀어 자극",
+    "cautions": "식사 직후 30분 이내 강한 자극 피함",
+    "summary": "소화불량, 급체, 위염, 속쓰림 완화의 핵심 발바닥 반사구",
+    "coordinates": [
+      {
+        "view_code": "foot_sole",
+        "x": 0.36,
+        "y": 0.43,
+        "side": "bilateral",
+        "precision": "zone",
+        "zone_polygon": [[0.29, 0.39], [0.44, 0.39], [0.44, 0.47], [0.29, 0.47]],
+        "anchor_landmark": "제1중족골 아래 내측 아치 상부"
+      }
+    ],
+    "effects": [
+      {"symptom_code": "indigestion", "relevance": 3, "efficacy_detail": "위장 운동 촉진 및 식후 더부룩함·체기 완화"},
+      {"symptom_code": "gastritis_heartburn", "relevance": 3, "efficacy_detail": "위산 과다·속쓰림 및 신경성 위염 보조 완화"}
+    ]
+  },
+  {
+    "code": "FR-PANCREAS",
+    "tradition_code": "foot_reflexology",
+    "meridian_code": "FR",
+    "region_code": "foot_sole",
+    "name_ko": "췌장 반사구",
+    "name_hanja": "膵臟反射區",
+    "name_en": "Pancreas Reflex Zone",
+    "aliases": ["이자 반사구"],
+    "is_key_point": false,
+    "anatomical_location": "위 반사구 바로 아래, 발바닥 내측 아치 중상부",
+    "location_method": "위 반사구와 십이지장 반사구 사이 영역",
+    "proportional_measure": "발바닥 길이 46~51% 내측 영역",
+    "stimulation_method": "엄지로 지그시 누르며 내측에서 중앙으로 이동",
+    "cautions": "과도한 압박 지양",
+    "summary": "소화효소 분비 보조 및 식후 피로·소화불량 완화 반사구",
+    "coordinates": [
+      {
+        "view_code": "foot_sole",
+        "x": 0.37,
+        "y": 0.49,
+        "side": "bilateral",
+        "precision": "zone",
+        "zone_polygon": [[0.30, 0.47], [0.45, 0.47], [0.45, 0.52], [0.30, 0.52]],
+        "anchor_landmark": "위 반사구 바로 하단"
+      }
+    ],
+    "effects": [
+      {"symptom_code": "indigestion", "relevance": 2, "efficacy_detail": "소화효소 기능과 대사 순환을 도와 소화불량 개선"}
+    ]
+  },
+  {
+    "code": "FR-DUODENUM",
+    "tradition_code": "foot_reflexology",
+    "meridian_code": "FR",
+    "region_code": "foot_sole",
+    "name_ko": "십이지장 반사구",
+    "name_hanja": "十二指腸反射區",
+    "name_en": "Duodenum Reflex Zone",
+    "aliases": ["위 하단 반사구"],
+    "is_key_point": false,
+    "anatomical_location": "췌장 반사구 바로 아래, 발바닥 내측 아치 중앙",
+    "location_method": "발아치 정중앙 안쪽, 위·췌장 구역의 연장선 하단",
+    "proportional_measure": "발바닥 길이 51~56% 내측 영역",
+    "stimulation_method": "엄지 끝으로 3초씩 5~10회 압박",
+    "cautions": "십이지장 궤양 급성기 시 강한 자극 금지",
+    "summary": "복부 가스, 팽만감, 공복 속쓰림 완화 반사구",
+    "coordinates": [
+      {
+        "view_code": "foot_sole",
+        "x": 0.37,
+        "y": 0.54,
+        "side": "bilateral",
+        "precision": "zone",
+        "zone_polygon": [[0.31, 0.52], [0.44, 0.52], [0.44, 0.57], [0.31, 0.57]],
+        "anchor_landmark": "췌장 반사구 바로 하단"
+      }
+    ],
+    "effects": [
+      {"symptom_code": "indigestion", "relevance": 2, "efficacy_detail": "식후 복부 팽만감 및 소화 정체 완화"},
+      {"symptom_code": "gastritis_heartburn", "relevance": 2, "efficacy_detail": "공복 시 속쓰림 보조 완화"}
+    ]
+  },
+  {
+    "code": "FR-LIVER",
+    "tradition_code": "foot_reflexology",
+    "meridian_code": "FR",
+    "region_code": "foot_sole",
+    "name_ko": "간 반사구",
+    "name_hanja": "肝臟反射區",
+    "name_en": "Liver Reflex Zone",
+    "aliases": ["오른발 중족 외측"],
+    "is_key_point": true,
+    "anatomical_location": "오른발 발바닥 폐 반사구 아래 외측(제4·5중족골 부위)",
+    "location_method": "오른발 발바닥 중간 상부 바깥쪽 넓은 영역",
+    "proportional_measure": "오른발 발바닥 길이 39~52% 외측",
+    "stimulation_method": "엄지로 아래에서 위로 부드럽게 쓸어올리며 2분 자극",
+    "cautions": "간 질환 급성기에는 무리한 압박 피함",
+    "summary": "간 피로, 만성피로, 숙취 해소 및 눈의 피로 완화 반사구",
+    "coordinates": [
+      {
+        "view_code": "foot_sole",
+        "x": 0.62,
+        "y": 0.46,
+        "side": "right",
+        "precision": "zone",
+        "zone_polygon": [[0.51, 0.40], [0.73, 0.41], [0.72, 0.53], [0.51, 0.52]],
+        "anchor_landmark": "오른발 발바닥 중간 외측"
+      }
+    ],
+    "effects": [
+      {"symptom_code": "liver_detox", "relevance": 3, "efficacy_detail": "간 대사 순환과 숙취·피로 누적 회복 보조"},
+      {"symptom_code": "fatigue_vitality", "relevance": 3, "efficacy_detail": "만성 피로감 및 기력 저하 회복"},
+      {"symptom_code": "eye_fatigue", "relevance": 2, "efficacy_detail": "간 기능 피로에 동반되는 안구 피로 완화"}
+    ]
+  },
+  {
+    "code": "FR-GALLBLADDER",
+    "tradition_code": "foot_reflexology",
+    "meridian_code": "FR",
+    "region_code": "foot_sole",
+    "name_ko": "담낭(쓸개) 반사구",
+    "name_hanja": "膽囊反射區",
+    "name_en": "Gallbladder Reflex Zone",
+    "aliases": ["쓸개 반사구"],
+    "is_key_point": false,
+    "anatomical_location": "오른발 간 반사구 내측 하단(제3·4중족골 사이)",
+    "location_method": "오른발 간 반사구의 안쪽 아래 작은 구역",
+    "proportional_measure": "오른발 길이 47~52% 중외측",
+    "stimulation_method": "엄지 끝이나 지압봉으로 3~5초씩 부드럽게 점압",
+    "cautions": "담석 급성 통증 시 자극 금지",
+    "summary": "지방 소화 보조, 옆구리 결림 및 편두통 완화 반사구",
+    "coordinates": [
+      {
+        "view_code": "foot_sole",
+        "x": 0.57,
+        "y": 0.50,
+        "side": "right",
+        "precision": "zone",
+        "zone_polygon": [[0.53, 0.47], [0.61, 0.47], [0.61, 0.53], [0.53, 0.53]],
+        "anchor_landmark": "오른발 간 반사구 내하단"
+      }
+    ],
+    "effects": [
+      {"symptom_code": "indigestion", "relevance": 2, "efficacy_detail": "기름진 음식 섭취 후 더부룩함 완화"},
+      {"symptom_code": "migraine", "relevance": 2, "efficacy_detail": "담경 계통 편두통 보조 완화"}
+    ]
+  },
+  {
+    "code": "FR-KIDNEY",
+    "tradition_code": "foot_reflexology",
+    "meridian_code": "FR",
+    "region_code": "foot_sole",
+    "name_ko": "신장 반사구",
+    "name_hanja": "腎臟反射區",
+    "name_en": "Kidney Reflex Zone",
+    "aliases": ["발바닥 중앙 신장 구역"],
+    "is_key_point": true,
+    "anatomical_location": "발바닥 정중앙, 태양신경총 바로 아래 깊숙한 부위",
+    "location_method": "발바닥 정가운데 지점(제2·3중족골 기저부 근처)",
+    "proportional_measure": "발바닥 길이 46~54% 정중앙",
+    "stimulation_method": "지압봉이나 엄지로 깊고 부드럽게 5초간 압박 후 방광 방향으로 쓸어내림",
+    "cautions": "지압 후 미지근한 물을 충분히 섭취",
+    "summary": "부종 완화, 노폐물 배출, 만성피로 회복 및 혈압 관리 핵심 반사구",
+    "coordinates": [
+      {
+        "view_code": "foot_sole",
+        "x": 0.49,
+        "y": 0.50,
+        "side": "bilateral",
+        "precision": "zone",
+        "zone_polygon": [[0.44, 0.46], [0.55, 0.46], [0.55, 0.54], [0.44, 0.54]],
+        "anchor_landmark": "발바닥 정중앙"
+      }
+    ],
+    "effects": [
+      {"symptom_code": "edema_urinary", "relevance": 3, "efficacy_detail": "체액 순환과 신장 배설 기능을 도와 붓기 완화"},
+      {"symptom_code": "fatigue_vitality", "relevance": 3, "efficacy_detail": "원기 보강 및 만성 피로 회복의 기본 반사구"},
+      {"symptom_code": "hypertension_support", "relevance": 2, "efficacy_detail": "신장 순환 개선을 통한 혈압 안정 보조"}
+    ]
+  },
+  {
+    "code": "FR-URETER",
+    "tradition_code": "foot_reflexology",
+    "meridian_code": "FR",
+    "region_code": "foot_sole",
+    "name_ko": "수뇨관 반사구",
+    "name_hanja": "輸尿管反射區",
+    "name_en": "Ureter Reflex Zone",
+    "aliases": ["요관 반사구"],
+    "is_key_point": false,
+    "anatomical_location": "신장 반사구(중앙)에서 방광 반사구(내측 뒤꿈치 앞)까지 사선으로 잇는 경로",
+    "location_method": "발바닥 정중앙에서 안쪽 아치 뒤쪽으로 대각선 방향으로 연결",
+    "proportional_measure": "중앙(0.49,0.54) → 내측하부(0.34,0.68) 사선",
+    "stimulation_method": "반드시 신장에서 방광 방향(위→아래 안쪽)으로 쓸어내려 자극",
+    "cautions": "역방향 자극보다 배출 방향 자극 권장",
+    "summary": "부종 및 배뇨 순환 보조 반사구",
+    "coordinates": [
+      {
+        "view_code": "foot_sole",
+        "x": 0.41,
+        "y": 0.61,
+        "side": "bilateral",
+        "precision": "zone",
+        "zone_polygon": [[0.45, 0.54], [0.50, 0.56], [0.39, 0.68], [0.34, 0.66]],
+        "anchor_landmark": "신장-방광 사선 연결부"
+      }
+    ],
+    "effects": [
+      {"symptom_code": "edema_urinary", "relevance": 2, "efficacy_detail": "신장~방광 배출 경로 순환 보조"}
+    ]
+  },
+  {
+    "code": "FR-BLADDER",
+    "tradition_code": "foot_reflexology",
+    "meridian_code": "FR",
+    "region_code": "foot_sole",
+    "name_ko": "방광 반사구",
+    "name_hanja": "膀胱反射區",
+    "name_en": "Bladder Reflex Zone",
+    "aliases": ["안쪽 뒤꿈치 앞 구역"],
+    "is_key_point": true,
+    "anatomical_location": "발바닥 안쪽 아치 끝부분, 뒤꿈치 바로 앞 도톰한 내측 모서리",
+    "location_method": "안쪽 복사뼈 아래 앞쪽, 발바닥과 발 내측 경계",
+    "proportional_measure": "발바닥 길이 66~75% 내측 경계",
+    "stimulation_method": "엄지 지문으로 3~5초씩 10회 부드럽게 압박",
+    "cautions": "방광염 급성기에는 전문 진료 병행",
+    "summary": "배뇨 불편감, 빈뇨, 하체 부종 완화 반사구",
+    "coordinates": [
+      {
+        "view_code": "foot_sole",
+        "x": 0.34,
+        "y": 0.71,
+        "side": "bilateral",
+        "precision": "zone",
+        "zone_polygon": [[0.29, 0.66], [0.40, 0.66], [0.40, 0.75], [0.29, 0.75]],
+        "anchor_landmark": "발아치 후내측 모서리"
+      }
+    ],
+    "effects": [
+      {"symptom_code": "edema_urinary", "relevance": 3, "efficacy_detail": "빈뇨, 잔뇨감 및 하체 부종 관리에 활용"}
+    ]
+  },
+  {
+    "code": "FR-SMALL-INTESTINE",
+    "tradition_code": "foot_reflexology",
+    "meridian_code": "FR",
+    "region_code": "foot_sole",
+    "name_ko": "소장 반사구",
+    "name_hanja": "小腸反射區",
+    "name_en": "Small Intestine Reflex Zone",
+    "aliases": ["발아치 하부 중앙"],
+    "is_key_point": true,
+    "anatomical_location": "발바닥 아치 하부 중앙(뒤꿈치 앞쪽의 부드러운 중앙 구역)",
+    "location_method": "신장 반사구 아래, 대장 반사구로 둘러싸인 안쪽 영역",
+    "proportional_measure": "발바닥 길이 58~73% 중앙 영역",
+    "stimulation_method": "주먹의 둘째~넷째 손가락 관절로 위에서 아래로 쓸어내리며 2분 자극",
+    "cautions": "복부 수술 직후 강자극 지양",
+    "summary": "영양 흡수 촉진, 설사·복통·복부 가스 완화 반사구",
+    "coordinates": [
+      {
+        "view_code": "foot_sole",
+        "x": 0.51,
+        "y": 0.66,
+        "side": "bilateral",
+        "precision": "zone",
+        "zone_polygon": [[0.42, 0.59], [0.60, 0.59], [0.60, 0.73], [0.42, 0.73]],
+        "anchor_landmark": "발아치 하부 정중앙"
+      }
+    ],
+    "effects": [
+      {"symptom_code": "diarrhea_ibs", "relevance": 3, "efficacy_detail": "장 운동 균형 조절로 설사·복통·가스 완화"},
+      {"symptom_code": "indigestion", "relevance": 2, "efficacy_detail": "장내 소화·흡수 기능 보조"}
+    ]
+  },
+  {
+    "code": "FR-COLON",
+    "tradition_code": "foot_reflexology",
+    "meridian_code": "FR",
+    "region_code": "foot_sole",
+    "name_ko": "대장(결장) 반사구",
+    "name_hanja": "大腸反射區",
+    "name_en": "Large Intestine (Colon) Reflex Zone",
+    "aliases": ["상행·횡행·하행결장 구역"],
+    "is_key_point": true,
+    "anatomical_location": "소장 반사구를 바깥쪽·위쪽·아래쪽으로 감싸는 'ㄷ'자 형태 구역",
+    "location_method": "오른발 외측에서 올라와 횡단하고 왼발 외측으로 내려가 뒤꿈치 앞으로 연결",
+    "proportional_measure": "발바닥 길이 55~76% 외측 테두리",
+    "stimulation_method": "장 연동운동 방향(오른발 아래→위→안쪽, 왼발 안쪽→바깥→아래)으로 지압",
+    "cautions": "임산부는 복부 연동 과자극 피함",
+    "summary": "변비 해소, 배변 활동 촉진 및 과민성 대장 관리 대표 반사구",
+    "coordinates": [
+      {
+        "view_code": "foot_sole",
+        "x": 0.65,
+        "y": 0.65,
+        "side": "bilateral",
+        "precision": "zone",
+        "zone_polygon": [[0.60, 0.55], [0.71, 0.55], [0.70, 0.75], [0.60, 0.75]],
+        "anchor_landmark": "소장 반사구 외측 테두리"
+      }
+    ],
+    "effects": [
+      {"symptom_code": "constipation", "relevance": 3, "efficacy_detail": "대장 연동운동을 촉진하는 대표적 변비 해소 반사구"},
+      {"symptom_code": "diarrhea_ibs", "relevance": 2, "efficacy_detail": "장 기능 불균형 및 하복부 팽만 완화"}
+    ]
+  },
+  {
+    "code": "FR-SPINE-CERVICAL",
+    "tradition_code": "foot_reflexology",
+    "meridian_code": "FR",
+    "region_code": "foot_medial",
+    "name_ko": "경추(목뼈) 내측 반사구",
+    "name_hanja": "頸椎反射區",
+    "name_en": "Cervical Spine Reflex Zone",
+    "aliases": ["발 안쪽 목뼈 선"],
+    "is_key_point": false,
+    "anatomical_location": "엄지발가락 안쪽 측면 뿌리에서 제1중족골 머리 상부까지",
+    "location_method": "발 안쪽 뼈 라인을 따라 엄지발가락 옆면을 만져 확인",
+    "proportional_measure": "발 내측선 길이 18~30% 구간",
+    "stimulation_method": "엄지 지문으로 뼈 아래 가장자리를 따라 1분간 지압",
+    "cautions": "뼈를 직접 세게 누르지 않고 뼈 아래 연부조직을 자극",
+    "summary": "거북목, 경추 통증, 어깨 뻣뻣함 완화 반사구",
+    "coordinates": [
+      {
+        "view_code": "foot_sole",
+        "x": 0.25,
+        "y": 0.25,
+        "side": "bilateral",
+        "precision": "zone",
+        "zone_polygon": [[0.22, 0.19], [0.28, 0.19], [0.28, 0.31], [0.22, 0.31]],
+        "anchor_landmark": "발 내측선 상단"
+      }
+    ],
+    "effects": [
+      {"symptom_code": "neck_shoulder_pain", "relevance": 3, "efficacy_detail": "목뼈 주변 긴장과 거북목 불편감 완화"}
+    ]
+  },
+  {
+    "code": "FR-SPINE-THORACIC",
+    "tradition_code": "foot_reflexology",
+    "meridian_code": "FR",
+    "region_code": "foot_medial",
+    "name_ko": "흉추(등뼈) 반사구",
+    "name_hanja": "胸椎反射區",
+    "name_en": "Thoracic Spine Reflex Zone",
+    "aliases": ["발 안쪽 아치 뼈선"],
+    "is_key_point": false,
+    "anatomical_location": "발 안쪽 제1중족골 전체를 따라 아치 중앙까지 이어지는 구역",
+    "location_method": "발 안쪽 볼록한 뼈에서 아치 중간까지 일직선으로 내려옴",
+    "proportional_measure": "발 내측선 길이 32~54% 구간",
+    "stimulation_method": "엄지로 발 내측 뼈 아래 라인을 따라 지그시 눌러 이동",
+    "cautions": "통증 부위는 강도를 조절해 반복 자극",
+    "summary": "등 결림, 굽은 등 피로, 가슴 답답함 완화 반사구",
+    "coordinates": [
+      {
+        "view_code": "foot_sole",
+        "x": 0.26,
+        "y": 0.44,
+        "side": "bilateral",
+        "precision": "zone",
+        "zone_polygon": [[0.23, 0.33], [0.29, 0.33], [0.29, 0.54], [0.23, 0.54]],
+        "anchor_landmark": "발 내측 아치 중상부"
+      }
+    ],
+    "effects": [
+      {"symptom_code": "neck_shoulder_pain", "relevance": 2, "efficacy_detail": "등 상부 및 견갑 사이 결림 완화"},
+      {"symptom_code": "low_back_pain", "relevance": 2, "efficacy_detail": "척추 전반 근육 이완 보조"}
+    ]
+  },
+  {
+    "code": "FR-SPINE-LUMBAR",
+    "tradition_code": "foot_reflexology",
+    "meridian_code": "FR",
+    "region_code": "foot_medial",
+    "name_ko": "요추(허리뼈) 반사구",
+    "name_hanja": "腰椎反射區",
+    "name_en": "Lumbar Spine Reflex Zone",
+    "aliases": ["발 안쪽 허리 반사구"],
+    "is_key_point": true,
+    "anatomical_location": "발 안쪽 아치 하부에서 뒤꿈치 내측 앞부분까지 이어지는 구역",
+    "location_method": "발 안쪽 주상골 아래에서 뒤꿈치 시작점까지",
+    "proportional_measure": "발 내측선 길이 55~76% 구간",
+    "stimulation_method": "엄지 지문으로 앞뒤로 1~2분간 부드럽게 압박 마사지",
+    "cautions": "급성 허리 디스크 통증 시 무리한 강압 금지",
+    "summary": "요통, 허리 뻐근함, 장시간 앉아 생긴 허리 피로 완화 대표 반사구",
+    "coordinates": [
+      {
+        "view_code": "foot_sole",
+        "x": 0.28,
+        "y": 0.65,
+        "side": "bilateral",
+        "precision": "zone",
+        "zone_polygon": [[0.24, 0.55], [0.31, 0.55], [0.32, 0.75], [0.25, 0.75]],
+        "anchor_landmark": "발 내측 아치 하부"
+      }
+    ],
+    "effects": [
+      {"symptom_code": "low_back_pain", "relevance": 3, "efficacy_detail": "요추 주변 긴장 완화와 만성 요통 관리에 대표 활용"}
+    ]
+  },
+  {
+    "code": "FR-REPRODUCTIVE",
+    "tradition_code": "foot_reflexology",
+    "meridian_code": "FR",
+    "region_code": "foot_sole",
+    "name_ko": "생식선·골반(뒤꿈치) 반사구",
+    "name_hanja": "生殖腺反射區",
+    "name_en": "Reproductive and Pelvic Reflex Zone",
+    "aliases": ["발뒤꿈치 중앙 반사구", "실면혈 주변"],
+    "is_key_point": true,
+    "anatomical_location": "발뒤꿈치 바닥 중앙의 넓은 원형 영역",
+    "location_method": "발뒤꿈치 한가운데 도톰한 부위(실면혈 위치 포함)",
+    "proportional_measure": "발바닥 길이 79~93% 중앙 영역",
+    "stimulation_method": "주먹이나 지압봉으로 뒤꿈치 중앙을 1~2분간 꾹꾹 두드리거나 압박",
+    "cautions": "임산부는 강한 생식선·뒤꿈치 자극 피함",
+    "summary": "생리통, 하복부 냉증, 불면증(실면) 완화에 쓰이는 뒤꿈치 반사구",
+    "coordinates": [
+      {
+        "view_code": "foot_sole",
+        "x": 0.50,
+        "y": 0.86,
+        "side": "bilateral",
+        "precision": "zone",
+        "zone_polygon": [[0.38, 0.79], [0.62, 0.79], [0.61, 0.93], [0.39, 0.93]],
+        "anchor_landmark": "발뒤꿈치 정중앙"
+      }
+    ],
+    "effects": [
+      {"symptom_code": "menstrual_pain", "relevance": 3, "efficacy_detail": "골반 혈류를 도와 생리통·하복부 냉증 완화"},
+      {"symptom_code": "insomnia", "relevance": 3, "efficacy_detail": "발뒤꿈치 중앙(실면 부위) 자극으로 숙면 유도"}
+    ]
+  },
+  {
+    "code": "FR-SCIATIC",
+    "tradition_code": "foot_reflexology",
+    "meridian_code": "FR",
+    "region_code": "foot_sole",
+    "name_ko": "좌골신경 반사구",
+    "name_hanja": "坐骨神經反射區",
+    "name_en": "Sciatic Nerve Reflex Zone",
+    "aliases": ["뒤꿈치 앞 횡대"],
+    "is_key_point": false,
+    "anatomical_location": "발뒤꿈치 앞쪽 경계를 가로지르는 횡방향 띠 구역",
+    "location_method": "발아치가 끝나고 단단한 뒤꿈치가 시작되는 경계선",
+    "proportional_measure": "발바닥 길이 75~80% 횡단 영역",
+    "stimulation_method": "엄지나 손가락 관절로 좌우로 부드럽게 쓸어주며 지압",
+    "cautions": "족저근막염 통증이 심한 경우 약하게 자극",
+    "summary": "좌골신경통, 허리~엉덩이 당김 및 다리 저림 완화 반사구",
+    "coordinates": [
+      {
+        "view_code": "foot_sole",
+        "x": 0.50,
+        "y": 0.77,
+        "side": "bilateral",
+        "precision": "zone",
+        "zone_polygon": [[0.34, 0.75], [0.66, 0.75], [0.66, 0.80], [0.34, 0.80]],
+        "anchor_landmark": "뒤꿈치 앞 경계 횡대"
+      }
+    ],
+    "effects": [
+      {"symptom_code": "low_back_pain", "relevance": 2, "efficacy_detail": "허리에서 엉덩이로 이어지는 방사통 완화 보조"},
+      {"symptom_code": "knee_leg_pain", "relevance": 3, "efficacy_detail": "좌골신경 따라 내려오는 다리 당김·저림 완화"}
+    ]
+  }
+]

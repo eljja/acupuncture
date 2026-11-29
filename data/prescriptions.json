@@ -1,0 +1,489 @@
+[
+  {
+    "code": "RX-KHT-BASIC",
+    "tradition_code": "kht",
+    "name_ko": "고려수지침 기본방 (전신 면역·원기)",
+    "name_en": "KHT Basic Prescription",
+    "target_symptoms": ["fatigue_vitality", "indigestion", "cold_extremities"],
+    "description": "고려수지침에서 내장기 기능 조절과 원기 보강을 위해 모든 처방의 바탕이 되는 핵심 기본방",
+    "protocol": "양손 손바닥 정중선 A1·A4·A6·A8·A12·A16·A30에 서암봉을 부착하거나 지압봉으로 각 30초씩 자극",
+    "cautions": "임산부는 A1~A6 강한 자극 피함",
+    "points": [
+      {"code": "KHT-A1", "role": "기본방"},
+      {"code": "KHT-A4", "role": "기본방"},
+      {"code": "KHT-A6", "role": "기본방"},
+      {"code": "KHT-A8", "role": "기본방"},
+      {"code": "KHT-A12", "role": "기본방"},
+      {"code": "KHT-A16", "role": "기본방"},
+      {"code": "KHT-A30", "role": "기본방"}
+    ]
+  },
+  {
+    "code": "RX-KHT-INDIGESTION",
+    "tradition_code": "kht",
+    "name_ko": "수지침 급체·소화불량 처방",
+    "name_en": "KHT Indigestion Formula",
+    "target_symptoms": ["indigestion", "gastritis_heartburn", "nausea_motion"],
+    "description": "식체, 속 더부룩함, 명치 답답함을 빠르게 풀어주는 수지침 대표 소화기 조합",
+    "protocol": "A12·A8·A16·E22에 압봉을 붙이고 K9·F4·E45를 지압봉으로 1분간 번갈아 자극",
+    "cautions": "심한 복통·발열·구토 지속 시 병원 진료",
+    "points": [
+      {"code": "KHT-A12", "role": "주혈"},
+      {"code": "KHT-A8", "role": "배혈"},
+      {"code": "KHT-E22", "role": "배혈"},
+      {"code": "KHT-K9", "role": "배혈"},
+      {"code": "KHT-E38", "role": "배혈"},
+      {"code": "KHT-E45", "role": "응급점"}
+    ]
+  },
+  {
+    "code": "RX-KHT-HEADACHE",
+    "tradition_code": "kht",
+    "name_ko": "수지침 두통·편두통 처방",
+    "name_en": "KHT Headache and Migraine Formula",
+    "target_symptoms": ["headache", "migraine"],
+    "description": "중지 끝 두부 상응점과 뇌혈류 조절점(E8·I2·M5)을 함께 자극하는 두통 조합",
+    "protocol": "A30·A33·M3·M5·I2·E8에서 압통이 가장 뚜렷한 지점을 찾아 1분간 압박",
+    "cautions": "벼락 두통·신경학적 마비 동반 시 즉시 응급실 방문",
+    "points": [
+      {"code": "KHT-A33", "role": "주혈"},
+      {"code": "KHT-A30", "role": "상응점"},
+      {"code": "KHT-M3", "role": "상응점"},
+      {"code": "KHT-M5", "role": "배혈"},
+      {"code": "KHT-E8", "role": "뇌혈류점"},
+      {"code": "KHT-I2", "role": "뇌혈류점"}
+    ]
+  },
+  {
+    "code": "RX-KHT-LOWBACK",
+    "tradition_code": "kht",
+    "name_ko": "수지침 요통·허리 삐끗함 처방",
+    "name_en": "KHT Low Back Pain Formula",
+    "target_symptoms": ["low_back_pain"],
+    "description": "손등 척추·요추 상응점(B7·I19·I21)과 방광기맥 원위혈(I33·I38) 조합",
+    "protocol": "손등 제3중수골 하부(B7·I19·I21)에서 강한 압통점을 찾아 압봉 부착 후 허리를 가볍게 움직임",
+    "cautions": "하지 마비·대소변 장애 동반 시 응급 진료",
+    "points": [
+      {"code": "KHT-B7", "role": "주혈"},
+      {"code": "KHT-I19", "role": "주혈"},
+      {"code": "KHT-I21", "role": "배혈"},
+      {"code": "KHT-I33", "role": "배혈"},
+      {"code": "KHT-I38", "role": "배혈"}
+    ]
+  },
+  {
+    "code": "RX-KHT-NECK-SHOULDER",
+    "tradition_code": "kht",
+    "name_ko": "수지침 거북목·어깨결림 처방",
+    "name_en": "KHT Neck and Shoulder Formula",
+    "target_symptoms": ["neck_shoulder_pain"],
+    "description": "손등 중지 뿌리(B19·M11)와 후두·견갑 상응점을 묶은 목·어깨 이완 조합",
+    "protocol": "B19·B24·M5·M11·H2에 압봉을 부착하고 목을 천천히 좌우 스트레칭",
+    "cautions": "관절 부위 과압박 주의",
+    "points": [
+      {"code": "KHT-B19", "role": "주혈"},
+      {"code": "KHT-M11", "role": "주혈"},
+      {"code": "KHT-B24", "role": "상응점"},
+      {"code": "KHT-M5", "role": "배혈"},
+      {"code": "KHT-H2", "role": "배혈"}
+    ]
+  },
+  {
+    "code": "RX-KHT-RHINITIS",
+    "tradition_code": "kht",
+    "name_ko": "수지침 비염·코막힘 처방",
+    "name_en": "KHT Nasal Congestion Formula",
+    "target_symptoms": ["nasal_congestion", "common_cold"],
+    "description": "중지 코 상응점(A28)과 폐·대장기맥 요혈을 결합한 비강 소통 조합",
+    "protocol": "A28·A20·C1·C8·D3를 지압봉으로 1분씩 자극하거나 압봉 부착",
+    "cautions": "축농증 고열 동반 시 이비인후과 진료 병행",
+    "points": [
+      {"code": "KHT-A28", "role": "주혈"},
+      {"code": "KHT-A20", "role": "배혈"},
+      {"code": "KHT-C1", "role": "배혈"},
+      {"code": "KHT-C8", "role": "배혈"},
+      {"code": "KHT-D3", "role": "배혈"}
+    ]
+  },
+  {
+    "code": "RX-KHT-INSOMNIA",
+    "tradition_code": "kht",
+    "name_ko": "수지침 불면증·스트레스 처방",
+    "name_en": "KHT Insomnia and Stress Formula",
+    "target_symptoms": ["insomnia", "stress_anxiety"],
+    "description": "심장·심포·간기맥 안정점과 두부 상응점을 조합한 숙면 처방",
+    "protocol": "취침 30분 전 A16·A18·G11·K9·N5·A30에 부드럽게 압봉 부착",
+    "cautions": "강한 통증 자극 대신 부드러운 압박 유지",
+    "points": [
+      {"code": "KHT-A16", "role": "주혈"},
+      {"code": "KHT-G11", "role": "주혈"},
+      {"code": "KHT-K9", "role": "배혈"},
+      {"code": "KHT-A18", "role": "배혈"},
+      {"code": "KHT-A30", "role": "배혈"},
+      {"code": "KHT-N5", "role": "배혈"}
+    ]
+  },
+  {
+    "code": "RX-KHT-MENSTRUAL",
+    "tradition_code": "kht",
+    "name_ko": "수지침 생리통·하복부 냉증 처방",
+    "name_en": "KHT Menstrual Pain Formula",
+    "target_symptoms": ["menstrual_pain", "cold_extremities"],
+    "description": "자궁·하복부 상응점(A4·A6)과 삼음교 상응점(F6) 조합",
+    "protocol": "A4·A6·A8·F6·J3 부위에 따뜻한 서암뜸 또는 압봉 자극",
+    "cautions": "임신 가능성이 있는 경우 자극 피함",
+    "points": [
+      {"code": "KHT-A4", "role": "주혈"},
+      {"code": "KHT-F6", "role": "주혈"},
+      {"code": "KHT-A6", "role": "배혈"},
+      {"code": "KHT-A8", "role": "배혈"},
+      {"code": "KHT-J3", "role": "배혈"}
+    ]
+  },
+  {
+    "code": "RX-KHT-EYEFATIGUE",
+    "tradition_code": "kht",
+    "name_ko": "수지침 눈 피로·안구건조 처방",
+    "name_en": "KHT Eye Fatigue Formula",
+    "target_symptoms": ["eye_fatigue"],
+    "description": "중지 눈 상응점(E2)과 간모혈(N18)·간원혈(N5)을 묶은 시력 피로 회복 조합",
+    "protocol": "E2·N18·N5·I2에 압봉을 붙이고 1분간 눈을 감고 휴식",
+    "cautions": "안과 급성 질환 시 진료 병행",
+    "points": [
+      {"code": "KHT-E2", "role": "주혈"},
+      {"code": "KHT-N18", "role": "배혈"},
+      {"code": "KHT-N5", "role": "배혈"},
+      {"code": "KHT-I2", "role": "배혈"}
+    ]
+  },
+  {
+    "code": "RX-TCM-FOUR-GATES",
+    "tradition_code": "tcm_acupressure",
+    "name_ko": "사관혈 배합 (합곡 + 태충)",
+    "name_en": "Four Gates Combination (LI4 + LR3)",
+    "target_symptoms": ["stress_anxiety", "headache", "indigestion"],
+    "description": "손등 합곡과 발등 태충을 양측으로 함께 자극해 전신 기혈 순환과 스트레스를 뚫어주는 전통 대표 조합",
+    "protocol": "양손 합곡(LI4) 각 1분, 양발 태충(LR3) 각 1분씩 숨을 내쉬며 지그시 압박",
+    "cautions": "임산부는 사관혈 동시 강자극 금기",
+    "points": [
+      {"code": "LI4", "role": "주혈"},
+      {"code": "LR3", "role": "주혈"}
+    ]
+  },
+  {
+    "code": "RX-TCM-INDIGESTION",
+    "tradition_code": "tcm_acupressure",
+    "name_ko": "전신 소화불량·위염 핵심 처방",
+    "name_en": "TCM Core Digestive Formula",
+    "target_symptoms": ["indigestion", "gastritis_heartburn", "nausea_motion"],
+    "description": "중완·족삼리·내관·합곡·공손을 결합한 임상 최다 활용 소화기 지압 조합",
+    "protocol": "합곡·내관 각 1분 → 족삼리·공손 각 1분 → 복부 중완 시계 방향 온열 마사지 2분",
+    "cautions": "임산부 합곡 자극 주의, 식사 직후 복부 강압 피함",
+    "points": [
+      {"code": "CV12", "role": "주혈"},
+      {"code": "ST36", "role": "주혈"},
+      {"code": "PC6", "role": "배혈"},
+      {"code": "LI4", "role": "배혈"},
+      {"code": "SP4", "role": "배혈"}
+    ]
+  },
+  {
+    "code": "RX-TCM-HEADACHE",
+    "tradition_code": "tcm_acupressure",
+    "name_ko": "전신 긴장성 두통·편두통 처방",
+    "name_en": "TCM Headache and Migraine Formula",
+    "target_symptoms": ["headache", "migraine"],
+    "description": "두부 국소혈(백회·인당·태양·풍지)과 원위 조절혈(합곡·외관·족임읍) 조합",
+    "protocol": "풍지·태양·인당을 각 1분간 부드럽게 누른 뒤 합곡·외관·족임읍 지압",
+    "cautions": "측두부 태양혈은 세게 찌르지 않고 부드럽게 마사지",
+    "points": [
+      {"code": "GB20", "role": "주혈"},
+      {"code": "EX-HN5", "role": "주혈"},
+      {"code": "GV20", "role": "배혈"},
+      {"code": "EX-HN3", "role": "배혈"},
+      {"code": "LI4", "role": "원위혈"},
+      {"code": "TE5", "role": "원위혈"},
+      {"code": "GB41", "role": "원위혈"}
+    ]
+  },
+  {
+    "code": "RX-TCM-NECK-SHOULDER",
+    "tradition_code": "tcm_acupressure",
+    "name_ko": "전신 거북목·어깨결림 집중 처방",
+    "name_en": "TCM Neck and Shoulder Relief Formula",
+    "target_symptoms": ["neck_shoulder_pain"],
+    "description": "풍지·천주·견정·천종과 원위혈 후계·열결을 결합한 직장인 목·어깨 이완 조합",
+    "protocol": "후계·열결로 목 긴장을 먼저 푼 뒤 풍지·천주·견정·천종을 각 1~2분 지압",
+    "cautions": "임산부는 견정(GB21) 강자극 금기",
+    "points": [
+      {"code": "GB21", "role": "주혈"},
+      {"code": "GB20", "role": "주혈"},
+      {"code": "BL10", "role": "배혈"},
+      {"code": "SI11", "role": "배혈"},
+      {"code": "SI3", "role": "원위혈"},
+      {"code": "LU7", "role": "원위혈"}
+    ]
+  },
+  {
+    "code": "RX-TCM-LOWBACK",
+    "tradition_code": "tcm_acupressure",
+    "name_ko": "전신 요통·좌골신경통 처방",
+    "name_en": "TCM Low Back and Sciatica Formula",
+    "target_symptoms": ["low_back_pain", "knee_leg_pain"],
+    "description": "허리 국소혈(신수·대장수·요안·명문)과 사총혈 위중·곤륜 조합",
+    "protocol": "신수·대장수·요안을 따뜻하게 마사지한 뒤 위중·승산·곤륜 각 1분 지압",
+    "cautions": "임산부는 곤륜(BL60) 강자극 금기",
+    "points": [
+      {"code": "BL23", "role": "주혈"},
+      {"code": "BL40", "role": "주혈"},
+      {"code": "BL25", "role": "배혈"},
+      {"code": "EX-B7", "role": "배혈"},
+      {"code": "GV4", "role": "배혈"},
+      {"code": "BL60", "role": "원위혈"}
+    ]
+  },
+  {
+    "code": "RX-TCM-INSOMNIA",
+    "tradition_code": "tcm_acupressure",
+    "name_ko": "전신 불면증·심신 안정 처방",
+    "name_en": "TCM Insomnia and Calming Formula",
+    "target_symptoms": ["insomnia", "stress_anxiety"],
+    "description": "신문·내관·삼음교·안면·조해·용천을 조합한 숙면 지압 루틴",
+    "protocol": "취침 전 족욕 후 용천·조해·삼음교 각 1분 → 손목 신문·내관 각 1분 → 미간 인당 1분",
+    "cautions": "임산부는 삼음교 자극 금기",
+    "points": [
+      {"code": "HT7", "role": "주혈"},
+      {"code": "PC6", "role": "주혈"},
+      {"code": "SP6", "role": "배혈"},
+      {"code": "KI1", "role": "배혈"},
+      {"code": "KI6", "role": "배혈"},
+      {"code": "EX-HN3", "role": "배혈"},
+      {"code": "EX-HN16", "role": "특효혈"}
+    ]
+  },
+  {
+    "code": "RX-TCM-RHINITIS",
+    "tradition_code": "tcm_acupressure",
+    "name_ko": "전신 비염·코막힘 처방",
+    "name_en": "TCM Rhinitis Relief Formula",
+    "target_symptoms": ["nasal_congestion"],
+    "description": "영향·상영향(비통)·인당·합곡·풍지로 코 주변 순환을 열어주는 조합",
+    "protocol": "양손 검지를 따뜻하게 비빈 뒤 영향·상영향·인당을 각 1분 문지르고 합곡 지압",
+    "cautions": "눈 주위 자극 시 안구 압박 주의",
+    "points": [
+      {"code": "LI20", "role": "주혈"},
+      {"code": "EX-HN8", "role": "주혈"},
+      {"code": "EX-HN3", "role": "배혈"},
+      {"code": "LI4", "role": "원위혈"},
+      {"code": "GB20", "role": "배혈"}
+    ]
+  },
+  {
+    "code": "RX-TCM-EYES",
+    "tradition_code": "tcm_acupressure",
+    "name_ko": "전신 눈 피로·안구건조 케어 처방",
+    "name_en": "TCM Eye Strain Care Formula",
+    "target_symptoms": ["eye_fatigue"],
+    "description": "안구 주위 경혈(정명·찬죽·어유·사백·태양)과 간경 태충 조합",
+    "protocol": "눈을 감고 정명 → 찬죽 → 어요 → 사백 → 태양 순으로 각 30초 부드럽게 지압",
+    "cautions": "안구 자체를 직접 누르지 않도록 뼈 테두리만 압박",
+    "points": [
+      {"code": "BL1", "role": "주혈"},
+      {"code": "BL2", "role": "주혈"},
+      {"code": "EX-HN4", "role": "배혈"},
+      {"code": "ST2", "role": "배혈"},
+      {"code": "EX-HN5", "role": "배혈"},
+      {"code": "LR3", "role": "원위혈"}
+    ]
+  },
+  {
+    "code": "RX-TCM-CONSTIPATION",
+    "tradition_code": "tcm_acupressure",
+    "name_ko": "전신 변비 해소 처방",
+    "name_en": "TCM Constipation Relief Formula",
+    "target_symptoms": ["constipation"],
+    "description": "대장 모혈 천추, 삼초경 변비 특효혈 지구(TE6), 대장 합혈 곡지·상거허 조합",
+    "protocol": "지구(TE6)·곡지·상거허 각 1분 지압 후 천추(배꼽 옆 2촌)를 시계 방향 마사지",
+    "cautions": "임산부 복부 강압 금지",
+    "points": [
+      {"code": "ST25", "role": "주혈"},
+      {"code": "TE6", "role": "특효혈"},
+      {"code": "LI11", "role": "배혈"},
+      {"code": "ST37", "role": "배혈"}
+    ]
+  },
+  {
+    "code": "RX-TCM-MENSTRUAL",
+    "tradition_code": "tcm_acupressure",
+    "name_ko": "전신 생리통·부인과 케어 처방",
+    "name_en": "TCM Menstrual Pain Formula",
+    "target_symptoms": ["menstrual_pain"],
+    "description": "삼음교·혈해·관원·기해·지기로 골반 혈류를 개선하는 대표 조합",
+    "protocol": "삼음교·혈해·지기 각 1분 지압 후 하복부 관원·기해에 온찜질",
+    "cautions": "임산부 금기 처방",
+    "points": [
+      {"code": "SP6", "role": "주혈"},
+      {"code": "SP8", "role": "특효혈"},
+      {"code": "SP10", "role": "배혈"},
+      {"code": "CV4", "role": "배혈"},
+      {"code": "CV6", "role": "배혈"}
+    ]
+  },
+  {
+    "code": "RX-TCM-COLD",
+    "tradition_code": "tcm_acupressure",
+    "name_ko": "전신 초기 감기·오한 완화 처방",
+    "name_en": "TCM Early Common Cold Formula",
+    "target_symptoms": ["common_cold", "cough_asthma"],
+    "description": "풍지·대추·열결·합곡·외관으로 초기 오한과 목·코 감기를 다스리는 조합",
+    "protocol": "대추 부위를 따뜻하게 찜질한 뒤 풍지·열결·합곡·외관 각 1분 지압",
+    "cautions": "고열·호흡곤란 동반 시 의료기관 진료",
+    "points": [
+      {"code": "GV14", "role": "주혈"},
+      {"code": "GB20", "role": "주혈"},
+      {"code": "LU7", "role": "배혈"},
+      {"code": "LI4", "role": "배혈"},
+      {"code": "TE5", "role": "배혈"}
+    ]
+  },
+  {
+    "code": "RX-TCM-MOTION",
+    "tradition_code": "tcm_acupressure",
+    "name_ko": "멀미·메스꺼움 즉각 완화 처방",
+    "name_en": "Motion Sickness and Nausea Formula",
+    "target_symptoms": ["nausea_motion"],
+    "description": "전신 내관·예풍과 수지침 K9, 이혈 침점을 묶은 통합 멀미 완화 조합",
+    "protocol": "출발 15분 전 양손목 내관(PC6) 2분 지압, 귓불 뒤 예풍(TE17) 30초 부드럽게 압박",
+    "cautions": "예풍 부위 과압박 피함",
+    "points": [
+      {"code": "PC6", "role": "주혈"},
+      {"code": "TE17", "role": "배혈"},
+      {"code": "KHT-K9", "role": "수지침"},
+      {"code": "EAR-OCCIPUT", "role": "이혈"}
+    ]
+  },
+  {
+    "code": "RX-TCM-KNEE",
+    "tradition_code": "tcm_acupressure",
+    "name_ko": "무릎 관절 통증·다리 피로 처방",
+    "name_en": "Knee Pain and Leg Fatigue Formula",
+    "target_symptoms": ["knee_leg_pain"],
+    "description": "슬안·학정·양릉천·음릉천·족삼리·혈해로 무릎 주변 근육과 관절을 감싸 이완",
+    "protocol": "학정·슬안을 부드럽게 누른 뒤 양릉천·음릉천·족삼리 각 1분 지압",
+    "cautions": "관절 급성 열감·심한 부종 시 냉찜질 및 정형외과 진료",
+    "points": [
+      {"code": "EX-LE5", "role": "주혈"},
+      {"code": "EX-LE2", "role": "배혈"},
+      {"code": "GB34", "role": "배혈"},
+      {"code": "SP9", "role": "배혈"},
+      {"code": "ST36", "role": "배혈"},
+      {"code": "SP10", "role": "배혈"}
+    ]
+  },
+  {
+    "code": "RX-TCM-HANGOVER",
+    "tradition_code": "tcm_acupressure",
+    "name_ko": "간 피로·숙취 해소 통합 처방",
+    "name_en": "Liver Fatigue and Hangover Recovery Formula",
+    "target_symptoms": ["liver_detox", "fatigue_vitality", "nausea_motion"],
+    "description": "간경 태충·기문·간수와 수지침 N18, 발바닥 간 반사구 통합 조합",
+    "protocol": "태충(LR3) 2분 → 내관(PC6) 1분 → 오른발 간 반사구(FR-LIVER) 2분 지압 후 충분한 수분 섭취",
+    "cautions": "급성 알코올 중독 증상 시 응급 조치 우선",
+    "points": [
+      {"code": "LR3", "role": "주혈"},
+      {"code": "LR14", "role": "배혈"},
+      {"code": "PC6", "role": "배혈"},
+      {"code": "KHT-N18", "role": "수지침"},
+      {"code": "FR-LIVER", "role": "발반사구"}
+    ]
+  },
+  {
+    "code": "RX-FOOT-DIGESTION",
+    "tradition_code": "foot_reflexology",
+    "name_ko": "발바닥 소화기·변비 해소 코스",
+    "name_en": "Foot Reflexology Digestive Course",
+    "target_symptoms": ["indigestion", "constipation"],
+    "description": "발바닥 신장 배출 기본 후 위·췌장·십이지장·소장·대장 순서로 자극하는 표준 족부 소화기 코스",
+    "protocol": "신장→수뇨관→방광(기본) 후 위→췌장→십이지장→소장→상행·횡행·하행결장→직장 순으로 각 1분",
+    "cautions": "식후 30분 이내 시행 지양, 마사지 후 미지근한 물 1컵 섭취",
+    "points": [
+      {"code": "FR-KIDNEY", "role": "기본"},
+      {"code": "FR-STOMACH", "role": "주혈"},
+      {"code": "FR-PANCREAS", "role": "배혈"},
+      {"code": "FR-DUODENUM", "role": "배혈"},
+      {"code": "FR-SMALL-INTESTINE", "role": "배혈"},
+      {"code": "FR-ASCENDING-COLON", "role": "배혈"},
+      {"code": "FR-TRANSVERSE-COLON", "role": "배혈"},
+      {"code": "FR-DESCENDING-COLON", "role": "배혈"},
+      {"code": "FR-RECTUM-ANUS", "role": "마무리"}
+    ]
+  },
+  {
+    "code": "RX-FOOT-SLEEP-STRESS",
+    "tradition_code": "foot_reflexology",
+    "name_ko": "발바닥 숙면·스트레스 이완 코스",
+    "name_en": "Foot Reflexology Sleep and Stress Course",
+    "target_symptoms": ["insomnia", "stress_anxiety", "fatigue_vitality"],
+    "description": "태양신경총·대뇌·뇌하수체·실면(뒤꿈치) 반사구로 교감신경을 가라앉히는 저녁 루틴",
+    "protocol": "따뜻한 족욕 10분 후 태양신경총 2분 → 대뇌·뇌하수체 1분 → 뒤꿈치 중앙 2분 지압",
+    "cautions": "임산부는 뒤꿈치 강자극 피함",
+    "points": [
+      {"code": "FR-SOLAR-PLEXUS", "role": "주혈"},
+      {"code": "FR-BRAIN", "role": "주혈"},
+      {"code": "FR-PITUITARY", "role": "배혈"},
+      {"code": "FR-REPRODUCTIVE", "role": "실면부"},
+      {"code": "FR-KIDNEY", "role": "기본"}
+    ]
+  },
+  {
+    "code": "RX-EAR-DIET",
+    "tradition_code": "auricular",
+    "name_ko": "이혈 식욕조절·다이어트 대표 처방",
+    "name_en": "Auricular Appetite Control Formula",
+    "target_symptoms": ["weight_appetite", "stress_anxiety", "indigestion"],
+    "description": "기점(식욕억제)·위·내분비·신문·삼초 조합으로 스트레스성 폭식과 대사 순환을 관리",
+    "protocol": "이압패치를 부착하고 식사 20분 전 기점·위점을 각 30초씩 지그시 압박",
+    "cautions": "3~4일 간격으로 패치 교체 및 귀 휴식, 무리한 절식 지양",
+    "points": [
+      {"code": "EAR-HUNGER", "role": "주혈"},
+      {"code": "EAR-STOMACH", "role": "주혈"},
+      {"code": "EAR-ENDOCRINE", "role": "배혈"},
+      {"code": "EAR-SHENMEN", "role": "배혈"},
+      {"code": "EAR-SANJIAO", "role": "배혈"}
+    ]
+  },
+  {
+    "code": "RX-EAR-INSOMNIA",
+    "tradition_code": "auricular",
+    "name_ko": "이혈 불면·자율신경 안정 처방",
+    "name_en": "Auricular Insomnia and Autonomic Balance Formula",
+    "target_symptoms": ["insomnia", "stress_anxiety"],
+    "description": "신문·교감·피질하·심·신 조합으로 야간 신경 흥분을 가라앉히는 이혈 처방",
+    "protocol": "취침 전 신문·피질하·심·교감 부위를 면봉이나 손끝으로 1분씩 부드럽게 지압",
+    "cautions": "귀 피부 발적·통증 시 패치 제거",
+    "points": [
+      {"code": "EAR-SHENMEN", "role": "주혈"},
+      {"code": "EAR-SUBCORTEX", "role": "주혈"},
+      {"code": "EAR-SYMPATHETIC", "role": "배혈"},
+      {"code": "EAR-HEART", "role": "배혈"},
+      {"code": "EAR-KIDNEY", "role": "배혈"}
+    ]
+  },
+  {
+    "code": "RX-EAR-ALLERGY",
+    "tradition_code": "auricular",
+    "name_ko": "이혈 알레르기 비염·피부 완화 처방",
+    "name_en": "Auricular Allergy and Rhinitis Formula",
+    "target_symptoms": ["nasal_congestion", "skin_allergy"],
+    "description": "내비·풍계(알레르기점)·부신·폐·내분비 조합",
+    "protocol": "내비·풍계·부신·폐 부위에 이압패치 부착 또는 매일 2회 1분 지압",
+    "cautions": "심한 알레르기 호흡곤란 시 즉시 응급 치료",
+    "points": [
+      {"code": "EAR-INNER-NOSE", "role": "주혈"},
+      {"code": "EAR-WIND-STREAM", "role": "주혈"},
+      {"code": "EAR-ADRENAL", "role": "배혈"},
+      {"code": "EAR-LUNG", "role": "배혈"},
+      {"code": "EAR-ENDOCRINE", "role": "배혈"}
+    ]
+  }
+]
