@@ -327,10 +327,26 @@ def compute_target_organs(detail: dict[str, Any]) -> list[dict[str, Any]]:
             if sname not in lst:
                 lst.append(sname)
 
-    # Boost exact meridian-organ affinity when already relevant
+    # Boost exact meridian-organ or explicit point-organ affinity
     hint = MERIDIAN_ORGAN_HINT.get(detail.get("meridian_code", ""))
-    if hint and hint in scores:
-        scores[hint] += 4
+    code = detail.get("code", "")
+    explicit_organ_codes = {
+        "FR-PANCREAS": "spleen_pancreas",
+        "FR-SPLEEN": "spleen_pancreas",
+        "EAR-SPLEEN": "spleen_pancreas",
+        "KHT-F19": "spleen_pancreas",
+        "BL20": "spleen_pancreas",
+    }
+    if code in explicit_organ_codes:
+        eo = explicit_organ_codes[code]
+        scores[eo] = scores.get(eo, 0) + 45
+        sym_names_by_organ.setdefault(eo, ["비장·췌장 소화 대사"])
+    elif hint:
+        if hint in scores:
+            scores[hint] += 18 if hint == "spleen_pancreas" else 5
+        elif hint == "spleen_pancreas":
+            scores[hint] = 16
+            sym_names_by_organ.setdefault(hint, ["비위 소화·대사"])
 
     ranked = sorted(scores.items(), key=lambda kv: (-kv[1], kv[0]))[:4]
     out: list[dict[str, Any]] = []

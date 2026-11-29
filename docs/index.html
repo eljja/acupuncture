@@ -23,7 +23,14 @@
     <nav class="view-tabs" id="view-tabs" aria-label="신체 도판 선택"></nav>
   </header>
 
-  <main class="workspace">
+  <!-- Mobile Pane Switcher (visible <= 920px) -->
+  <nav class="mobile-pane-nav" id="mobile-pane-nav" aria-label="모바일 화면 전환">
+    <button class="mobile-pane-btn active" data-pane="atlas" type="button">1. 자극 도판</button>
+    <button class="mobile-pane-btn" data-pane="organ" type="button">2. 오장육부</button>
+    <button class="mobile-pane-btn" data-pane="inspector" type="button">3. 상세 · 검색</button>
+  </nav>
+
+  <main class="workspace" data-mobile-pane="atlas">
     <!-- COLUMN 1 (LEFT): Stimulation Site Realistic Viewport -->
     <section class="atlas-pane" aria-label="수지침·지압 자극 부위 도판">
       <div class="atlas-controls">
@@ -33,15 +40,24 @@
           <button id="btn-mode-all" class="chip" type="button" title="현재 도판의 전체 혈자리 표시">전체 보기</button>
           <button id="btn-toggle-lines" class="chip active" type="button" title="경맥/기맥 연결선 표시">경맥선</button>
           <button id="btn-toggle-labels" class="chip" type="button" title="혈자리 이름 라벨 표시">라벨</button>
+          <button id="btn-toggle-bilateral" class="chip active" type="button" title="인체 양측 대칭 혈자리 표시">양측</button>
         </div>
 
         <div class="control-group">
+          <div id="foot-side-group" class="foot-side-group hidden" role="group" aria-label="발 좌우 필터">
+            <button class="chip active" data-foot-side="all" type="button">양발</button>
+            <button class="chip" data-foot-side="right" type="button">오른발(간)</button>
+            <button class="chip" data-foot-side="left" type="button">왼발(심장)</button>
+          </div>
           <select id="meridian-filter" class="select-input" aria-label="경맥/기맥 필터">
             <option value="">전체 경맥 · 기맥</option>
           </select>
           <button id="btn-clear-highlight" class="chip chip-warn hidden" type="button">필터 해제</button>
         </div>
       </div>
+
+      <!-- Active Prescription Step-by-Step Bar -->
+      <div id="rx-banner" class="rx-banner hidden" aria-live="polite"></div>
 
       <div id="viewport" class="viewport" tabindex="0" aria-label="확대 및 드래그 가능한 인체 도판">
         <div id="stage" class="stage">
@@ -55,10 +71,10 @@
           <button id="btn-zoom-in" class="icon-btn" type="button" title="확대 (+)">+</button>
           <span id="zoom-readout" class="zoom-readout">100%</span>
           <button id="btn-zoom-out" class="icon-btn" type="button" title="축소 (-)">−</button>
-          <button id="btn-zoom-reset" class="icon-btn icon-btn-text" type="button" title="화면 맞춤">맞춤</button>
+          <button id="btn-zoom-reset" class="icon-btn icon-btn-text" type="button" title="화면 맞춤 (0)">맞춤</button>
         </div>
 
-        <div class="viewport-hint">휠: 확대/축소 · 드래그: 이동 · 점 클릭 → 가운데 오장육부 효능 표시</div>
+        <div class="viewport-hint">휠/+/-: 확대 · 드래그: 이동 · /: 검색 · Esc: 해제</div>
       </div>
     </section>
 
@@ -67,7 +83,11 @@
       <div class="organ-header">
         <div class="organ-header-top">
           <span class="pane-kicker pane-kicker-emerald">2. 효능 작용 부위 (오장육부)</span>
-          <span id="organ-active-point" class="organ-point-badge">혈자리 선택</span>
+          <div class="organ-header-right">
+            <span id="organ-risk-badge" class="tag tag-risk-high hidden"></span>
+            <button id="btn-organ-reset" class="chip chip-warn hidden" type="button">장기 필터 해제</button>
+            <span id="organ-active-point" class="organ-point-badge">혈자리 선택</span>
+          </div>
         </div>
         <div id="organ-summary-pills" class="organ-summary-pills"></div>
       </div>
@@ -88,7 +108,7 @@
           <input
             id="search-input"
             type="search"
-            placeholder="증상(두통, 체함, 불면), 혈자리(합곡, A12, 용천) 검색..."
+            placeholder="증상(두통, 체함, 불면), 혈자리(합곡, A12, 용천) 검색... (/)"
             autocomplete="off"
           />
           <button id="btn-search-clear" class="search-clear hidden" type="button" aria-label="검색어 지우기">×</button>
@@ -97,12 +117,15 @@
         <div class="quick-symptoms" id="quick-symptoms"></div>
 
         <div class="panel-tabs" role="tablist">
-          <button class="panel-tab active" data-tab="detail" role="tab" aria-selected="true">혈자리 상세</button>
+          <button class="panel-tab active" data-tab="detail" role="tab" aria-selected="true">상세</button>
           <button class="panel-tab" data-tab="search" role="tab" aria-selected="false">
-            검색 결과 <span id="search-count" class="badge-count">0</span>
+            검색 <span id="search-count" class="badge-count">0</span>
           </button>
           <button class="panel-tab" data-tab="prescriptions" role="tab" aria-selected="false">
-            배합 처방 <span id="rx-count" class="badge-count">0</span>
+            처방 <span id="rx-count" class="badge-count">0</span>
+          </button>
+          <button class="panel-tab" data-tab="favorites" role="tab" aria-selected="false">
+            ★ <span id="fav-count" class="badge-count">0</span>
           </button>
         </div>
       </div>
@@ -110,12 +133,15 @@
       <div id="tab-detail" class="panel-body"></div>
       <div id="tab-search" class="panel-body hidden"></div>
       <div id="tab-prescriptions" class="panel-body hidden"></div>
+      <div id="tab-favorites" class="panel-body hidden"></div>
 
       <footer class="disclaimer">
         본 아틀라스는 WHO 표준 경혈·고려수지침·족부 반사요법·이혈 및 공개 학술 지식그래프(AcuKG·PubMed) 참고 자료이며 의학적 진단이나 전문 치료를 대체하지 않습니다.
       </footer>
     </aside>
   </main>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
   <script src="app.js" defer></script>
 </body>

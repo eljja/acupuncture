@@ -21,7 +21,7 @@
       {
         "view_code": "hand_palm",
         "x": 0.5,
-        "y": 0.83,
+        "y": 0.835,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "A기맥 2/33 지점"
@@ -62,7 +62,7 @@
       {
         "view_code": "hand_palm",
         "x": 0.5,
-        "y": 0.679,
+        "y": 0.725,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "A기맥 7/33 지점"
@@ -103,7 +103,7 @@
       {
         "view_code": "hand_palm",
         "x": 0.5,
-        "y": 0.615,
+        "y": 0.68,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "A기맥 9/33 지점"
@@ -144,7 +144,7 @@
       {
         "view_code": "hand_palm",
         "x": 0.5,
-        "y": 0.551,
+        "y": 0.64,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "A기맥 11/33 지점"
@@ -185,7 +185,7 @@
       {
         "view_code": "hand_palm",
         "x": 0.5,
-        "y": 0.503,
+        "y": 0.6,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "A기맥 13/33 지점"
@@ -226,7 +226,7 @@
       {
         "view_code": "hand_palm",
         "x": 0.5,
-        "y": 0.461,
+        "y": 0.555,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "A기맥 15/33 지점"
@@ -249,7 +249,7 @@
     "code": "KHT-A17",
     "tradition_code": "kht",
     "meridian_code": "KHT-A",
-    "region_code": "finger_middle",
+    "region_code": "hand_palm",
     "name_ko": "A17 (임기맥(전면 정중선) 제17혈)",
     "name_hanja": null,
     "name_en": "KHT A17",
@@ -267,7 +267,7 @@
       {
         "view_code": "hand_palm",
         "x": 0.5,
-        "y": 0.42,
+        "y": 0.5,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "A기맥 17/33 지점"
@@ -290,7 +290,7 @@
     "code": "KHT-A19",
     "tradition_code": "kht",
     "meridian_code": "KHT-A",
-    "region_code": "finger_middle",
+    "region_code": "hand_palm",
     "name_ko": "A19 (임기맥(전면 정중선) 제19혈)",
     "name_hanja": null,
     "name_en": "KHT A19",
@@ -308,7 +308,7 @@
       {
         "view_code": "hand_palm",
         "x": 0.5,
-        "y": 0.367,
+        "y": 0.445,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "A기맥 19/33 지점"
@@ -349,7 +349,7 @@
       {
         "view_code": "hand_palm",
         "x": 0.5,
-        "y": 0.315,
+        "y": 0.385,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "A기맥 21/33 지점"
@@ -390,7 +390,7 @@
       {
         "view_code": "hand_palm",
         "x": 0.5,
-        "y": 0.265,
+        "y": 0.315,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "A기맥 23/33 지점"
@@ -431,7 +431,7 @@
       {
         "view_code": "hand_palm",
         "x": 0.5,
-        "y": 0.22,
+        "y": 0.25,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "A기맥 25/33 지점"
@@ -472,7 +472,7 @@
       {
         "view_code": "hand_palm",
         "x": 0.5,
-        "y": 0.175,
+        "y": 0.19,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "A기맥 27/33 지점"
@@ -513,7 +513,7 @@
       {
         "view_code": "hand_palm",
         "x": 0.5,
-        "y": 0.133,
+        "y": 0.13,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "A기맥 29/33 지점"
@@ -554,7 +554,7 @@
       {
         "view_code": "hand_palm",
         "x": 0.5,
-        "y": 0.091,
+        "y": 0.083,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "A기맥 31/33 지점"
@@ -595,7 +595,7 @@
       {
         "view_code": "hand_palm",
         "x": 0.5,
-        "y": 0.071,
+        "y": 0.067,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "A기맥 32/33 지점"
@@ -636,7 +636,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.831,
+        "y": 0.835,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "B기맥 2/27 지점"
@@ -677,7 +677,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.802,
+        "y": 0.81,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "B기맥 3/27 지점"
@@ -718,7 +718,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.773,
+        "y": 0.785,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "B기맥 4/27 지점"
@@ -759,7 +759,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.745,
+        "y": 0.76,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "B기맥 5/27 지점"
@@ -800,7 +800,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.716,
+        "y": 0.735,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "B기맥 6/27 지점"
@@ -841,7 +841,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.658,
+        "y": 0.69,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "B기맥 8/27 지점"
@@ -882,7 +882,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.629,
+        "y": 0.67,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "B기맥 9/27 지점"
@@ -923,7 +923,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.6,
+        "y": 0.65,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "B기맥 10/27 지점"
@@ -964,7 +964,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.545,
+        "y": 0.607,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "B기맥 12/27 지점"
@@ -1005,7 +1005,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.52,
+        "y": 0.583,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "B기맥 13/27 지점"
@@ -1046,7 +1046,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.47,
+        "y": 0.534,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "B기맥 15/27 지점"
@@ -1087,7 +1087,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.445,
+        "y": 0.508,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "B기맥 16/27 지점"
@@ -1110,7 +1110,7 @@
     "code": "KHT-B17",
     "tradition_code": "kht",
     "meridian_code": "KHT-B",
-    "region_code": "finger_middle",
+    "region_code": "hand_dorsum",
     "name_ko": "B17 (독기맥(척추·후두 정중선) 제17혈)",
     "name_hanja": null,
     "name_en": "KHT B17",
@@ -1128,7 +1128,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.413,
+        "y": 0.482,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "B기맥 17/27 지점"
@@ -1151,7 +1151,7 @@
     "code": "KHT-B18",
     "tradition_code": "kht",
     "meridian_code": "KHT-B",
-    "region_code": "finger_middle",
+    "region_code": "hand_dorsum",
     "name_ko": "B18 (독기맥(척추·후두 정중선) 제18혈)",
     "name_hanja": null,
     "name_en": "KHT B18",
@@ -1169,7 +1169,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.371,
+        "y": 0.456,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "B기맥 18/27 지점"
@@ -1210,7 +1210,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.286,
+        "y": 0.386,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "B기맥 20/27 지점"
@@ -1251,7 +1251,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.244,
+        "y": 0.342,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "B기맥 21/27 지점"
@@ -1292,7 +1292,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.204,
+        "y": 0.298,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "B기맥 22/27 지점"
@@ -1333,7 +1333,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.173,
+        "y": 0.254,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "B기맥 23/27 지점"
@@ -1374,7 +1374,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.081,
+        "y": 0.105,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "B기맥 26/27 지점"
@@ -1537,8 +1537,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.635,
-        "y": 0.393,
+        "x": 0.633,
+        "y": 0.4,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "C기맥 6/13 지점"
@@ -1578,8 +1578,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.64,
-        "y": 0.355,
+        "x": 0.637,
+        "y": 0.37,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "C기맥 7/13 지점"
@@ -1742,8 +1742,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.35,
-        "y": 0.22,
+        "x": 0.355,
+        "y": 0.312,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "D기맥 4/22 지점"
@@ -1783,8 +1783,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.35,
-        "y": 0.247,
+        "x": 0.36,
+        "y": 0.355,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "D기맥 5/22 지점"
@@ -1824,8 +1824,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.35,
-        "y": 0.273,
+        "x": 0.365,
+        "y": 0.398,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "D기맥 6/22 지점"
@@ -1848,7 +1848,7 @@
     "code": "KHT-D8",
     "tradition_code": "kht",
     "meridian_code": "KHT-D",
-    "region_code": "finger_ring",
+    "region_code": "hand_dorsum",
     "name_ko": "D8 (대장기맥(약지 배측 외측) 제8혈)",
     "name_hanja": null,
     "name_en": "KHT D8",
@@ -1865,8 +1865,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.357,
-        "y": 0.333,
+        "x": 0.376,
+        "y": 0.464,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "D기맥 8/22 지점"
@@ -1889,7 +1889,7 @@
     "code": "KHT-D9",
     "tradition_code": "kht",
     "meridian_code": "KHT-D",
-    "region_code": "finger_ring",
+    "region_code": "hand_dorsum",
     "name_ko": "D9 (대장기맥(약지 배측 외측) 제9혈)",
     "name_hanja": null,
     "name_en": "KHT D9",
@@ -1906,8 +1906,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.36,
-        "y": 0.364,
+        "x": 0.382,
+        "y": 0.488,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "D기맥 9/22 지점"
@@ -1930,7 +1930,7 @@
     "code": "KHT-D10",
     "tradition_code": "kht",
     "meridian_code": "KHT-D",
-    "region_code": "finger_ring",
+    "region_code": "hand_dorsum",
     "name_ko": "D10 (대장기맥(약지 배측 외측) 제10혈)",
     "name_hanja": null,
     "name_en": "KHT D10",
@@ -1947,8 +1947,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.364,
-        "y": 0.394,
+        "x": 0.388,
+        "y": 0.512,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "D기맥 10/22 지점"
@@ -1971,7 +1971,7 @@
     "code": "KHT-D11",
     "tradition_code": "kht",
     "meridian_code": "KHT-D",
-    "region_code": "finger_ring",
+    "region_code": "hand_dorsum",
     "name_ko": "D11 (대장기맥(약지 배측 외측) 제11혈)",
     "name_hanja": null,
     "name_en": "KHT D11",
@@ -1988,8 +1988,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.368,
-        "y": 0.425,
+        "x": 0.394,
+        "y": 0.536,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "D기맥 11/22 지점"
@@ -2029,8 +2029,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.381,
-        "y": 0.48,
+        "x": 0.405,
+        "y": 0.539,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "D기맥 13/22 지점"
@@ -2070,8 +2070,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.389,
-        "y": 0.507,
+        "x": 0.41,
+        "y": 0.518,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "D기맥 14/22 지점"
@@ -2111,8 +2111,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.397,
-        "y": 0.533,
+        "x": 0.415,
+        "y": 0.497,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "D기맥 15/22 지점"
@@ -2152,8 +2152,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.404,
-        "y": 0.56,
+        "x": 0.42,
+        "y": 0.476,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "D기맥 16/22 지점"
@@ -2193,8 +2193,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.412,
-        "y": 0.569,
+        "x": 0.425,
+        "y": 0.455,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "D기맥 17/22 지점"
@@ -2217,7 +2217,7 @@
     "code": "KHT-D18",
     "tradition_code": "kht",
     "meridian_code": "KHT-D",
-    "region_code": "hand_dorsum",
+    "region_code": "finger_ring",
     "name_ko": "D18 (대장기맥(약지 배측 외측) 제18혈)",
     "name_hanja": null,
     "name_en": "KHT D18",
@@ -2234,8 +2234,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.42,
-        "y": 0.525,
+        "x": 0.43,
+        "y": 0.434,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "D기맥 18/22 지점"
@@ -2258,7 +2258,7 @@
     "code": "KHT-D19",
     "tradition_code": "kht",
     "meridian_code": "KHT-D",
-    "region_code": "hand_dorsum",
+    "region_code": "finger_ring",
     "name_ko": "D19 (대장기맥(약지 배측 외측) 제19혈)",
     "name_hanja": null,
     "name_en": "KHT D19",
@@ -2275,8 +2275,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.427,
-        "y": 0.481,
+        "x": 0.435,
+        "y": 0.413,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "D기맥 19/22 지점"
@@ -2316,8 +2316,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.435,
-        "y": 0.438,
+        "x": 0.44,
+        "y": 0.392,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "D기맥 20/22 지점"
@@ -2357,8 +2357,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.442,
-        "y": 0.394,
+        "x": 0.445,
+        "y": 0.371,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "D기맥 21/22 지점"
@@ -2423,24 +2423,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
     "region_code": "finger_middle",
-    "name_ko": "E1 (위기맥(중지·손바닥·검지) 제1혈)",
+    "name_ko": "E1 (위기맥(중지·손바닥·엄지) 제1혈)",
     "name_hanja": null,
     "name_en": "KHT E1",
     "aliases": [
       "E1"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 1/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 1/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 1번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 1/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제1혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제1혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
         "x": 0.47,
-        "y": 0.13,
+        "y": 0.11,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 1/45 지점"
@@ -2464,24 +2464,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
     "region_code": "finger_middle",
-    "name_ko": "E3 (위기맥(중지·손바닥·검지) 제3혈)",
+    "name_ko": "E3 (위기맥(중지·손바닥·엄지) 제3혈)",
     "name_hanja": null,
     "name_en": "KHT E3",
     "aliases": [
       "E3"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 3/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 3/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 3번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 3/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제3혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제3혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.467,
-        "y": 0.19,
+        "x": 0.468,
+        "y": 0.167,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 3/45 지점"
@@ -2505,24 +2505,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
     "region_code": "finger_middle",
-    "name_ko": "E4 (위기맥(중지·손바닥·검지) 제4혈)",
+    "name_ko": "E4 (위기맥(중지·손바닥·엄지) 제4혈)",
     "name_hanja": null,
     "name_en": "KHT E4",
     "aliases": [
       "E4"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 4/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 4/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 4번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 4/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제4혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제4혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.466,
-        "y": 0.22,
+        "x": 0.467,
+        "y": 0.203,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 4/45 지점"
@@ -2546,24 +2546,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
     "region_code": "finger_middle",
-    "name_ko": "E5 (위기맥(중지·손바닥·검지) 제5혈)",
+    "name_ko": "E5 (위기맥(중지·손바닥·엄지) 제5혈)",
     "name_hanja": null,
     "name_en": "KHT E5",
     "aliases": [
       "E5"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 5/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 5/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 5번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 5/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제5혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제5혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
         "x": 0.465,
-        "y": 0.25,
+        "y": 0.24,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 5/45 지점"
@@ -2587,24 +2587,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
     "region_code": "finger_middle",
-    "name_ko": "E6 (위기맥(중지·손바닥·검지) 제6혈)",
+    "name_ko": "E6 (위기맥(중지·손바닥·엄지) 제6혈)",
     "name_hanja": null,
     "name_en": "KHT E6",
     "aliases": [
       "E6"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 6/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 6/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 6번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 6/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제6혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제6혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
         "x": 0.463,
-        "y": 0.28,
+        "y": 0.277,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 6/45 지점"
@@ -2628,24 +2628,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
     "region_code": "finger_middle",
-    "name_ko": "E7 (위기맥(중지·손바닥·검지) 제7혈)",
+    "name_ko": "E7 (위기맥(중지·손바닥·엄지) 제7혈)",
     "name_hanja": null,
     "name_en": "KHT E7",
     "aliases": [
       "E7"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 7/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 7/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 7번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 7/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제7혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제7혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
         "x": 0.462,
-        "y": 0.31,
+        "y": 0.313,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 7/45 지점"
@@ -2669,24 +2669,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
     "region_code": "finger_middle",
-    "name_ko": "E9 (위기맥(중지·손바닥·검지) 제9혈)",
+    "name_ko": "E9 (위기맥(중지·손바닥·엄지) 제9혈)",
     "name_hanja": null,
     "name_en": "KHT E9",
     "aliases": [
       "E9"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 9/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 9/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 9번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 9/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제9혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제9혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
         "x": 0.458,
-        "y": 0.369,
+        "y": 0.374,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 9/45 지점"
@@ -2710,19 +2710,19 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
     "region_code": "finger_middle",
-    "name_ko": "E10 (위기맥(중지·손바닥·검지) 제10혈)",
+    "name_ko": "E10 (위기맥(중지·손바닥·엄지) 제10혈)",
     "name_hanja": null,
     "name_en": "KHT E10",
     "aliases": [
       "E10"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 10/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 10/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 10번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 10/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제10혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제10혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
@@ -2750,25 +2750,25 @@
     "code": "KHT-E11",
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
-    "region_code": "finger_index",
-    "name_ko": "E11 (위기맥(중지·손바닥·검지) 제11혈)",
+    "region_code": "hand_palm",
+    "name_ko": "E11 (위기맥(중지·손바닥·엄지) 제11혈)",
     "name_hanja": null,
     "name_en": "KHT E11",
     "aliases": [
       "E11"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 11/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 11/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 11번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 11/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제11혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제11혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
         "x": 0.453,
-        "y": 0.426,
+        "y": 0.422,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 11/45 지점"
@@ -2792,24 +2792,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
     "region_code": "hand_palm",
-    "name_ko": "E12 (위기맥(중지·손바닥·검지) 제12혈)",
+    "name_ko": "E12 (위기맥(중지·손바닥·엄지) 제12혈)",
     "name_hanja": null,
     "name_en": "KHT E12",
     "aliases": [
       "E12"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 12/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 12/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 12번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 12/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제12혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제12혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.45,
-        "y": 0.455,
+        "x": 0.451,
+        "y": 0.445,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 12/45 지점"
@@ -2833,24 +2833,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
     "region_code": "hand_palm",
-    "name_ko": "E13 (위기맥(중지·손바닥·검지) 제13혈)",
+    "name_ko": "E13 (위기맥(중지·손바닥·엄지) 제13혈)",
     "name_hanja": null,
     "name_en": "KHT E13",
     "aliases": [
       "E13"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 13/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 13/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 13번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 13/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제13혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제13혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.447,
-        "y": 0.484,
+        "x": 0.448,
+        "y": 0.469,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 13/45 지점"
@@ -2874,24 +2874,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
     "region_code": "hand_palm",
-    "name_ko": "E14 (위기맥(중지·손바닥·검지) 제14혈)",
+    "name_ko": "E14 (위기맥(중지·손바닥·엄지) 제14혈)",
     "name_hanja": null,
     "name_en": "KHT E14",
     "aliases": [
       "E14"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 14/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 14/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 14번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 14/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제14혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제14혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.445,
-        "y": 0.512,
+        "x": 0.446,
+        "y": 0.493,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 14/45 지점"
@@ -2915,24 +2915,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
     "region_code": "hand_palm",
-    "name_ko": "E15 (위기맥(중지·손바닥·검지) 제15혈)",
+    "name_ko": "E15 (위기맥(중지·손바닥·엄지) 제15혈)",
     "name_hanja": null,
     "name_en": "KHT E15",
     "aliases": [
       "E15"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 15/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 15/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 15번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 15/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제15혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제15혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.442,
-        "y": 0.541,
+        "x": 0.444,
+        "y": 0.517,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 15/45 지점"
@@ -2956,24 +2956,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
     "region_code": "hand_palm",
-    "name_ko": "E16 (위기맥(중지·손바닥·검지) 제16혈)",
+    "name_ko": "E16 (위기맥(중지·손바닥·엄지) 제16혈)",
     "name_hanja": null,
     "name_en": "KHT E16",
     "aliases": [
       "E16"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 16/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 16/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 16번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 16/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제16혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제16혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.44,
-        "y": 0.567,
+        "x": 0.442,
+        "y": 0.541,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 16/45 지점"
@@ -2997,24 +2997,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
     "region_code": "hand_palm",
-    "name_ko": "E17 (위기맥(중지·손바닥·검지) 제17혈)",
+    "name_ko": "E17 (위기맥(중지·손바닥·엄지) 제17혈)",
     "name_hanja": null,
     "name_en": "KHT E17",
     "aliases": [
       "E17"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 17/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 17/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 17번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 17/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제17혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제17혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.438,
-        "y": 0.589,
+        "x": 0.439,
+        "y": 0.565,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 17/45 지점"
@@ -3038,24 +3038,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
     "region_code": "hand_palm",
-    "name_ko": "E18 (위기맥(중지·손바닥·검지) 제18혈)",
+    "name_ko": "E18 (위기맥(중지·손바닥·엄지) 제18혈)",
     "name_hanja": null,
     "name_en": "KHT E18",
     "aliases": [
       "E18"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 18/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 18/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 18번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 18/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제18혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제18혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
         "x": 0.437,
-        "y": 0.611,
+        "y": 0.588,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 18/45 지점"
@@ -3079,24 +3079,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
     "region_code": "hand_palm",
-    "name_ko": "E19 (위기맥(중지·손바닥·검지) 제19혈)",
+    "name_ko": "E19 (위기맥(중지·손바닥·엄지) 제19혈)",
     "name_hanja": null,
     "name_en": "KHT E19",
     "aliases": [
       "E19"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 19/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 19/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 19번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 19/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제19혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제19혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
         "x": 0.435,
-        "y": 0.633,
+        "y": 0.612,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 19/45 지점"
@@ -3120,24 +3120,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
     "region_code": "hand_palm",
-    "name_ko": "E20 (위기맥(중지·손바닥·검지) 제20혈)",
+    "name_ko": "E20 (위기맥(중지·손바닥·엄지) 제20혈)",
     "name_hanja": null,
     "name_en": "KHT E20",
     "aliases": [
       "E20"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 20/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 20/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 20번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 20/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제20혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제20혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.434,
-        "y": 0.655,
+        "x": 0.432,
+        "y": 0.636,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 20/45 지점"
@@ -3161,24 +3161,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
     "region_code": "hand_palm",
-    "name_ko": "E23 (위기맥(중지·손바닥·검지) 제23혈)",
+    "name_ko": "E23 (위기맥(중지·손바닥·엄지) 제23혈)",
     "name_hanja": null,
     "name_en": "KHT E23",
     "aliases": [
       "E23"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 23/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 23/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 23번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 23/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제23혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제23혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
         "x": 0.43,
-        "y": 0.72,
+        "y": 0.725,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 23/45 지점"
@@ -3202,24 +3202,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
     "region_code": "hand_palm",
-    "name_ko": "E25 (위기맥(중지·손바닥·검지) 제25혈)",
+    "name_ko": "E25 (위기맥(중지·손바닥·엄지) 제25혈)",
     "name_hanja": null,
     "name_en": "KHT E25",
     "aliases": [
       "E25"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 25/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 25/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 25번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 25/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제25혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제25혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.411,
-        "y": 0.644,
+        "x": 0.416,
+        "y": 0.736,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 25/45 지점"
@@ -3243,24 +3243,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
     "region_code": "hand_palm",
-    "name_ko": "E26 (위기맥(중지·손바닥·검지) 제26혈)",
+    "name_ko": "E26 (위기맥(중지·손바닥·엄지) 제26혈)",
     "name_hanja": null,
     "name_en": "KHT E26",
     "aliases": [
       "E26"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 26/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 26/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 26번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 26/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제26혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제26혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.401,
-        "y": 0.605,
+        "x": 0.402,
+        "y": 0.723,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 26/45 지점"
@@ -3284,24 +3284,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
     "region_code": "hand_palm",
-    "name_ko": "E27 (위기맥(중지·손바닥·검지) 제27혈)",
+    "name_ko": "E27 (위기맥(중지·손바닥·엄지) 제27혈)",
     "name_hanja": null,
     "name_en": "KHT E27",
     "aliases": [
       "E27"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 27/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 27/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 27번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 27/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제27혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제27혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.392,
-        "y": 0.567,
+        "x": 0.388,
+        "y": 0.709,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 27/45 지점"
@@ -3325,24 +3325,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
     "region_code": "hand_palm",
-    "name_ko": "E28 (위기맥(중지·손바닥·검지) 제28혈)",
+    "name_ko": "E28 (위기맥(중지·손바닥·엄지) 제28혈)",
     "name_hanja": null,
     "name_en": "KHT E28",
     "aliases": [
       "E28"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 28/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 28/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 28번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 28/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제28혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제28혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.382,
-        "y": 0.529,
+        "x": 0.374,
+        "y": 0.696,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 28/45 지점"
@@ -3366,24 +3366,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
     "region_code": "hand_palm",
-    "name_ko": "E29 (위기맥(중지·손바닥·검지) 제29혈)",
+    "name_ko": "E29 (위기맥(중지·손바닥·엄지) 제29혈)",
     "name_hanja": null,
     "name_en": "KHT E29",
     "aliases": [
       "E29"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 29/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 29/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 29번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 29/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제29혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제29혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.373,
-        "y": 0.491,
+        "x": 0.36,
+        "y": 0.682,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 29/45 지점"
@@ -3407,24 +3407,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
     "region_code": "hand_palm",
-    "name_ko": "E30 (위기맥(중지·손바닥·검지) 제30혈)",
+    "name_ko": "E30 (위기맥(중지·손바닥·엄지) 제30혈)",
     "name_hanja": null,
     "name_en": "KHT E30",
     "aliases": [
       "E30"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 30/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 30/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 30번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 30/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제30혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제30혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.363,
-        "y": 0.453,
+        "x": 0.346,
+        "y": 0.669,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 30/45 지점"
@@ -3447,25 +3447,25 @@
     "code": "KHT-E31",
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
-    "region_code": "finger_index",
-    "name_ko": "E31 (위기맥(중지·손바닥·검지) 제31혈)",
+    "region_code": "hand_palm",
+    "name_ko": "E31 (위기맥(중지·손바닥·엄지) 제31혈)",
     "name_hanja": null,
     "name_en": "KHT E31",
     "aliases": [
       "E31"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 31/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 31/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 31번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 31/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제31혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제31혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.358,
-        "y": 0.429,
+        "x": 0.333,
+        "y": 0.655,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 31/45 지점"
@@ -3488,25 +3488,25 @@
     "code": "KHT-E32",
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
-    "region_code": "finger_index",
-    "name_ko": "E32 (위기맥(중지·손바닥·검지) 제32혈)",
+    "region_code": "hand_palm",
+    "name_ko": "E32 (위기맥(중지·손바닥·엄지) 제32혈)",
     "name_hanja": null,
     "name_en": "KHT E32",
     "aliases": [
       "E32"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 32/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 32/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 32번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 32/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제32혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제32혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.355,
-        "y": 0.413,
+        "x": 0.319,
+        "y": 0.641,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 32/45 지점"
@@ -3529,25 +3529,25 @@
     "code": "KHT-E33",
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
-    "region_code": "finger_middle",
-    "name_ko": "E33 (위기맥(중지·손바닥·검지) 제33혈)",
+    "region_code": "hand_palm",
+    "name_ko": "E33 (위기맥(중지·손바닥·엄지) 제33혈)",
     "name_hanja": null,
     "name_en": "KHT E33",
     "aliases": [
       "E33"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 33/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 33/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 33번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 33/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제33혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제33혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.353,
-        "y": 0.396,
+        "x": 0.305,
+        "y": 0.628,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 33/45 지점"
@@ -3570,25 +3570,25 @@
     "code": "KHT-E34",
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
-    "region_code": "finger_middle",
-    "name_ko": "E34 (위기맥(중지·손바닥·검지) 제34혈)",
+    "region_code": "hand_palm",
+    "name_ko": "E34 (위기맥(중지·손바닥·엄지) 제34혈)",
     "name_hanja": null,
     "name_en": "KHT E34",
     "aliases": [
       "E34"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 34/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 34/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 34번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 34/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제34혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제34혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.35,
-        "y": 0.38,
+        "x": 0.291,
+        "y": 0.614,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 34/45 지점"
@@ -3611,25 +3611,25 @@
     "code": "KHT-E35",
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
-    "region_code": "finger_middle",
-    "name_ko": "E35 (위기맥(중지·손바닥·검지) 제35혈)",
+    "region_code": "finger_thumb",
+    "name_ko": "E35 (위기맥(중지·손바닥·엄지) 제35혈)",
     "name_hanja": null,
     "name_en": "KHT E35",
     "aliases": [
       "E35"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 35/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 35/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 35번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 35/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제35혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제35혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.347,
-        "y": 0.364,
+        "x": 0.277,
+        "y": 0.601,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 35/45 지점"
@@ -3652,25 +3652,25 @@
     "code": "KHT-E36",
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
-    "region_code": "finger_middle",
-    "name_ko": "E36 (위기맥(중지·손바닥·검지) 제36혈)",
+    "region_code": "finger_thumb",
+    "name_ko": "E36 (위기맥(중지·손바닥·엄지) 제36혈)",
     "name_hanja": null,
     "name_en": "KHT E36",
     "aliases": [
       "E36"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 36/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 36/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 36번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 36/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제36혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제36혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.345,
-        "y": 0.347,
+        "x": 0.263,
+        "y": 0.587,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 36/45 지점"
@@ -3693,25 +3693,25 @@
     "code": "KHT-E37",
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
-    "region_code": "finger_middle",
-    "name_ko": "E37 (위기맥(중지·손바닥·검지) 제37혈)",
+    "region_code": "finger_thumb",
+    "name_ko": "E37 (위기맥(중지·손바닥·엄지) 제37혈)",
     "name_hanja": null,
     "name_en": "KHT E37",
     "aliases": [
       "E37"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 37/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 37/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 37번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 37/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제37혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제37혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.342,
-        "y": 0.331,
+        "x": 0.249,
+        "y": 0.574,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 37/45 지점"
@@ -3734,25 +3734,25 @@
     "code": "KHT-E39",
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
-    "region_code": "finger_middle",
-    "name_ko": "E39 (위기맥(중지·손바닥·검지) 제39혈)",
+    "region_code": "finger_thumb",
+    "name_ko": "E39 (위기맥(중지·손바닥·엄지) 제39혈)",
     "name_hanja": null,
     "name_en": "KHT E39",
     "aliases": [
       "E39"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 39/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 39/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 39번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 39/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제39혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제39혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.335,
-        "y": 0.287,
+        "x": 0.22,
+        "y": 0.54,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 39/45 지점"
@@ -3775,25 +3775,25 @@
     "code": "KHT-E41",
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
-    "region_code": "finger_middle",
-    "name_ko": "E41 (위기맥(중지·손바닥·검지) 제41혈)",
+    "region_code": "finger_thumb",
+    "name_ko": "E41 (위기맥(중지·손바닥·엄지) 제41혈)",
     "name_hanja": null,
     "name_en": "KHT E41",
     "aliases": [
       "E41"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 41/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 41/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 41번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 41/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제41혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제41혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.326,
-        "y": 0.238,
+        "x": 0.19,
+        "y": 0.5,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 41/45 지점"
@@ -3816,25 +3816,25 @@
     "code": "KHT-E43",
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
-    "region_code": "finger_middle",
-    "name_ko": "E43 (위기맥(중지·손바닥·검지) 제43혈)",
+    "region_code": "finger_thumb",
+    "name_ko": "E43 (위기맥(중지·손바닥·엄지) 제43혈)",
     "name_hanja": null,
     "name_en": "KHT E43",
     "aliases": [
       "E43"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 43/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 43/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 43번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 43/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제43혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제43혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.318,
-        "y": 0.189,
+        "x": 0.165,
+        "y": 0.463,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 43/45 지점"
@@ -3857,25 +3857,25 @@
     "code": "KHT-E44",
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
-    "region_code": "finger_middle",
-    "name_ko": "E44 (위기맥(중지·손바닥·검지) 제44혈)",
+    "region_code": "finger_thumb",
+    "name_ko": "E44 (위기맥(중지·손바닥·엄지) 제44혈)",
     "name_hanja": null,
     "name_en": "KHT E44",
     "aliases": [
       "E44"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 위기맥(중지·손바닥·검지) 유주선상 44/45 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 위기맥(중지·손바닥·엄지) 유주선상 44/45 지점 (손바닥 측)",
     "location_method": "E기맥 전체 45혈 중 44번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "E1~E45 구간 44/45 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·검지) 제44혈",
+    "summary": "위장·소화기·안면·하지 기능 조절에 쓰이는 고려수지침 위기맥(중지·손바닥·엄지) 제44혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.314,
-        "y": 0.165,
+        "x": 0.155,
+        "y": 0.447,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E기맥 44/45 지점"
@@ -3898,25 +3898,25 @@
     "code": "KHT-F2",
     "tradition_code": "kht",
     "meridian_code": "KHT-F",
-    "region_code": "finger_index",
-    "name_ko": "F2 (비기맥(검지 내측·손바닥) 제2혈)",
+    "region_code": "finger_pinky",
+    "name_ko": "F2 (비기맥(소지 내측·손바닥) 제2혈)",
     "name_hanja": null,
     "name_en": "KHT F2",
     "aliases": [
       "F2"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 비기맥(검지 내측·손바닥) 유주선상 2/22 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 비기맥(소지 내측·손바닥) 유주선상 2/22 지점 (손바닥 측)",
     "location_method": "F기맥 전체 22혈 중 2번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "F1~F22 구간 2/22 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(검지 내측·손바닥) 제2혈",
+    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(소지 내측·손바닥) 제2혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.344,
-        "y": 0.178,
+        "x": 0.8,
+        "y": 0.247,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "F기맥 2/22 지점"
@@ -3939,25 +3939,25 @@
     "code": "KHT-F3",
     "tradition_code": "kht",
     "meridian_code": "KHT-F",
-    "region_code": "finger_index",
-    "name_ko": "F3 (비기맥(검지 내측·손바닥) 제3혈)",
+    "region_code": "finger_pinky",
+    "name_ko": "F3 (비기맥(소지 내측·손바닥) 제3혈)",
     "name_hanja": null,
     "name_en": "KHT F3",
     "aliases": [
       "F3"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 비기맥(검지 내측·손바닥) 유주선상 3/22 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 비기맥(소지 내측·손바닥) 유주선상 3/22 지점 (손바닥 측)",
     "location_method": "F기맥 전체 22혈 중 3번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "F1~F22 구간 3/22 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(검지 내측·손바닥) 제3혈",
+    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(소지 내측·손바닥) 제3혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.348,
-        "y": 0.216,
+        "x": 0.795,
+        "y": 0.273,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "F기맥 3/22 지점"
@@ -3980,25 +3980,25 @@
     "code": "KHT-F5",
     "tradition_code": "kht",
     "meridian_code": "KHT-F",
-    "region_code": "finger_index",
-    "name_ko": "F5 (비기맥(검지 내측·손바닥) 제5혈)",
+    "region_code": "finger_pinky",
+    "name_ko": "F5 (비기맥(소지 내측·손바닥) 제5혈)",
     "name_hanja": null,
     "name_en": "KHT F5",
     "aliases": [
       "F5"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 비기맥(검지 내측·손바닥) 유주선상 5/22 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 비기맥(소지 내측·손바닥) 유주선상 5/22 지점 (손바닥 측)",
     "location_method": "F기맥 전체 22혈 중 5번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "F1~F22 구간 5/22 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(검지 내측·손바닥) 제5혈",
+    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(소지 내측·손바닥) 제5혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.355,
-        "y": 0.292,
+        "x": 0.782,
+        "y": 0.34,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "F기맥 5/22 지점"
@@ -4021,25 +4021,25 @@
     "code": "KHT-F7",
     "tradition_code": "kht",
     "meridian_code": "KHT-F",
-    "region_code": "finger_index",
-    "name_ko": "F7 (비기맥(검지 내측·손바닥) 제7혈)",
+    "region_code": "finger_pinky",
+    "name_ko": "F7 (비기맥(소지 내측·손바닥) 제7혈)",
     "name_hanja": null,
     "name_en": "KHT F7",
     "aliases": [
       "F7"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 비기맥(검지 내측·손바닥) 유주선상 7/22 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 비기맥(소지 내측·손바닥) 유주선상 7/22 지점 (손바닥 측)",
     "location_method": "F기맥 전체 22혈 중 7번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "F1~F22 구간 7/22 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(검지 내측·손바닥) 제7혈",
+    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(소지 내측·손바닥) 제7혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.363,
-        "y": 0.36,
+        "x": 0.747,
+        "y": 0.398,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "F기맥 7/22 지점"
@@ -4062,25 +4062,25 @@
     "code": "KHT-F8",
     "tradition_code": "kht",
     "meridian_code": "KHT-F",
-    "region_code": "finger_index",
-    "name_ko": "F8 (비기맥(검지 내측·손바닥) 제8혈)",
+    "region_code": "finger_pinky",
+    "name_ko": "F8 (비기맥(소지 내측·손바닥) 제8혈)",
     "name_hanja": null,
     "name_en": "KHT F8",
     "aliases": [
       "F8"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 비기맥(검지 내측·손바닥) 유주선상 8/22 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 비기맥(소지 내측·손바닥) 유주선상 8/22 지점 (손바닥 측)",
     "location_method": "F기맥 전체 22혈 중 8번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "F1~F22 구간 8/22 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(검지 내측·손바닥) 제8혈",
+    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(소지 내측·손바닥) 제8혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.367,
-        "y": 0.387,
+        "x": 0.719,
+        "y": 0.417,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "F기맥 8/22 지점"
@@ -4103,25 +4103,25 @@
     "code": "KHT-F9",
     "tradition_code": "kht",
     "meridian_code": "KHT-F",
-    "region_code": "finger_index",
-    "name_ko": "F9 (비기맥(검지 내측·손바닥) 제9혈)",
+    "region_code": "finger_pinky",
+    "name_ko": "F9 (비기맥(소지 내측·손바닥) 제9혈)",
     "name_hanja": null,
     "name_en": "KHT F9",
     "aliases": [
       "F9"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 비기맥(검지 내측·손바닥) 유주선상 9/22 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 비기맥(소지 내측·손바닥) 유주선상 9/22 지점 (손바닥 측)",
     "location_method": "F기맥 전체 22혈 중 9번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "F1~F22 구간 9/22 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(검지 내측·손바닥) 제9혈",
+    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(소지 내측·손바닥) 제9혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.37,
-        "y": 0.413,
+        "x": 0.691,
+        "y": 0.435,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "F기맥 9/22 지점"
@@ -4144,25 +4144,25 @@
     "code": "KHT-F10",
     "tradition_code": "kht",
     "meridian_code": "KHT-F",
-    "region_code": "finger_index",
-    "name_ko": "F10 (비기맥(검지 내측·손바닥) 제10혈)",
+    "region_code": "finger_pinky",
+    "name_ko": "F10 (비기맥(소지 내측·손바닥) 제10혈)",
     "name_hanja": null,
     "name_en": "KHT F10",
     "aliases": [
       "F10"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 비기맥(검지 내측·손바닥) 유주선상 10/22 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 비기맥(소지 내측·손바닥) 유주선상 10/22 지점 (손바닥 측)",
     "location_method": "F기맥 전체 22혈 중 10번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "F1~F22 구간 10/22 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(검지 내측·손바닥) 제10혈",
+    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(소지 내측·손바닥) 제10혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.374,
-        "y": 0.44,
+        "x": 0.663,
+        "y": 0.454,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "F기맥 10/22 지점"
@@ -4186,24 +4186,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-F",
     "region_code": "hand_palm",
-    "name_ko": "F11 (비기맥(검지 내측·손바닥) 제11혈)",
+    "name_ko": "F11 (비기맥(소지 내측·손바닥) 제11혈)",
     "name_hanja": null,
     "name_en": "KHT F11",
     "aliases": [
       "F11"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 비기맥(검지 내측·손바닥) 유주선상 11/22 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 비기맥(소지 내측·손바닥) 유주선상 11/22 지점 (손바닥 측)",
     "location_method": "F기맥 전체 22혈 중 11번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "F1~F22 구간 11/22 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(검지 내측·손바닥) 제11혈",
+    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(소지 내측·손바닥) 제11혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.378,
-        "y": 0.467,
+        "x": 0.635,
+        "y": 0.472,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "F기맥 11/22 지점"
@@ -4227,24 +4227,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-F",
     "region_code": "hand_palm",
-    "name_ko": "F12 (비기맥(검지 내측·손바닥) 제12혈)",
+    "name_ko": "F12 (비기맥(소지 내측·손바닥) 제12혈)",
     "name_hanja": null,
     "name_en": "KHT F12",
     "aliases": [
       "F12"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 비기맥(검지 내측·손바닥) 유주선상 12/22 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 비기맥(소지 내측·손바닥) 유주선상 12/22 지점 (손바닥 측)",
     "location_method": "F기맥 전체 22혈 중 12번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "F1~F22 구간 12/22 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(검지 내측·손바닥) 제12혈",
+    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(소지 내측·손바닥) 제12혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.383,
-        "y": 0.493,
+        "x": 0.607,
+        "y": 0.491,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "F기맥 12/22 지점"
@@ -4268,24 +4268,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-F",
     "region_code": "hand_palm",
-    "name_ko": "F13 (비기맥(검지 내측·손바닥) 제13혈)",
+    "name_ko": "F13 (비기맥(소지 내측·손바닥) 제13혈)",
     "name_hanja": null,
     "name_en": "KHT F13",
     "aliases": [
       "F13"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 비기맥(검지 내측·손바닥) 유주선상 13/22 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 비기맥(소지 내측·손바닥) 유주선상 13/22 지점 (손바닥 측)",
     "location_method": "F기맥 전체 22혈 중 13번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "F1~F22 구간 13/22 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(검지 내측·손바닥) 제13혈",
+    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(소지 내측·손바닥) 제13혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.389,
-        "y": 0.52,
+        "x": 0.578,
+        "y": 0.509,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "F기맥 13/22 지점"
@@ -4309,24 +4309,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-F",
     "region_code": "hand_palm",
-    "name_ko": "F14 (비기맥(검지 내측·손바닥) 제14혈)",
+    "name_ko": "F14 (비기맥(소지 내측·손바닥) 제14혈)",
     "name_hanja": null,
     "name_en": "KHT F14",
     "aliases": [
       "F14"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 비기맥(검지 내측·손바닥) 유주선상 14/22 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 비기맥(소지 내측·손바닥) 유주선상 14/22 지점 (손바닥 측)",
     "location_method": "F기맥 전체 22혈 중 14번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "F1~F22 구간 14/22 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(검지 내측·손바닥) 제14혈",
+    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(소지 내측·손바닥) 제14혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.394,
-        "y": 0.547,
+        "x": 0.55,
+        "y": 0.528,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "F기맥 14/22 지점"
@@ -4350,24 +4350,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-F",
     "region_code": "hand_palm",
-    "name_ko": "F15 (비기맥(검지 내측·손바닥) 제15혈)",
+    "name_ko": "F15 (비기맥(소지 내측·손바닥) 제15혈)",
     "name_hanja": null,
     "name_en": "KHT F15",
     "aliases": [
       "F15"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 비기맥(검지 내측·손바닥) 유주선상 15/22 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 비기맥(소지 내측·손바닥) 유주선상 15/22 지점 (손바닥 측)",
     "location_method": "F기맥 전체 22혈 중 15번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "F1~F22 구간 15/22 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(검지 내측·손바닥) 제15혈",
+    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(소지 내측·손바닥) 제15혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.4,
-        "y": 0.573,
+        "x": 0.522,
+        "y": 0.546,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "F기맥 15/22 지점"
@@ -4391,24 +4391,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-F",
     "region_code": "hand_palm",
-    "name_ko": "F16 (비기맥(검지 내측·손바닥) 제16혈)",
+    "name_ko": "F16 (비기맥(소지 내측·손바닥) 제16혈)",
     "name_hanja": null,
     "name_en": "KHT F16",
     "aliases": [
       "F16"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 비기맥(검지 내측·손바닥) 유주선상 16/22 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 비기맥(소지 내측·손바닥) 유주선상 16/22 지점 (손바닥 측)",
     "location_method": "F기맥 전체 22혈 중 16번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "F1~F22 구간 16/22 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(검지 내측·손바닥) 제16혈",
+    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(소지 내측·손바닥) 제16혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.406,
-        "y": 0.6,
+        "x": 0.494,
+        "y": 0.565,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "F기맥 16/22 지점"
@@ -4432,24 +4432,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-F",
     "region_code": "hand_palm",
-    "name_ko": "F17 (비기맥(검지 내측·손바닥) 제17혈)",
+    "name_ko": "F17 (비기맥(소지 내측·손바닥) 제17혈)",
     "name_hanja": null,
     "name_en": "KHT F17",
     "aliases": [
       "F17"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 비기맥(검지 내측·손바닥) 유주선상 17/22 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 비기맥(소지 내측·손바닥) 유주선상 17/22 지점 (손바닥 측)",
     "location_method": "F기맥 전체 22혈 중 17번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "F1~F22 구간 17/22 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(검지 내측·손바닥) 제17혈",
+    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(소지 내측·손바닥) 제17혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.41,
-        "y": 0.615,
+        "x": 0.466,
+        "y": 0.583,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "F기맥 17/22 지점"
@@ -4473,24 +4473,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-F",
     "region_code": "hand_palm",
-    "name_ko": "F18 (비기맥(검지 내측·손바닥) 제18혈)",
+    "name_ko": "F18 (비기맥(소지 내측·손바닥) 제18혈)",
     "name_hanja": null,
     "name_en": "KHT F18",
     "aliases": [
       "F18"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 비기맥(검지 내측·손바닥) 유주선상 18/22 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 비기맥(소지 내측·손바닥) 유주선상 18/22 지점 (손바닥 측)",
     "location_method": "F기맥 전체 22혈 중 18번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "F1~F22 구간 18/22 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(검지 내측·손바닥) 제18혈",
+    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(소지 내측·손바닥) 제18혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.412,
-        "y": 0.594,
+        "x": 0.438,
+        "y": 0.602,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "F기맥 18/22 지점"
@@ -4514,24 +4514,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-F",
     "region_code": "hand_palm",
-    "name_ko": "F20 (비기맥(검지 내측·손바닥) 제20혈)",
+    "name_ko": "F20 (비기맥(소지 내측·손바닥) 제20혈)",
     "name_hanja": null,
     "name_en": "KHT F20",
     "aliases": [
       "F20"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 비기맥(검지 내측·손바닥) 유주선상 20/22 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 비기맥(소지 내측·손바닥) 유주선상 20/22 지점 (손바닥 측)",
     "location_method": "F기맥 전체 22혈 중 20번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "F1~F22 구간 20/22 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(검지 내측·손바닥) 제20혈",
+    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(소지 내측·손바닥) 제20혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.416,
-        "y": 0.552,
+        "x": 0.413,
+        "y": 0.587,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "F기맥 20/22 지점"
@@ -4555,24 +4555,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-F",
     "region_code": "hand_palm",
-    "name_ko": "F21 (비기맥(검지 내측·손바닥) 제21혈)",
+    "name_ko": "F21 (비기맥(소지 내측·손바닥) 제21혈)",
     "name_hanja": null,
     "name_en": "KHT F21",
     "aliases": [
       "F21"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 비기맥(검지 내측·손바닥) 유주선상 21/22 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 비기맥(소지 내측·손바닥) 유주선상 21/22 지점 (손바닥 측)",
     "location_method": "F기맥 전체 22혈 중 21번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "F1~F22 구간 21/22 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(검지 내측·손바닥) 제21혈",
+    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(소지 내측·손바닥) 제21혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.418,
-        "y": 0.531,
+        "x": 0.417,
+        "y": 0.553,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "F기맥 21/22 지점"
@@ -4596,24 +4596,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-F",
     "region_code": "hand_palm",
-    "name_ko": "F22 (비기맥(검지 내측·손바닥) 제22혈)",
+    "name_ko": "F22 (비기맥(소지 내측·손바닥) 제22혈)",
     "name_hanja": null,
     "name_en": "KHT F22",
     "aliases": [
       "F22"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 비기맥(검지 내측·손바닥) 유주선상 22/22 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 비기맥(소지 내측·손바닥) 유주선상 22/22 지점 (손바닥 측)",
     "location_method": "F기맥 전체 22혈 중 22번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "F1~F22 구간 22/22 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(검지 내측·손바닥) 제22혈",
+    "summary": "비장·췌장·부인과 기능 조절에 쓰이는 고려수지침 비기맥(소지 내측·손바닥) 제22혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
         "x": 0.42,
-        "y": 0.51,
+        "y": 0.52,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "F기맥 22/22 지점"
@@ -4637,24 +4637,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-G",
     "region_code": "hand_palm",
-    "name_ko": "G1 (심기맥(소지 내측) 제1혈)",
+    "name_ko": "G1 (심기맥(검지 내측) 제1혈)",
     "name_hanja": null,
     "name_en": "KHT G1",
     "aliases": [
       "G1"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 심기맥(소지 내측) 유주선상 1/15 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 심기맥(검지 내측) 유주선상 1/15 지점 (손바닥 측)",
     "location_method": "G기맥 전체 15혈 중 1번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "G1~G15 구간 1/15 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "심장·혈액순환·정신 기능 조절에 쓰이는 고려수지침 심기맥(소지 내측) 제1혈",
+    "summary": "심장·혈액순환·정신 기능 조절에 쓰이는 고려수지침 심기맥(검지 내측) 제1혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.74,
-        "y": 0.54,
+        "x": 0.41,
+        "y": 0.52,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "G기맥 1/15 지점"
@@ -4678,24 +4678,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-G",
     "region_code": "hand_palm",
-    "name_ko": "G2 (심기맥(소지 내측) 제2혈)",
+    "name_ko": "G2 (심기맥(검지 내측) 제2혈)",
     "name_hanja": null,
     "name_en": "KHT G2",
     "aliases": [
       "G2"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 심기맥(소지 내측) 유주선상 2/15 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 심기맥(검지 내측) 유주선상 2/15 지점 (손바닥 측)",
     "location_method": "G기맥 전체 15혈 중 2번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "G1~G15 구간 2/15 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "심장·혈액순환·정신 기능 조절에 쓰이는 고려수지침 심기맥(소지 내측) 제2혈",
+    "summary": "심장·혈액순환·정신 기능 조절에 쓰이는 고려수지침 심기맥(검지 내측) 제2혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.749,
-        "y": 0.506,
+        "x": 0.401,
+        "y": 0.495,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "G기맥 2/15 지점"
@@ -4719,24 +4719,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-G",
     "region_code": "hand_palm",
-    "name_ko": "G3 (심기맥(소지 내측) 제3혈)",
+    "name_ko": "G3 (심기맥(검지 내측) 제3혈)",
     "name_hanja": null,
     "name_en": "KHT G3",
     "aliases": [
       "G3"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 심기맥(소지 내측) 유주선상 3/15 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 심기맥(검지 내측) 유주선상 3/15 지점 (손바닥 측)",
     "location_method": "G기맥 전체 15혈 중 3번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "G1~G15 구간 3/15 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "심장·혈액순환·정신 기능 조절에 쓰이는 고려수지침 심기맥(소지 내측) 제3혈",
+    "summary": "심장·혈액순환·정신 기능 조절에 쓰이는 고려수지침 심기맥(검지 내측) 제3혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.757,
-        "y": 0.471,
+        "x": 0.392,
+        "y": 0.47,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "G기맥 3/15 지점"
@@ -4759,25 +4759,25 @@
     "code": "KHT-G4",
     "tradition_code": "kht",
     "meridian_code": "KHT-G",
-    "region_code": "finger_pinky",
-    "name_ko": "G4 (심기맥(소지 내측) 제4혈)",
+    "region_code": "finger_index",
+    "name_ko": "G4 (심기맥(검지 내측) 제4혈)",
     "name_hanja": null,
     "name_en": "KHT G4",
     "aliases": [
       "G4"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 심기맥(소지 내측) 유주선상 4/15 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 심기맥(검지 내측) 유주선상 4/15 지점 (손바닥 측)",
     "location_method": "G기맥 전체 15혈 중 4번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "G1~G15 구간 4/15 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "심장·혈액순환·정신 기능 조절에 쓰이는 고려수지침 심기맥(소지 내측) 제4혈",
+    "summary": "심장·혈액순환·정신 기능 조절에 쓰이는 고려수지침 심기맥(검지 내측) 제4혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.766,
-        "y": 0.437,
+        "x": 0.382,
+        "y": 0.445,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "G기맥 4/15 지점"
@@ -4800,25 +4800,25 @@
     "code": "KHT-G5",
     "tradition_code": "kht",
     "meridian_code": "KHT-G",
-    "region_code": "finger_pinky",
-    "name_ko": "G5 (심기맥(소지 내측) 제5혈)",
+    "region_code": "finger_index",
+    "name_ko": "G5 (심기맥(검지 내측) 제5혈)",
     "name_hanja": null,
     "name_en": "KHT G5",
     "aliases": [
       "G5"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 심기맥(소지 내측) 유주선상 5/15 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 심기맥(검지 내측) 유주선상 5/15 지점 (손바닥 측)",
     "location_method": "G기맥 전체 15혈 중 5번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "G1~G15 구간 5/15 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "심장·혈액순환·정신 기능 조절에 쓰이는 고려수지침 심기맥(소지 내측) 제5혈",
+    "summary": "심장·혈액순환·정신 기능 조절에 쓰이는 고려수지침 심기맥(검지 내측) 제5혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.774,
-        "y": 0.403,
+        "x": 0.373,
+        "y": 0.42,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "G기맥 5/15 지점"
@@ -4841,25 +4841,25 @@
     "code": "KHT-G6",
     "tradition_code": "kht",
     "meridian_code": "KHT-G",
-    "region_code": "finger_pinky",
-    "name_ko": "G6 (심기맥(소지 내측) 제6혈)",
+    "region_code": "finger_index",
+    "name_ko": "G6 (심기맥(검지 내측) 제6혈)",
     "name_hanja": null,
     "name_en": "KHT G6",
     "aliases": [
       "G6"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 심기맥(소지 내측) 유주선상 6/15 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 심기맥(검지 내측) 유주선상 6/15 지점 (손바닥 측)",
     "location_method": "G기맥 전체 15혈 중 6번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "G1~G15 구간 6/15 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "심장·혈액순환·정신 기능 조절에 쓰이는 고려수지침 심기맥(소지 내측) 제6혈",
+    "summary": "심장·혈액순환·정신 기능 조절에 쓰이는 고려수지침 심기맥(검지 내측) 제6혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.781,
-        "y": 0.374,
+        "x": 0.364,
+        "y": 0.395,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "G기맥 6/15 지점"
@@ -4882,25 +4882,25 @@
     "code": "KHT-G8",
     "tradition_code": "kht",
     "meridian_code": "KHT-G",
-    "region_code": "finger_pinky",
-    "name_ko": "G8 (심기맥(소지 내측) 제8혈)",
+    "region_code": "finger_index",
+    "name_ko": "G8 (심기맥(검지 내측) 제8혈)",
     "name_hanja": null,
     "name_en": "KHT G8",
     "aliases": [
       "G8"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 심기맥(소지 내측) 유주선상 8/15 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 심기맥(검지 내측) 유주선상 8/15 지점 (손바닥 측)",
     "location_method": "G기맥 전체 15혈 중 8번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "G1~G15 구간 8/15 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "심장·혈액순환·정신 기능 조절에 쓰이는 고려수지침 심기맥(소지 내측) 제8혈",
+    "summary": "심장·혈액순환·정신 기능 조절에 쓰이는 고려수지침 심기맥(검지 내측) 제8혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.785,
-        "y": 0.34,
+        "x": 0.352,
+        "y": 0.348,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "G기맥 8/15 지점"
@@ -4923,25 +4923,25 @@
     "code": "KHT-G9",
     "tradition_code": "kht",
     "meridian_code": "KHT-G",
-    "region_code": "finger_pinky",
-    "name_ko": "G9 (심기맥(소지 내측) 제9혈)",
+    "region_code": "finger_index",
+    "name_ko": "G9 (심기맥(검지 내측) 제9혈)",
     "name_hanja": null,
     "name_en": "KHT G9",
     "aliases": [
       "G9"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 심기맥(소지 내측) 유주선상 9/15 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 심기맥(검지 내측) 유주선상 9/15 지점 (손바닥 측)",
     "location_method": "G기맥 전체 15혈 중 9번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "G1~G15 구간 9/15 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "심장·혈액순환·정신 기능 조절에 쓰이는 고려수지침 심기맥(소지 내측) 제9혈",
+    "summary": "심장·혈액순환·정신 기능 조절에 쓰이는 고려수지침 심기맥(검지 내측) 제9혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.787,
-        "y": 0.323,
+        "x": 0.35,
+        "y": 0.325,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "G기맥 9/15 지점"
@@ -4964,25 +4964,25 @@
     "code": "KHT-G10",
     "tradition_code": "kht",
     "meridian_code": "KHT-G",
-    "region_code": "finger_pinky",
-    "name_ko": "G10 (심기맥(소지 내측) 제10혈)",
+    "region_code": "finger_index",
+    "name_ko": "G10 (심기맥(검지 내측) 제10혈)",
     "name_hanja": null,
     "name_en": "KHT G10",
     "aliases": [
       "G10"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 심기맥(소지 내측) 유주선상 10/15 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 심기맥(검지 내측) 유주선상 10/15 지점 (손바닥 측)",
     "location_method": "G기맥 전체 15혈 중 10번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "G1~G15 구간 10/15 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "심장·혈액순환·정신 기능 조절에 쓰이는 고려수지침 심기맥(소지 내측) 제10혈",
+    "summary": "심장·혈액순환·정신 기능 조절에 쓰이는 고려수지침 심기맥(검지 내측) 제10혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.789,
-        "y": 0.306,
+        "x": 0.347,
+        "y": 0.302,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "G기맥 10/15 지점"
@@ -5005,25 +5005,25 @@
     "code": "KHT-G12",
     "tradition_code": "kht",
     "meridian_code": "KHT-G",
-    "region_code": "finger_pinky",
-    "name_ko": "G12 (심기맥(소지 내측) 제12혈)",
+    "region_code": "finger_index",
+    "name_ko": "G12 (심기맥(검지 내측) 제12혈)",
     "name_hanja": null,
     "name_en": "KHT G12",
     "aliases": [
       "G12"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 심기맥(소지 내측) 유주선상 12/15 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 심기맥(검지 내측) 유주선상 12/15 지점 (손바닥 측)",
     "location_method": "G기맥 전체 15혈 중 12번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "G1~G15 구간 12/15 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "심장·혈액순환·정신 기능 조절에 쓰이는 고려수지침 심기맥(소지 내측) 제12혈",
+    "summary": "심장·혈액순환·정신 기능 조절에 쓰이는 고려수지침 심기맥(검지 내측) 제12혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.797,
-        "y": 0.271,
+        "x": 0.342,
+        "y": 0.245,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "G기맥 12/15 지점"
@@ -5046,25 +5046,25 @@
     "code": "KHT-G13",
     "tradition_code": "kht",
     "meridian_code": "KHT-G",
-    "region_code": "finger_pinky",
-    "name_ko": "G13 (심기맥(소지 내측) 제13혈)",
+    "region_code": "finger_index",
+    "name_ko": "G13 (심기맥(검지 내측) 제13혈)",
     "name_hanja": null,
     "name_en": "KHT G13",
     "aliases": [
       "G13"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 심기맥(소지 내측) 유주선상 13/15 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 심기맥(검지 내측) 유주선상 13/15 지점 (손바닥 측)",
     "location_method": "G기맥 전체 15혈 중 13번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "G1~G15 구간 13/15 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "심장·혈액순환·정신 기능 조절에 쓰이는 고려수지침 심기맥(소지 내측) 제13혈",
+    "summary": "심장·혈액순환·정신 기능 조절에 쓰이는 고려수지침 심기맥(검지 내측) 제13혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.801,
-        "y": 0.254,
+        "x": 0.34,
+        "y": 0.21,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "G기맥 13/15 지점"
@@ -5087,25 +5087,25 @@
     "code": "KHT-G14",
     "tradition_code": "kht",
     "meridian_code": "KHT-G",
-    "region_code": "finger_pinky",
-    "name_ko": "G14 (심기맥(소지 내측) 제14혈)",
+    "region_code": "finger_index",
+    "name_ko": "G14 (심기맥(검지 내측) 제14혈)",
     "name_hanja": null,
     "name_en": "KHT G14",
     "aliases": [
       "G14"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 심기맥(소지 내측) 유주선상 14/15 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 심기맥(검지 내측) 유주선상 14/15 지점 (손바닥 측)",
     "location_method": "G기맥 전체 15혈 중 14번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "G1~G15 구간 14/15 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "심장·혈액순환·정신 기능 조절에 쓰이는 고려수지침 심기맥(소지 내측) 제14혈",
+    "summary": "심장·혈액순환·정신 기능 조절에 쓰이는 고려수지침 심기맥(검지 내측) 제14혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.806,
-        "y": 0.237,
+        "x": 0.338,
+        "y": 0.175,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "G기맥 14/15 지점"
@@ -5128,25 +5128,25 @@
     "code": "KHT-H4",
     "tradition_code": "kht",
     "meridian_code": "KHT-H",
-    "region_code": "finger_pinky",
-    "name_ko": "H4 (소장기맥(소지 배측) 제4혈)",
+    "region_code": "finger_index",
+    "name_ko": "H4 (소장기맥(검지 배측) 제4혈)",
     "name_hanja": null,
     "name_en": "KHT H4",
     "aliases": [
       "H4"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 소장기맥(소지 배측) 유주선상 4/14 지점 (손등 측)",
+    "anatomical_location": "고려수지침 소장기맥(검지 배측) 유주선상 4/14 지점 (손등 측)",
     "location_method": "H기맥 전체 14혈 중 4번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "H1~H14 구간 4/14 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "소장·어깨·견갑·자궁 기능 조절에 쓰이는 고려수지침 소장기맥(소지 배측) 제4혈",
+    "summary": "소장·어깨·견갑·자궁 기능 조절에 쓰이는 고려수지침 소장기맥(검지 배측) 제4혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.198,
-        "y": 0.33,
+        "x": 0.649,
+        "y": 0.375,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "H기맥 4/14 지점"
@@ -5169,25 +5169,25 @@
     "code": "KHT-H5",
     "tradition_code": "kht",
     "meridian_code": "KHT-H",
-    "region_code": "finger_pinky",
-    "name_ko": "H5 (소장기맥(소지 배측) 제5혈)",
+    "region_code": "finger_index",
+    "name_ko": "H5 (소장기맥(검지 배측) 제5혈)",
     "name_hanja": null,
     "name_en": "KHT H5",
     "aliases": [
       "H5"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 소장기맥(소지 배측) 유주선상 5/14 지점 (손등 측)",
+    "anatomical_location": "고려수지침 소장기맥(검지 배측) 유주선상 5/14 지점 (손등 측)",
     "location_method": "H기맥 전체 14혈 중 5번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "H1~H14 구간 5/14 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "소장·어깨·견갑·자궁 기능 조절에 쓰이는 고려수지침 소장기맥(소지 배측) 제5혈",
+    "summary": "소장·어깨·견갑·자궁 기능 조절에 쓰이는 고려수지침 소장기맥(검지 배측) 제5혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.207,
-        "y": 0.372,
+        "x": 0.643,
+        "y": 0.41,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "H기맥 5/14 지점"
@@ -5210,25 +5210,25 @@
     "code": "KHT-H6",
     "tradition_code": "kht",
     "meridian_code": "KHT-H",
-    "region_code": "finger_pinky",
-    "name_ko": "H6 (소장기맥(소지 배측) 제6혈)",
+    "region_code": "finger_index",
+    "name_ko": "H6 (소장기맥(검지 배측) 제6혈)",
     "name_hanja": null,
     "name_en": "KHT H6",
     "aliases": [
       "H6"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 소장기맥(소지 배측) 유주선상 6/14 지점 (손등 측)",
+    "anatomical_location": "고려수지침 소장기맥(검지 배측) 유주선상 6/14 지점 (손등 측)",
     "location_method": "H기맥 전체 14혈 중 6번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "H1~H14 구간 6/14 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "소장·어깨·견갑·자궁 기능 조절에 쓰이는 고려수지침 소장기맥(소지 배측) 제6혈",
+    "summary": "소장·어깨·견갑·자궁 기능 조절에 쓰이는 고려수지침 소장기맥(검지 배측) 제6혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.216,
-        "y": 0.415,
+        "x": 0.636,
+        "y": 0.445,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "H기맥 6/14 지점"
@@ -5252,24 +5252,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-H",
     "region_code": "hand_dorsum",
-    "name_ko": "H8 (소장기맥(소지 배측) 제8혈)",
+    "name_ko": "H8 (소장기맥(검지 배측) 제8혈)",
     "name_hanja": null,
     "name_en": "KHT H8",
     "aliases": [
       "H8"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 소장기맥(소지 배측) 유주선상 8/14 지점 (손등 측)",
+    "anatomical_location": "고려수지침 소장기맥(검지 배측) 유주선상 8/14 지점 (손등 측)",
     "location_method": "H기맥 전체 14혈 중 8번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "H1~H14 구간 8/14 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "소장·어깨·견갑·자궁 기능 조절에 쓰이는 고려수지침 소장기맥(소지 배측) 제8혈",
+    "summary": "소장·어깨·견갑·자궁 기능 조절에 쓰이는 고려수지침 소장기맥(검지 배측) 제8혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.244,
-        "y": 0.486,
+        "x": 0.617,
+        "y": 0.46,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "H기맥 8/14 지점"
@@ -5292,25 +5292,25 @@
     "code": "KHT-H9",
     "tradition_code": "kht",
     "meridian_code": "KHT-H",
-    "region_code": "hand_dorsum",
-    "name_ko": "H9 (소장기맥(소지 배측) 제9혈)",
+    "region_code": "finger_index",
+    "name_ko": "H9 (소장기맥(검지 배측) 제9혈)",
     "name_hanja": null,
     "name_en": "KHT H9",
     "aliases": [
       "H9"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 소장기맥(소지 배측) 유주선상 9/14 지점 (손등 측)",
+    "anatomical_location": "고려수지침 소장기맥(검지 배측) 유주선상 9/14 지점 (손등 측)",
     "location_method": "H기맥 전체 14혈 중 9번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "H1~H14 구간 9/14 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "소장·어깨·견갑·자궁 기능 조절에 쓰이는 고려수지침 소장기맥(소지 배측) 제9혈",
+    "summary": "소장·어깨·견갑·자궁 기능 조절에 쓰이는 고려수지침 소장기맥(검지 배측) 제9혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.272,
-        "y": 0.498,
+        "x": 0.604,
+        "y": 0.44,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "H기맥 9/14 지점"
@@ -5333,25 +5333,25 @@
     "code": "KHT-H10",
     "tradition_code": "kht",
     "meridian_code": "KHT-H",
-    "region_code": "hand_dorsum",
-    "name_ko": "H10 (소장기맥(소지 배측) 제10혈)",
+    "region_code": "finger_index",
+    "name_ko": "H10 (소장기맥(검지 배측) 제10혈)",
     "name_hanja": null,
     "name_en": "KHT H10",
     "aliases": [
       "H10"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 소장기맥(소지 배측) 유주선상 10/14 지점 (손등 측)",
+    "anatomical_location": "고려수지침 소장기맥(검지 배측) 유주선상 10/14 지점 (손등 측)",
     "location_method": "H기맥 전체 14혈 중 10번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "H1~H14 구간 10/14 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "소장·어깨·견갑·자궁 기능 조절에 쓰이는 고려수지침 소장기맥(소지 배측) 제10혈",
+    "summary": "소장·어깨·견갑·자궁 기능 조절에 쓰이는 고려수지침 소장기맥(검지 배측) 제10혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.299,
-        "y": 0.511,
+        "x": 0.591,
+        "y": 0.42,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "H기맥 10/14 지점"
@@ -5374,25 +5374,25 @@
     "code": "KHT-H11",
     "tradition_code": "kht",
     "meridian_code": "KHT-H",
-    "region_code": "hand_dorsum",
-    "name_ko": "H11 (소장기맥(소지 배측) 제11혈)",
+    "region_code": "finger_index",
+    "name_ko": "H11 (소장기맥(검지 배측) 제11혈)",
     "name_hanja": null,
     "name_en": "KHT H11",
     "aliases": [
       "H11"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 소장기맥(소지 배측) 유주선상 11/14 지점 (손등 측)",
+    "anatomical_location": "고려수지침 소장기맥(검지 배측) 유주선상 11/14 지점 (손등 측)",
     "location_method": "H기맥 전체 14혈 중 11번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "H1~H14 구간 11/14 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "소장·어깨·견갑·자궁 기능 조절에 쓰이는 고려수지침 소장기맥(소지 배측) 제11혈",
+    "summary": "소장·어깨·견갑·자궁 기능 조절에 쓰이는 고려수지침 소장기맥(검지 배측) 제11혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.328,
-        "y": 0.499,
+        "x": 0.579,
+        "y": 0.4,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "H기맥 11/14 지점"
@@ -5415,25 +5415,25 @@
     "code": "KHT-H12",
     "tradition_code": "kht",
     "meridian_code": "KHT-H",
-    "region_code": "finger_pinky",
-    "name_ko": "H12 (소장기맥(소지 배측) 제12혈)",
+    "region_code": "finger_index",
+    "name_ko": "H12 (소장기맥(검지 배측) 제12혈)",
     "name_hanja": null,
     "name_en": "KHT H12",
     "aliases": [
       "H12"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 소장기맥(소지 배측) 유주선상 12/14 지점 (손등 측)",
+    "anatomical_location": "고려수지침 소장기맥(검지 배측) 유주선상 12/14 지점 (손등 측)",
     "location_method": "H기맥 전체 14혈 중 12번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "H1~H14 구간 12/14 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "소장·어깨·견갑·자궁 기능 조절에 쓰이는 고려수지침 소장기맥(소지 배측) 제12혈",
+    "summary": "소장·어깨·견갑·자궁 기능 조절에 쓰이는 고려수지침 소장기맥(검지 배측) 제12혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.362,
-        "y": 0.416,
+        "x": 0.566,
+        "y": 0.38,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "H기맥 12/14 지점"
@@ -5456,25 +5456,25 @@
     "code": "KHT-H13",
     "tradition_code": "kht",
     "meridian_code": "KHT-H",
-    "region_code": "finger_pinky",
-    "name_ko": "H13 (소장기맥(소지 배측) 제13혈)",
+    "region_code": "finger_index",
+    "name_ko": "H13 (소장기맥(검지 배측) 제13혈)",
     "name_hanja": null,
     "name_en": "KHT H13",
     "aliases": [
       "H13"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 소장기맥(소지 배측) 유주선상 13/14 지점 (손등 측)",
+    "anatomical_location": "고려수지침 소장기맥(검지 배측) 유주선상 13/14 지점 (손등 측)",
     "location_method": "H기맥 전체 14혈 중 13번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "H1~H14 구간 13/14 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "소장·어깨·견갑·자궁 기능 조절에 쓰이는 고려수지침 소장기맥(소지 배측) 제13혈",
+    "summary": "소장·어깨·견갑·자궁 기능 조절에 쓰이는 고려수지침 소장기맥(검지 배측) 제13혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.396,
-        "y": 0.333,
+        "x": 0.553,
+        "y": 0.36,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "H기맥 13/14 지점"
@@ -5497,25 +5497,25 @@
     "code": "KHT-H14",
     "tradition_code": "kht",
     "meridian_code": "KHT-H",
-    "region_code": "finger_pinky",
-    "name_ko": "H14 (소장기맥(소지 배측) 제14혈)",
+    "region_code": "finger_index",
+    "name_ko": "H14 (소장기맥(검지 배측) 제14혈)",
     "name_hanja": null,
     "name_en": "KHT H14",
     "aliases": [
       "H14"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 소장기맥(소지 배측) 유주선상 14/14 지점 (손등 측)",
+    "anatomical_location": "고려수지침 소장기맥(검지 배측) 유주선상 14/14 지점 (손등 측)",
     "location_method": "H기맥 전체 14혈 중 14번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "H1~H14 구간 14/14 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "소장·어깨·견갑·자궁 기능 조절에 쓰이는 고려수지침 소장기맥(소지 배측) 제14혈",
+    "summary": "소장·어깨·견갑·자궁 기능 조절에 쓰이는 고려수지침 소장기맥(검지 배측) 제14혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.43,
-        "y": 0.25,
+        "x": 0.54,
+        "y": 0.34,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "H기맥 14/14 지점"
@@ -5538,7 +5538,7 @@
     "code": "KHT-I1",
     "tradition_code": "kht",
     "meridian_code": "KHT-I",
-    "region_code": "finger_pinky",
+    "region_code": "finger_middle",
     "name_ko": "I1 (방광기맥(중지·손등 양옆·소지) 제1혈)",
     "name_hanja": null,
     "name_en": "KHT I1",
@@ -5579,7 +5579,7 @@
     "code": "KHT-I3",
     "tradition_code": "kht",
     "meridian_code": "KHT-I",
-    "region_code": "finger_pinky",
+    "region_code": "finger_middle",
     "name_ko": "I3 (방광기맥(중지·손등 양옆·소지) 제3혈)",
     "name_hanja": null,
     "name_en": "KHT I3",
@@ -5596,8 +5596,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.457,
-        "y": 0.236,
+        "x": 0.458,
+        "y": 0.238,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 3/39 지점"
@@ -5620,7 +5620,7 @@
     "code": "KHT-I4",
     "tradition_code": "kht",
     "meridian_code": "KHT-I",
-    "region_code": "finger_pinky",
+    "region_code": "finger_middle",
     "name_ko": "I4 (방광기맥(중지·손등 양옆·소지) 제4혈)",
     "name_hanja": null,
     "name_en": "KHT I4",
@@ -5637,8 +5637,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.455,
-        "y": 0.274,
+        "x": 0.457,
+        "y": 0.267,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 4/39 지점"
@@ -5661,7 +5661,7 @@
     "code": "KHT-I5",
     "tradition_code": "kht",
     "meridian_code": "KHT-I",
-    "region_code": "finger_pinky",
+    "region_code": "finger_middle",
     "name_ko": "I5 (방광기맥(중지·손등 양옆·소지) 제5혈)",
     "name_hanja": null,
     "name_en": "KHT I5",
@@ -5678,8 +5678,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.454,
-        "y": 0.312,
+        "x": 0.455,
+        "y": 0.295,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 5/39 지점"
@@ -5702,7 +5702,7 @@
     "code": "KHT-I6",
     "tradition_code": "kht",
     "meridian_code": "KHT-I",
-    "region_code": "finger_pinky",
+    "region_code": "finger_middle",
     "name_ko": "I6 (방광기맥(중지·손등 양옆·소지) 제6혈)",
     "name_hanja": null,
     "name_en": "KHT I6",
@@ -5719,8 +5719,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.452,
-        "y": 0.349,
+        "x": 0.453,
+        "y": 0.323,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 6/39 지점"
@@ -5743,7 +5743,7 @@
     "code": "KHT-I7",
     "tradition_code": "kht",
     "meridian_code": "KHT-I",
-    "region_code": "finger_pinky",
+    "region_code": "hand_dorsum",
     "name_ko": "I7 (방광기맥(중지·손등 양옆·소지) 제7혈)",
     "name_hanja": null,
     "name_en": "KHT I7",
@@ -5760,8 +5760,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.451,
-        "y": 0.387,
+        "x": 0.452,
+        "y": 0.352,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 7/39 지점"
@@ -5784,7 +5784,7 @@
     "code": "KHT-I8",
     "tradition_code": "kht",
     "meridian_code": "KHT-I",
-    "region_code": "finger_pinky",
+    "region_code": "hand_dorsum",
     "name_ko": "I8 (방광기맥(중지·손등 양옆·소지) 제8혈)",
     "name_hanja": null,
     "name_en": "KHT I8",
@@ -5801,8 +5801,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.449,
-        "y": 0.419,
+        "x": 0.45,
+        "y": 0.38,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 8/39 지점"
@@ -5825,7 +5825,7 @@
     "code": "KHT-I9",
     "tradition_code": "kht",
     "meridian_code": "KHT-I",
-    "region_code": "finger_pinky",
+    "region_code": "hand_dorsum",
     "name_ko": "I9 (방광기맥(중지·손등 양옆·소지) 제9혈)",
     "name_hanja": null,
     "name_en": "KHT I9",
@@ -5842,8 +5842,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.447,
-        "y": 0.447,
+        "x": 0.448,
+        "y": 0.408,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 9/39 지점"
@@ -5883,8 +5883,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.446,
-        "y": 0.476,
+        "x": 0.447,
+        "y": 0.437,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 10/39 지점"
@@ -5924,8 +5924,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.444,
-        "y": 0.504,
+        "x": 0.445,
+        "y": 0.465,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 11/39 지점"
@@ -5966,7 +5966,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.443,
-        "y": 0.533,
+        "y": 0.493,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 12/39 지점"
@@ -6006,8 +6006,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.441,
-        "y": 0.561,
+        "x": 0.442,
+        "y": 0.522,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 13/39 지점"
@@ -6048,7 +6048,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.44,
-        "y": 0.618,
+        "y": 0.585,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 15/39 지점"
@@ -6089,7 +6089,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.44,
-        "y": 0.675,
+        "y": 0.65,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 17/39 지점"
@@ -6130,7 +6130,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.44,
-        "y": 0.703,
+        "y": 0.68,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 18/39 지점"
@@ -6170,8 +6170,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.44,
-        "y": 0.76,
+        "x": 0.445,
+        "y": 0.735,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 20/39 지점"
@@ -6211,8 +6211,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.408,
-        "y": 0.716,
+        "x": 0.429,
+        "y": 0.727,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 22/39 지점"
@@ -6252,8 +6252,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.393,
-        "y": 0.694,
+        "x": 0.408,
+        "y": 0.693,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 23/39 지점"
@@ -6293,8 +6293,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.377,
-        "y": 0.672,
+        "x": 0.388,
+        "y": 0.66,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 24/39 지점"
@@ -6334,8 +6334,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.361,
-        "y": 0.649,
+        "x": 0.367,
+        "y": 0.627,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 25/39 지점"
@@ -6375,8 +6375,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.345,
-        "y": 0.627,
+        "x": 0.346,
+        "y": 0.593,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 26/39 지점"
@@ -6416,8 +6416,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.327,
-        "y": 0.601,
+        "x": 0.325,
+        "y": 0.56,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 27/39 지점"
@@ -6457,8 +6457,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.308,
-        "y": 0.573,
+        "x": 0.304,
+        "y": 0.527,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 28/39 지점"
@@ -6498,8 +6498,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.289,
-        "y": 0.544,
+        "x": 0.283,
+        "y": 0.493,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 29/39 지점"
@@ -6522,7 +6522,7 @@
     "code": "KHT-I30",
     "tradition_code": "kht",
     "meridian_code": "KHT-I",
-    "region_code": "hand_dorsum",
+    "region_code": "finger_pinky",
     "name_ko": "I30 (방광기맥(중지·손등 양옆·소지) 제30혈)",
     "name_hanja": null,
     "name_en": "KHT I30",
@@ -6539,8 +6539,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.271,
-        "y": 0.516,
+        "x": 0.263,
+        "y": 0.46,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 30/39 지점"
@@ -6563,7 +6563,7 @@
     "code": "KHT-I31",
     "tradition_code": "kht",
     "meridian_code": "KHT-I",
-    "region_code": "hand_dorsum",
+    "region_code": "finger_pinky",
     "name_ko": "I31 (방광기맥(중지·손등 양옆·소지) 제31혈)",
     "name_hanja": null,
     "name_en": "KHT I31",
@@ -6580,8 +6580,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.252,
-        "y": 0.487,
+        "x": 0.242,
+        "y": 0.427,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 31/39 지점"
@@ -6604,7 +6604,7 @@
     "code": "KHT-I32",
     "tradition_code": "kht",
     "meridian_code": "KHT-I",
-    "region_code": "hand_dorsum",
+    "region_code": "finger_pinky",
     "name_ko": "I32 (방광기맥(중지·손등 양옆·소지) 제32혈)",
     "name_hanja": null,
     "name_en": "KHT I32",
@@ -6621,8 +6621,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.233,
-        "y": 0.459,
+        "x": 0.221,
+        "y": 0.393,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 32/39 지점"
@@ -6662,8 +6662,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.216,
-        "y": 0.394,
+        "x": 0.202,
+        "y": 0.342,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 34/39 지점"
@@ -6703,8 +6703,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.213,
-        "y": 0.359,
+        "x": 0.204,
+        "y": 0.324,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 35/39 지점"
@@ -6744,8 +6744,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.209,
-        "y": 0.324,
+        "x": 0.206,
+        "y": 0.306,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 36/39 지점"
@@ -6785,8 +6785,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.206,
-        "y": 0.289,
+        "x": 0.208,
+        "y": 0.288,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "I기맥 37/39 지점"
@@ -6826,7 +6826,7 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.2,
+        "x": 0.195,
         "y": 0.22,
         "side": "bilateral",
         "precision": "approximate",
@@ -6867,8 +6867,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.832,
-        "y": 0.269,
+        "x": 0.801,
+        "y": 0.332,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 4/38 지점"
@@ -6908,8 +6908,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.829,
-        "y": 0.285,
+        "x": 0.782,
+        "y": 0.353,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 5/38 지점"
@@ -6949,8 +6949,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.826,
-        "y": 0.301,
+        "x": 0.763,
+        "y": 0.374,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 6/38 지점"
@@ -6990,8 +6990,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.824,
-        "y": 0.317,
+        "x": 0.744,
+        "y": 0.396,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 7/38 지점"
@@ -7031,8 +7031,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.821,
-        "y": 0.334,
+        "x": 0.725,
+        "y": 0.417,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 8/38 지점"
@@ -7072,8 +7072,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.817,
-        "y": 0.355,
+        "x": 0.706,
+        "y": 0.439,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 9/38 지점"
@@ -7113,8 +7113,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.811,
-        "y": 0.379,
+        "x": 0.687,
+        "y": 0.461,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 10/38 지점"
@@ -7137,7 +7137,7 @@
     "code": "KHT-J11",
     "tradition_code": "kht",
     "meridian_code": "KHT-J",
-    "region_code": "finger_pinky",
+    "region_code": "hand_palm",
     "name_ko": "J11 (신기맥(소지 외측·손바닥 하부) 제11혈)",
     "name_hanja": null,
     "name_en": "KHT J11",
@@ -7154,8 +7154,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.806,
-        "y": 0.403,
+        "x": 0.668,
+        "y": 0.482,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 11/38 지점"
@@ -7178,7 +7178,7 @@
     "code": "KHT-J12",
     "tradition_code": "kht",
     "meridian_code": "KHT-J",
-    "region_code": "finger_pinky",
+    "region_code": "hand_palm",
     "name_ko": "J12 (신기맥(소지 외측·손바닥 하부) 제12혈)",
     "name_hanja": null,
     "name_en": "KHT J12",
@@ -7195,8 +7195,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.801,
-        "y": 0.428,
+        "x": 0.649,
+        "y": 0.504,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 12/38 지점"
@@ -7236,8 +7236,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.795,
-        "y": 0.452,
+        "x": 0.63,
+        "y": 0.525,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 13/38 지점"
@@ -7277,8 +7277,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.79,
-        "y": 0.476,
+        "x": 0.611,
+        "y": 0.546,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 14/38 지점"
@@ -7318,8 +7318,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.784,
-        "y": 0.501,
+        "x": 0.592,
+        "y": 0.568,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 15/38 지점"
@@ -7359,8 +7359,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.775,
-        "y": 0.526,
+        "x": 0.573,
+        "y": 0.59,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 16/38 지점"
@@ -7400,8 +7400,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.748,
-        "y": 0.556,
+        "x": 0.554,
+        "y": 0.611,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 17/38 지점"
@@ -7441,8 +7441,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.721,
-        "y": 0.585,
+        "x": 0.535,
+        "y": 0.633,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 18/38 지점"
@@ -7482,8 +7482,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.694,
-        "y": 0.615,
+        "x": 0.516,
+        "y": 0.654,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 19/38 지점"
@@ -7523,8 +7523,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.666,
-        "y": 0.645,
+        "x": 0.497,
+        "y": 0.675,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 20/38 지점"
@@ -7564,8 +7564,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.639,
-        "y": 0.675,
+        "x": 0.478,
+        "y": 0.697,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 21/38 지점"
@@ -7605,8 +7605,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.612,
-        "y": 0.704,
+        "x": 0.459,
+        "y": 0.718,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 22/38 지점"
@@ -7646,8 +7646,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.565,
-        "y": 0.74,
+        "x": 0.441,
+        "y": 0.727,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 24/38 지점"
@@ -7687,8 +7687,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.546,
-        "y": 0.74,
+        "x": 0.443,
+        "y": 0.713,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 25/38 지점"
@@ -7728,8 +7728,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.527,
-        "y": 0.74,
+        "x": 0.444,
+        "y": 0.7,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 26/38 지점"
@@ -7769,8 +7769,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.508,
-        "y": 0.74,
+        "x": 0.445,
+        "y": 0.687,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 27/38 지점"
@@ -7810,8 +7810,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.489,
-        "y": 0.74,
+        "x": 0.447,
+        "y": 0.673,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 28/38 지점"
@@ -7851,8 +7851,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.47,
-        "y": 0.74,
+        "x": 0.448,
+        "y": 0.66,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 29/38 지점"
@@ -7892,8 +7892,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.451,
-        "y": 0.74,
+        "x": 0.449,
+        "y": 0.647,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 30/38 지점"
@@ -7933,8 +7933,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.441,
-        "y": 0.729,
+        "x": 0.451,
+        "y": 0.633,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 31/38 지점"
@@ -7974,8 +7974,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.444,
-        "y": 0.702,
+        "x": 0.452,
+        "y": 0.62,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 32/38 지점"
@@ -8015,8 +8015,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.446,
-        "y": 0.675,
+        "x": 0.453,
+        "y": 0.607,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 33/38 지점"
@@ -8056,8 +8056,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.449,
-        "y": 0.648,
+        "x": 0.455,
+        "y": 0.593,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 34/38 지점"
@@ -8097,8 +8097,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.452,
-        "y": 0.621,
+        "x": 0.456,
+        "y": 0.58,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 35/38 지점"
@@ -8138,8 +8138,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.455,
-        "y": 0.594,
+        "x": 0.457,
+        "y": 0.567,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 36/38 지점"
@@ -8179,8 +8179,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.457,
-        "y": 0.567,
+        "x": 0.459,
+        "y": 0.553,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "J기맥 37/38 지점"
@@ -8302,8 +8302,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.631,
-        "y": 0.514,
+        "x": 0.626,
+        "y": 0.51,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "K기맥 2/15 지점"
@@ -8343,8 +8343,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.641,
-        "y": 0.489,
+        "x": 0.633,
+        "y": 0.48,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "K기맥 3/15 지점"
@@ -8384,8 +8384,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.652,
-        "y": 0.463,
+        "x": 0.639,
+        "y": 0.45,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "K기맥 4/15 지점"
@@ -8425,8 +8425,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.663,
-        "y": 0.437,
+        "x": 0.645,
+        "y": 0.42,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "K기맥 5/15 지점"
@@ -8466,8 +8466,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.67,
-        "y": 0.411,
+        "x": 0.651,
+        "y": 0.39,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "K기맥 6/15 지점"
@@ -8507,8 +8507,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.67,
-        "y": 0.386,
+        "x": 0.657,
+        "y": 0.36,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "K기맥 7/15 지점"
@@ -8548,8 +8548,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.67,
-        "y": 0.36,
+        "x": 0.664,
+        "y": 0.33,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "K기맥 8/15 지점"
@@ -8590,7 +8590,7 @@
       {
         "view_code": "hand_palm",
         "x": 0.67,
-        "y": 0.276,
+        "y": 0.226,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "K기맥 11/15 지점"
@@ -8631,7 +8631,7 @@
       {
         "view_code": "hand_palm",
         "x": 0.67,
-        "y": 0.239,
+        "y": 0.202,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "K기맥 12/15 지점"
@@ -8672,7 +8672,7 @@
       {
         "view_code": "hand_palm",
         "x": 0.67,
-        "y": 0.203,
+        "y": 0.178,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "K기맥 13/15 지점"
@@ -8713,7 +8713,7 @@
       {
         "view_code": "hand_palm",
         "x": 0.67,
-        "y": 0.166,
+        "y": 0.154,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "K기맥 14/15 지점"
@@ -8754,7 +8754,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.33,
-        "y": 0.176,
+        "y": 0.187,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "L기맥 2/12 지점"
@@ -8795,7 +8795,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.33,
-        "y": 0.223,
+        "y": 0.243,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "L기맥 3/12 지점"
@@ -8836,7 +8836,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.33,
-        "y": 0.313,
+        "y": 0.325,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "L기맥 5/12 지점"
@@ -8877,7 +8877,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.33,
-        "y": 0.351,
+        "y": 0.35,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "L기맥 6/12 지점"
@@ -8918,7 +8918,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.33,
-        "y": 0.389,
+        "y": 0.375,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "L기맥 7/12 지점"
@@ -8959,7 +8959,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.33,
-        "y": 0.427,
+        "y": 0.4,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "L기맥 8/12 지점"
@@ -8982,7 +8982,7 @@
     "code": "KHT-L9",
     "tradition_code": "kht",
     "meridian_code": "KHT-L",
-    "region_code": "hand_dorsum",
+    "region_code": "finger_ring",
     "name_ko": "L9 (삼초기맥(약지 배측 중앙) 제9혈)",
     "name_hanja": null,
     "name_en": "KHT L9",
@@ -8999,8 +8999,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.334,
-        "y": 0.458,
+        "x": 0.33,
+        "y": 0.425,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "L기맥 9/12 지점"
@@ -9040,8 +9040,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.339,
-        "y": 0.485,
+        "x": 0.33,
+        "y": 0.45,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "L기맥 10/12 지점"
@@ -9081,8 +9081,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.345,
-        "y": 0.513,
+        "x": 0.33,
+        "y": 0.475,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "L기맥 11/12 지점"
@@ -9105,25 +9105,25 @@
     "code": "KHT-M1",
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
-    "region_code": "finger_index",
-    "name_ko": "M1 (담기맥(중지 측면·손등·검지) 제1혈)",
+    "region_code": "finger_middle",
+    "name_ko": "M1 (담기맥(중지 측면·손등·엄지) 제1혈)",
     "name_hanja": null,
     "name_en": "KHT M1",
     "aliases": [
       "M1"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·검지) 유주선상 1/32 지점 (손등 측)",
+    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·엄지) 유주선상 1/32 지점 (손등 측)",
     "location_method": "M기맥 전체 32혈 중 1번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "M1~M32 구간 1/32 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·검지) 제1혈",
+    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·엄지) 제1혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
         "x": 0.46,
-        "y": 0.1,
+        "y": 0.09,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "M기맥 1/32 지점"
@@ -9146,25 +9146,25 @@
     "code": "KHT-M2",
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
-    "region_code": "finger_index",
-    "name_ko": "M2 (담기맥(중지 측면·손등·검지) 제2혈)",
+    "region_code": "finger_middle",
+    "name_ko": "M2 (담기맥(중지 측면·손등·엄지) 제2혈)",
     "name_hanja": null,
     "name_en": "KHT M2",
     "aliases": [
       "M2"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·검지) 유주선상 2/32 지점 (손등 측)",
+    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·엄지) 유주선상 2/32 지점 (손등 측)",
     "location_method": "M기맥 전체 32혈 중 2번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "M1~M32 구간 2/32 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·검지) 제2혈",
+    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·엄지) 제2혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.458,
-        "y": 0.127,
+        "x": 0.46,
+        "y": 0.105,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "M기맥 2/32 지점"
@@ -9187,25 +9187,25 @@
     "code": "KHT-M6",
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
-    "region_code": "finger_index",
-    "name_ko": "M6 (담기맥(중지 측면·손등·검지) 제6혈)",
+    "region_code": "finger_middle",
+    "name_ko": "M6 (담기맥(중지 측면·손등·엄지) 제6혈)",
     "name_hanja": null,
     "name_en": "KHT M6",
     "aliases": [
       "M6"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·검지) 유주선상 6/32 지점 (손등 측)",
+    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·엄지) 유주선상 6/32 지점 (손등 측)",
     "location_method": "M기맥 전체 32혈 중 6번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "M1~M32 구간 6/32 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·검지) 제6혈",
+    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·엄지) 제6혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.45,
-        "y": 0.235,
+        "x": 0.468,
+        "y": 0.247,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "M기맥 6/32 지점"
@@ -9228,25 +9228,25 @@
     "code": "KHT-M7",
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
-    "region_code": "finger_index",
-    "name_ko": "M7 (담기맥(중지 측면·손등·검지) 제7혈)",
+    "region_code": "finger_middle",
+    "name_ko": "M7 (담기맥(중지 측면·손등·엄지) 제7혈)",
     "name_hanja": null,
     "name_en": "KHT M7",
     "aliases": [
       "M7"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·검지) 유주선상 7/32 지점 (손등 측)",
+    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·엄지) 유주선상 7/32 지점 (손등 측)",
     "location_method": "M기맥 전체 32혈 중 7번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "M1~M32 구간 7/32 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·검지) 제7혈",
+    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·엄지) 제7혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.468,
-        "y": 0.271,
+        "x": 0.487,
+        "y": 0.283,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "M기맥 7/32 지점"
@@ -9269,25 +9269,25 @@
     "code": "KHT-M8",
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
-    "region_code": "finger_index",
-    "name_ko": "M8 (담기맥(중지 측면·손등·검지) 제8혈)",
+    "region_code": "finger_middle",
+    "name_ko": "M8 (담기맥(중지 측면·손등·엄지) 제8혈)",
     "name_hanja": null,
     "name_en": "KHT M8",
     "aliases": [
       "M8"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·검지) 유주선상 8/32 지점 (손등 측)",
+    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·엄지) 유주선상 8/32 지점 (손등 측)",
     "location_method": "M기맥 전체 32혈 중 8번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "M1~M32 구간 8/32 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·검지) 제8혈",
+    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·엄지) 제8혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.489,
-        "y": 0.307,
+        "x": 0.505,
+        "y": 0.32,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "M기맥 8/32 지점"
@@ -9310,25 +9310,25 @@
     "code": "KHT-M9",
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
-    "region_code": "finger_index",
-    "name_ko": "M9 (담기맥(중지 측면·손등·검지) 제9혈)",
+    "region_code": "hand_dorsum",
+    "name_ko": "M9 (담기맥(중지 측면·손등·엄지) 제9혈)",
     "name_hanja": null,
     "name_en": "KHT M9",
     "aliases": [
       "M9"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·검지) 유주선상 9/32 지점 (손등 측)",
+    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·엄지) 유주선상 9/32 지점 (손등 측)",
     "location_method": "M기맥 전체 32혈 중 9번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "M1~M32 구간 9/32 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·검지) 제9혈",
+    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·엄지) 제9혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.51,
-        "y": 0.344,
+        "x": 0.523,
+        "y": 0.357,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "M기맥 9/32 지점"
@@ -9351,25 +9351,25 @@
     "code": "KHT-M10",
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
-    "region_code": "finger_index",
-    "name_ko": "M10 (담기맥(중지 측면·손등·검지) 제10혈)",
+    "region_code": "hand_dorsum",
+    "name_ko": "M10 (담기맥(중지 측면·손등·엄지) 제10혈)",
     "name_hanja": null,
     "name_en": "KHT M10",
     "aliases": [
       "M10"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·검지) 유주선상 10/32 지점 (손등 측)",
+    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·엄지) 유주선상 10/32 지점 (손등 측)",
     "location_method": "M기맥 전체 32혈 중 10번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "M1~M32 구간 10/32 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·검지) 제10혈",
+    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·엄지) 제10혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.532,
-        "y": 0.381,
+        "x": 0.542,
+        "y": 0.393,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "M기맥 10/32 지점"
@@ -9393,24 +9393,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
     "region_code": "hand_dorsum",
-    "name_ko": "M12 (담기맥(중지 측면·손등·검지) 제12혈)",
+    "name_ko": "M12 (담기맥(중지 측면·손등·엄지) 제12혈)",
     "name_hanja": null,
     "name_en": "KHT M12",
     "aliases": [
       "M12"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·검지) 유주선상 12/32 지점 (손등 측)",
+    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·엄지) 유주선상 12/32 지점 (손등 측)",
     "location_method": "M기맥 전체 32혈 중 12번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "M1~M32 구간 12/32 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·검지) 제12혈",
+    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·엄지) 제12혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.568,
-        "y": 0.445,
+        "x": 0.573,
+        "y": 0.436,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "M기맥 12/32 지점"
@@ -9434,24 +9434,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
     "region_code": "hand_dorsum",
-    "name_ko": "M13 (담기맥(중지 측면·손등·검지) 제13혈)",
+    "name_ko": "M13 (담기맥(중지 측면·손등·엄지) 제13혈)",
     "name_hanja": null,
     "name_en": "KHT M13",
     "aliases": [
       "M13"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·검지) 유주선상 13/32 지점 (손등 측)",
+    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·엄지) 유주선상 13/32 지점 (손등 측)",
     "location_method": "M기맥 전체 32혈 중 13번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "M1~M32 구간 13/32 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·검지) 제13혈",
+    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·엄지) 제13혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.579,
-        "y": 0.469,
+        "x": 0.585,
+        "y": 0.443,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "M기맥 13/32 지점"
@@ -9475,24 +9475,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
     "region_code": "hand_dorsum",
-    "name_ko": "M14 (담기맥(중지 측면·손등·검지) 제14혈)",
+    "name_ko": "M14 (담기맥(중지 측면·손등·엄지) 제14혈)",
     "name_hanja": null,
     "name_en": "KHT M14",
     "aliases": [
       "M14"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·검지) 유주선상 14/32 지점 (손등 측)",
+    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·엄지) 유주선상 14/32 지점 (손등 측)",
     "location_method": "M기맥 전체 32혈 중 14번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "M1~M32 구간 14/32 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·검지) 제14혈",
+    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·엄지) 제14혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.591,
-        "y": 0.492,
+        "x": 0.598,
+        "y": 0.449,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "M기맥 14/32 지점"
@@ -9516,24 +9516,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
     "region_code": "hand_dorsum",
-    "name_ko": "M15 (담기맥(중지 측면·손등·검지) 제15혈)",
+    "name_ko": "M15 (담기맥(중지 측면·손등·엄지) 제15혈)",
     "name_hanja": null,
     "name_en": "KHT M15",
     "aliases": [
       "M15"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·검지) 유주선상 15/32 지점 (손등 측)",
+    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·엄지) 유주선상 15/32 지점 (손등 측)",
     "location_method": "M기맥 전체 32혈 중 15번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "M1~M32 구간 15/32 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·검지) 제15혈",
+    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·엄지) 제15혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.603,
-        "y": 0.515,
+        "x": 0.611,
+        "y": 0.456,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "M기맥 15/32 지점"
@@ -9557,24 +9557,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
     "region_code": "hand_dorsum",
-    "name_ko": "M16 (담기맥(중지 측면·손등·검지) 제16혈)",
+    "name_ko": "M16 (담기맥(중지 측면·손등·엄지) 제16혈)",
     "name_hanja": null,
     "name_en": "KHT M16",
     "aliases": [
       "M16"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·검지) 유주선상 16/32 지점 (손등 측)",
+    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·엄지) 유주선상 16/32 지점 (손등 측)",
     "location_method": "M기맥 전체 32혈 중 16번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "M1~M32 구간 16/32 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·검지) 제16혈",
+    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·엄지) 제16혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.614,
-        "y": 0.538,
+        "x": 0.623,
+        "y": 0.462,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "M기맥 16/32 지점"
@@ -9598,24 +9598,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
     "region_code": "hand_dorsum",
-    "name_ko": "M17 (담기맥(중지 측면·손등·검지) 제17혈)",
+    "name_ko": "M17 (담기맥(중지 측면·손등·엄지) 제17혈)",
     "name_hanja": null,
     "name_en": "KHT M17",
     "aliases": [
       "M17"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·검지) 유주선상 17/32 지점 (손등 측)",
+    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·엄지) 유주선상 17/32 지점 (손등 측)",
     "location_method": "M기맥 전체 32혈 중 17번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "M1~M32 구간 17/32 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·검지) 제17혈",
+    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·엄지) 제17혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.623,
-        "y": 0.537,
+        "x": 0.636,
+        "y": 0.469,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "M기맥 17/32 지점"
@@ -9639,24 +9639,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
     "region_code": "hand_dorsum",
-    "name_ko": "M18 (담기맥(중지 측면·손등·검지) 제18혈)",
+    "name_ko": "M18 (담기맥(중지 측면·손등·엄지) 제18혈)",
     "name_hanja": null,
     "name_en": "KHT M18",
     "aliases": [
       "M18"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·검지) 유주선상 18/32 지점 (손등 측)",
+    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·엄지) 유주선상 18/32 지점 (손등 측)",
     "location_method": "M기맥 전체 32혈 중 18번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "M1~M32 구간 18/32 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·검지) 제18혈",
+    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·엄지) 제18혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.629,
-        "y": 0.512,
+        "x": 0.649,
+        "y": 0.475,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "M기맥 18/32 지점"
@@ -9680,24 +9680,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
     "region_code": "hand_dorsum",
-    "name_ko": "M19 (담기맥(중지 측면·손등·검지) 제19혈)",
+    "name_ko": "M19 (담기맥(중지 측면·손등·엄지) 제19혈)",
     "name_hanja": null,
     "name_en": "KHT M19",
     "aliases": [
       "M19"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·검지) 유주선상 19/32 지점 (손등 측)",
+    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·엄지) 유주선상 19/32 지점 (손등 측)",
     "location_method": "M기맥 전체 32혈 중 19번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "M1~M32 구간 19/32 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·검지) 제19혈",
+    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·엄지) 제19혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.635,
-        "y": 0.487,
+        "x": 0.661,
+        "y": 0.482,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "M기맥 19/32 지점"
@@ -9721,24 +9721,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
     "region_code": "hand_dorsum",
-    "name_ko": "M20 (담기맥(중지 측면·손등·검지) 제20혈)",
+    "name_ko": "M20 (담기맥(중지 측면·손등·엄지) 제20혈)",
     "name_hanja": null,
     "name_en": "KHT M20",
     "aliases": [
       "M20"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·검지) 유주선상 20/32 지점 (손등 측)",
+    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·엄지) 유주선상 20/32 지점 (손등 측)",
     "location_method": "M기맥 전체 32혈 중 20번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "M1~M32 구간 20/32 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·검지) 제20혈",
+    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·엄지) 제20혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.64,
-        "y": 0.462,
+        "x": 0.674,
+        "y": 0.488,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "M기맥 20/32 지점"
@@ -9762,24 +9762,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
     "region_code": "hand_dorsum",
-    "name_ko": "M21 (담기맥(중지 측면·손등·검지) 제21혈)",
+    "name_ko": "M21 (담기맥(중지 측면·손등·엄지) 제21혈)",
     "name_hanja": null,
     "name_en": "KHT M21",
     "aliases": [
       "M21"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·검지) 유주선상 21/32 지점 (손등 측)",
+    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·엄지) 유주선상 21/32 지점 (손등 측)",
     "location_method": "M기맥 전체 32혈 중 21번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "M1~M32 구간 21/32 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·검지) 제21혈",
+    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·엄지) 제21혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.646,
-        "y": 0.437,
+        "x": 0.686,
+        "y": 0.495,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "M기맥 21/32 지점"
@@ -9802,25 +9802,25 @@
     "code": "KHT-M22",
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
-    "region_code": "finger_index",
-    "name_ko": "M22 (담기맥(중지 측면·손등·검지) 제22혈)",
+    "region_code": "hand_dorsum",
+    "name_ko": "M22 (담기맥(중지 측면·손등·엄지) 제22혈)",
     "name_hanja": null,
     "name_en": "KHT M22",
     "aliases": [
       "M22"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·검지) 유주선상 22/32 지점 (손등 측)",
+    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·엄지) 유주선상 22/32 지점 (손등 측)",
     "location_method": "M기맥 전체 32혈 중 22번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "M1~M32 구간 22/32 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·검지) 제22혈",
+    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·엄지) 제22혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.651,
-        "y": 0.411,
+        "x": 0.699,
+        "y": 0.501,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "M기맥 22/32 지점"
@@ -9843,25 +9843,25 @@
     "code": "KHT-M23",
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
-    "region_code": "finger_index",
-    "name_ko": "M23 (담기맥(중지 측면·손등·검지) 제23혈)",
+    "region_code": "hand_dorsum",
+    "name_ko": "M23 (담기맥(중지 측면·손등·엄지) 제23혈)",
     "name_hanja": null,
     "name_en": "KHT M23",
     "aliases": [
       "M23"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·검지) 유주선상 23/32 지점 (손등 측)",
+    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·엄지) 유주선상 23/32 지점 (손등 측)",
     "location_method": "M기맥 전체 32혈 중 23번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "M1~M32 구간 23/32 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·검지) 제23혈",
+    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·엄지) 제23혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.655,
-        "y": 0.384,
+        "x": 0.712,
+        "y": 0.508,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "M기맥 23/32 지점"
@@ -9884,25 +9884,25 @@
     "code": "KHT-M24",
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
-    "region_code": "finger_index",
-    "name_ko": "M24 (담기맥(중지 측면·손등·검지) 제24혈)",
+    "region_code": "hand_dorsum",
+    "name_ko": "M24 (담기맥(중지 측면·손등·엄지) 제24혈)",
     "name_hanja": null,
     "name_en": "KHT M24",
     "aliases": [
       "M24"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·검지) 유주선상 24/32 지점 (손등 측)",
+    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·엄지) 유주선상 24/32 지점 (손등 측)",
     "location_method": "M기맥 전체 32혈 중 24번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "M1~M32 구간 24/32 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·검지) 제24혈",
+    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·엄지) 제24혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.659,
-        "y": 0.357,
+        "x": 0.724,
+        "y": 0.514,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "M기맥 24/32 지점"
@@ -9925,25 +9925,25 @@
     "code": "KHT-M25",
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
-    "region_code": "finger_index",
-    "name_ko": "M25 (담기맥(중지 측면·손등·검지) 제25혈)",
+    "region_code": "hand_dorsum",
+    "name_ko": "M25 (담기맥(중지 측면·손등·엄지) 제25혈)",
     "name_hanja": null,
     "name_en": "KHT M25",
     "aliases": [
       "M25"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·검지) 유주선상 25/32 지점 (손등 측)",
+    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·엄지) 유주선상 25/32 지점 (손등 측)",
     "location_method": "M기맥 전체 32혈 중 25번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "M1~M32 구간 25/32 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·검지) 제25혈",
+    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·엄지) 제25혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.663,
-        "y": 0.33,
+        "x": 0.737,
+        "y": 0.521,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "M기맥 25/32 지점"
@@ -9966,25 +9966,25 @@
     "code": "KHT-M26",
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
-    "region_code": "finger_index",
-    "name_ko": "M26 (담기맥(중지 측면·손등·검지) 제26혈)",
+    "region_code": "finger_thumb",
+    "name_ko": "M26 (담기맥(중지 측면·손등·엄지) 제26혈)",
     "name_hanja": null,
     "name_en": "KHT M26",
     "aliases": [
       "M26"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·검지) 유주선상 26/32 지점 (손등 측)",
+    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·엄지) 유주선상 26/32 지점 (손등 측)",
     "location_method": "M기맥 전체 32혈 중 26번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "M1~M32 구간 26/32 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·검지) 제26혈",
+    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·엄지) 제26혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.667,
-        "y": 0.303,
+        "x": 0.75,
+        "y": 0.527,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "M기맥 26/32 지점"
@@ -10007,25 +10007,25 @@
     "code": "KHT-M27",
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
-    "region_code": "finger_index",
-    "name_ko": "M27 (담기맥(중지 측면·손등·검지) 제27혈)",
+    "region_code": "finger_thumb",
+    "name_ko": "M27 (담기맥(중지 측면·손등·엄지) 제27혈)",
     "name_hanja": null,
     "name_en": "KHT M27",
     "aliases": [
       "M27"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·검지) 유주선상 27/32 지점 (손등 측)",
+    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·엄지) 유주선상 27/32 지점 (손등 측)",
     "location_method": "M기맥 전체 32혈 중 27번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "M1~M32 구간 27/32 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·검지) 제27혈",
+    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·엄지) 제27혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.67,
-        "y": 0.275,
+        "x": 0.762,
+        "y": 0.534,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "M기맥 27/32 지점"
@@ -10048,25 +10048,25 @@
     "code": "KHT-M29",
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
-    "region_code": "finger_index",
-    "name_ko": "M29 (담기맥(중지 측면·손등·검지) 제29혈)",
+    "region_code": "finger_thumb",
+    "name_ko": "M29 (담기맥(중지 측면·손등·엄지) 제29혈)",
     "name_hanja": null,
     "name_en": "KHT M29",
     "aliases": [
       "M29"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·검지) 유주선상 29/32 지점 (손등 측)",
+    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·엄지) 유주선상 29/32 지점 (손등 측)",
     "location_method": "M기맥 전체 32혈 중 29번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "M1~M32 구간 29/32 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·검지) 제29혈",
+    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·엄지) 제29혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.674,
-        "y": 0.221,
+        "x": 0.788,
+        "y": 0.517,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "M기맥 29/32 지점"
@@ -10089,25 +10089,25 @@
     "code": "KHT-M30",
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
-    "region_code": "finger_index",
-    "name_ko": "M30 (담기맥(중지 측면·손등·검지) 제30혈)",
+    "region_code": "finger_thumb",
+    "name_ko": "M30 (담기맥(중지 측면·손등·엄지) 제30혈)",
     "name_hanja": null,
     "name_en": "KHT M30",
     "aliases": [
       "M30"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·검지) 유주선상 30/32 지점 (손등 측)",
+    "anatomical_location": "고려수지침 담기맥(중지 측면·손등·엄지) 유주선상 30/32 지점 (손등 측)",
     "location_method": "M기맥 전체 32혈 중 30번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "M1~M32 구간 30/32 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·검지) 제30혈",
+    "summary": "담낭·편두통·목어깨·측면근육 기능 조절에 쓰이는 고려수지침 담기맥(중지 측면·손등·엄지) 제30혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.676,
-        "y": 0.194,
+        "x": 0.802,
+        "y": 0.493,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "M기맥 30/32 지점"
@@ -10130,25 +10130,25 @@
     "code": "KHT-N2",
     "tradition_code": "kht",
     "meridian_code": "KHT-N",
-    "region_code": "finger_index",
-    "name_ko": "N2 (간기맥(검지 외측·손바닥 간 상응) 제2혈)",
+    "region_code": "finger_thumb",
+    "name_ko": "N2 (간기맥(엄지 내측·손바닥 간 상응) 제2혈)",
     "name_hanja": null,
     "name_en": "KHT N2",
     "aliases": [
       "N2"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 간기맥(검지 외측·손바닥 간 상응) 유주선상 2/18 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 간기맥(엄지 내측·손바닥 간 상응) 유주선상 2/18 지점 (손바닥 측)",
     "location_method": "N기맥 전체 18혈 중 2번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "N1~N18 구간 2/18 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(검지 외측·손바닥 간 상응) 제2혈",
+    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(엄지 내측·손바닥 간 상응) 제2혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.292,
-        "y": 0.168,
+        "x": 0.177,
+        "y": 0.425,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "N기맥 2/18 지점"
@@ -10171,25 +10171,25 @@
     "code": "KHT-N3",
     "tradition_code": "kht",
     "meridian_code": "KHT-N",
-    "region_code": "finger_index",
-    "name_ko": "N3 (간기맥(검지 외측·손바닥 간 상응) 제3혈)",
+    "region_code": "finger_thumb",
+    "name_ko": "N3 (간기맥(엄지 내측·손바닥 간 상응) 제3혈)",
     "name_hanja": null,
     "name_en": "KHT N3",
     "aliases": [
       "N3"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 간기맥(검지 외측·손바닥 간 상응) 유주선상 3/18 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 간기맥(엄지 내측·손바닥 간 상응) 유주선상 3/18 지점 (손바닥 측)",
     "location_method": "N기맥 전체 18혈 중 3번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "N1~N18 구간 3/18 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(검지 외측·손바닥 간 상응) 제3혈",
+    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(엄지 내측·손바닥 간 상응) 제3혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.295,
-        "y": 0.196,
+        "x": 0.19,
+        "y": 0.44,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "N기맥 3/18 지점"
@@ -10212,25 +10212,25 @@
     "code": "KHT-N4",
     "tradition_code": "kht",
     "meridian_code": "KHT-N",
-    "region_code": "finger_index",
-    "name_ko": "N4 (간기맥(검지 외측·손바닥 간 상응) 제4혈)",
+    "region_code": "finger_thumb",
+    "name_ko": "N4 (간기맥(엄지 내측·손바닥 간 상응) 제4혈)",
     "name_hanja": null,
     "name_en": "KHT N4",
     "aliases": [
       "N4"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 간기맥(검지 외측·손바닥 간 상응) 유주선상 4/18 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 간기맥(엄지 내측·손바닥 간 상응) 유주선상 4/18 지점 (손바닥 측)",
     "location_method": "N기맥 전체 18혈 중 4번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "N1~N18 구간 4/18 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(검지 외측·손바닥 간 상응) 제4혈",
+    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(엄지 내측·손바닥 간 상응) 제4혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.297,
-        "y": 0.225,
+        "x": 0.203,
+        "y": 0.455,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "N기맥 4/18 지점"
@@ -10253,25 +10253,25 @@
     "code": "KHT-N6",
     "tradition_code": "kht",
     "meridian_code": "KHT-N",
-    "region_code": "finger_index",
-    "name_ko": "N6 (간기맥(검지 외측·손바닥 간 상응) 제6혈)",
+    "region_code": "finger_thumb",
+    "name_ko": "N6 (간기맥(엄지 내측·손바닥 간 상응) 제6혈)",
     "name_hanja": null,
     "name_en": "KHT N6",
     "aliases": [
       "N6"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 간기맥(검지 외측·손바닥 간 상응) 유주선상 6/18 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 간기맥(엄지 내측·손바닥 간 상응) 유주선상 6/18 지점 (손바닥 측)",
     "location_method": "N기맥 전체 18혈 중 6번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "N1~N18 구간 6/18 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(검지 외측·손바닥 간 상응) 제6혈",
+    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(엄지 내측·손바닥 간 상응) 제6혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.304,
-        "y": 0.285,
+        "x": 0.228,
+        "y": 0.485,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "N기맥 6/18 지점"
@@ -10294,25 +10294,25 @@
     "code": "KHT-N7",
     "tradition_code": "kht",
     "meridian_code": "KHT-N",
-    "region_code": "finger_index",
-    "name_ko": "N7 (간기맥(검지 외측·손바닥 간 상응) 제7혈)",
+    "region_code": "finger_thumb",
+    "name_ko": "N7 (간기맥(엄지 내측·손바닥 간 상응) 제7혈)",
     "name_hanja": null,
     "name_en": "KHT N7",
     "aliases": [
       "N7"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 간기맥(검지 외측·손바닥 간 상응) 유주선상 7/18 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 간기맥(엄지 내측·손바닥 간 상응) 유주선상 7/18 지점 (손바닥 측)",
     "location_method": "N기맥 전체 18혈 중 7번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "N1~N18 구간 7/18 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(검지 외측·손바닥 간 상응) 제7혈",
+    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(엄지 내측·손바닥 간 상응) 제7혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.308,
-        "y": 0.318,
+        "x": 0.24,
+        "y": 0.5,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "N기맥 7/18 지점"
@@ -10335,25 +10335,25 @@
     "code": "KHT-N8",
     "tradition_code": "kht",
     "meridian_code": "KHT-N",
-    "region_code": "finger_index",
-    "name_ko": "N8 (간기맥(검지 외측·손바닥 간 상응) 제8혈)",
+    "region_code": "finger_thumb",
+    "name_ko": "N8 (간기맥(엄지 내측·손바닥 간 상응) 제8혈)",
     "name_hanja": null,
     "name_en": "KHT N8",
     "aliases": [
       "N8"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 간기맥(검지 외측·손바닥 간 상응) 유주선상 8/18 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 간기맥(엄지 내측·손바닥 간 상응) 유주선상 8/18 지점 (손바닥 측)",
     "location_method": "N기맥 전체 18혈 중 8번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "N1~N18 구간 8/18 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(검지 외측·손바닥 간 상응) 제8혈",
+    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(엄지 내측·손바닥 간 상응) 제8혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.313,
-        "y": 0.351,
+        "x": 0.253,
+        "y": 0.515,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "N기맥 8/18 지점"
@@ -10376,25 +10376,25 @@
     "code": "KHT-N10",
     "tradition_code": "kht",
     "meridian_code": "KHT-N",
-    "region_code": "finger_index",
-    "name_ko": "N10 (간기맥(검지 외측·손바닥 간 상응) 제10혈)",
+    "region_code": "finger_thumb",
+    "name_ko": "N10 (간기맥(엄지 내측·손바닥 간 상응) 제10혈)",
     "name_hanja": null,
     "name_en": "KHT N10",
     "aliases": [
       "N10"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 간기맥(검지 외측·손바닥 간 상응) 유주선상 10/18 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 간기맥(엄지 내측·손바닥 간 상응) 유주선상 10/18 지점 (손바닥 측)",
     "location_method": "N기맥 전체 18혈 중 10번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "N1~N18 구간 10/18 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(검지 외측·손바닥 간 상응) 제10혈",
+    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(엄지 내측·손바닥 간 상응) 제10혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.336,
-        "y": 0.424,
+        "x": 0.303,
+        "y": 0.539,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "N기맥 10/18 지점"
@@ -10418,24 +10418,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-N",
     "region_code": "hand_palm",
-    "name_ko": "N11 (간기맥(검지 외측·손바닥 간 상응) 제11혈)",
+    "name_ko": "N11 (간기맥(엄지 내측·손바닥 간 상응) 제11혈)",
     "name_hanja": null,
     "name_en": "KHT N11",
     "aliases": [
       "N11"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 간기맥(검지 외측·손바닥 간 상응) 유주선상 11/18 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 간기맥(엄지 내측·손바닥 간 상응) 유주선상 11/18 지점 (손바닥 측)",
     "location_method": "N기맥 전체 18혈 중 11번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "N1~N18 구간 11/18 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(검지 외측·손바닥 간 상응) 제11혈",
+    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(엄지 내측·손바닥 간 상응) 제11혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.369,
-        "y": 0.471,
+        "x": 0.341,
+        "y": 0.547,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "N기맥 11/18 지점"
@@ -10459,24 +10459,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-N",
     "region_code": "hand_palm",
-    "name_ko": "N12 (간기맥(검지 외측·손바닥 간 상응) 제12혈)",
+    "name_ko": "N12 (간기맥(엄지 내측·손바닥 간 상응) 제12혈)",
     "name_hanja": null,
     "name_en": "KHT N12",
     "aliases": [
       "N12"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 간기맥(검지 외측·손바닥 간 상응) 유주선상 12/18 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 간기맥(엄지 내측·손바닥 간 상응) 유주선상 12/18 지점 (손바닥 측)",
     "location_method": "N기맥 전체 18혈 중 12번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "N1~N18 구간 12/18 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(검지 외측·손바닥 간 상응) 제12혈",
+    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(엄지 내측·손바닥 간 상응) 제12혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.402,
-        "y": 0.518,
+        "x": 0.379,
+        "y": 0.556,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "N기맥 12/18 지점"
@@ -10500,23 +10500,23 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-N",
     "region_code": "hand_palm",
-    "name_ko": "N13 (간기맥(검지 외측·손바닥 간 상응) 제13혈)",
+    "name_ko": "N13 (간기맥(엄지 내측·손바닥 간 상응) 제13혈)",
     "name_hanja": null,
     "name_en": "KHT N13",
     "aliases": [
       "N13"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 간기맥(검지 외측·손바닥 간 상응) 유주선상 13/18 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 간기맥(엄지 내측·손바닥 간 상응) 유주선상 13/18 지점 (손바닥 측)",
     "location_method": "N기맥 전체 18혈 중 13번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "N1~N18 구간 13/18 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(검지 외측·손바닥 간 상응) 제13혈",
+    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(엄지 내측·손바닥 간 상응) 제13혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.435,
+        "x": 0.417,
         "y": 0.565,
         "side": "bilateral",
         "precision": "approximate",
@@ -10541,24 +10541,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-N",
     "region_code": "hand_palm",
-    "name_ko": "N14 (간기맥(검지 외측·손바닥 간 상응) 제14혈)",
+    "name_ko": "N14 (간기맥(엄지 내측·손바닥 간 상응) 제14혈)",
     "name_hanja": null,
     "name_en": "KHT N14",
     "aliases": [
       "N14"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 간기맥(검지 외측·손바닥 간 상응) 유주선상 14/18 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 간기맥(엄지 내측·손바닥 간 상응) 유주선상 14/18 지점 (손바닥 측)",
     "location_method": "N기맥 전체 18혈 중 14번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "N1~N18 구간 14/18 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(검지 외측·손바닥 간 상응) 제14혈",
+    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(엄지 내측·손바닥 간 상응) 제14혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.467,
-        "y": 0.598,
+        "x": 0.456,
+        "y": 0.574,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "N기맥 14/18 지점"
@@ -10582,24 +10582,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-N",
     "region_code": "hand_palm",
-    "name_ko": "N15 (간기맥(검지 외측·손바닥 간 상응) 제15혈)",
+    "name_ko": "N15 (간기맥(엄지 내측·손바닥 간 상응) 제15혈)",
     "name_hanja": null,
     "name_en": "KHT N15",
     "aliases": [
       "N15"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 간기맥(검지 외측·손바닥 간 상응) 유주선상 15/18 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 간기맥(엄지 내측·손바닥 간 상응) 유주선상 15/18 지점 (손바닥 측)",
     "location_method": "N기맥 전체 18혈 중 15번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "N1~N18 구간 15/18 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(검지 외측·손바닥 간 상응) 제15혈",
+    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(엄지 내측·손바닥 간 상응) 제15혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.495,
-        "y": 0.591,
+        "x": 0.494,
+        "y": 0.583,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "N기맥 15/18 지점"
@@ -10623,24 +10623,24 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-N",
     "region_code": "hand_palm",
-    "name_ko": "N16 (간기맥(검지 외측·손바닥 간 상응) 제16혈)",
+    "name_ko": "N16 (간기맥(엄지 내측·손바닥 간 상응) 제16혈)",
     "name_hanja": null,
     "name_en": "KHT N16",
     "aliases": [
       "N16"
     ],
     "is_key_point": false,
-    "anatomical_location": "고려수지침 간기맥(검지 외측·손바닥 간 상응) 유주선상 16/18 지점 (손바닥 측)",
+    "anatomical_location": "고려수지침 간기맥(엄지 내측·손바닥 간 상응) 유주선상 16/18 지점 (손바닥 측)",
     "location_method": "N기맥 전체 18혈 중 16번째 비례 등분 지점(압통점 탐색 병행)",
     "proportional_measure": "N1~N18 구간 16/18 등분",
     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(검지 외측·손바닥 간 상응) 제16혈",
+    "summary": "간·피로·눈·근육·스트레스 기능 조절에 쓰이는 고려수지침 간기맥(엄지 내측·손바닥 간 상응) 제16혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.524,
-        "y": 0.584,
+        "x": 0.532,
+        "y": 0.591,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "N기맥 16/18 지점"

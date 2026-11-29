@@ -348,8 +348,8 @@
   },
   {
     "code": "RX-TCM-MOTION",
-    "tradition_code": "tcm_acupressure",
-    "name_ko": "멀미·메스꺼움 즉각 완화 처방",
+    "tradition_code": null,
+    "name_ko": "멀미·메스꺼움 즉각 완화 통합 처방",
     "name_en": "Motion Sickness and Nausea Formula",
     "target_symptoms": ["nausea_motion"],
     "description": "전신 내관·예풍과 수지침 K9, 이혈 침점을 묶은 통합 멀미 완화 조합",
@@ -382,7 +382,7 @@
   },
   {
     "code": "RX-TCM-HANGOVER",
-    "tradition_code": "tcm_acupressure",
+    "tradition_code": null,
     "name_ko": "간 피로·숙취 해소 통합 처방",
     "name_en": "Liver Fatigue and Hangover Recovery Formula",
     "target_symptoms": ["liver_detox", "fatigue_vitality", "nausea_motion"],
@@ -484,6 +484,40 @@
       {"code": "EAR-ADRENAL", "role": "배혈"},
       {"code": "EAR-LUNG", "role": "배혈"},
       {"code": "EAR-ENDOCRINE", "role": "배혈"}
+    ]
+  },
+  {
+    "code": "RX-INTEGRATED-DIGESTION",
+    "tradition_code": null,
+    "name_ko": "몸·손·발·귀 위장 통합 케어",
+    "name_en": "4-System Integrated Stomach Formula",
+    "target_symptoms": ["indigestion", "gastritis_heartburn"],
+    "description": "전신 중완(CV12), 수지침 A12, 발바닥 위 반사구(FR-STOMACH), 이혈 위점(EAR-STOMACH)을 한 번에 연결하는 4원 통합 소화 처방",
+    "protocol": "손바닥 A12 1분 → 발바닥 위 반사구 1분 → 복부 중완 온열 마사지 2분 → 귀 위점 부드럽게 압박",
+    "cautions": "식사 직후 복부·발 강압 피함",
+    "points": [
+      {"code": "CV12", "role": "전신주혈"},
+      {"code": "KHT-A12", "role": "수지침"},
+      {"code": "FR-STOMACH", "role": "발반사구"},
+      {"code": "EAR-STOMACH", "role": "이혈"}
+    ]
+  },
+  {
+    "code": "RX-INTEGRATED-STRESS",
+    "tradition_code": null,
+    "name_ko": "몸·손·발·귀 스트레스·불면 통합 케어",
+    "name_en": "4-System Stress and Sleep Formula",
+    "target_symptoms": ["stress_anxiety", "insomnia"],
+    "description": "전신 신문·단중, 수지침 G11·K9, 발바닥 태양신경총, 이혈 신문을 결합한 자율신경 이완 처방",
+    "protocol": "취침 전 발바닥 태양신경총 1분 → 손목 신문 1분 → 손가락 G11·K9 1분 → 귀 신문 부드럽게 지압",
+    "cautions": "강한 통증 대신 호흡에 맞춘 부드러운 이완 압박 유지",
+    "points": [
+      {"code": "HT7", "role": "전신주혈"},
+      {"code": "CV17", "role": "배혈"},
+      {"code": "KHT-G11", "role": "수지침"},
+      {"code": "KHT-K9", "role": "수지침"},
+      {"code": "FR-SOLAR-PLEXUS", "role": "발반사구"},
+      {"code": "EAR-SHENMEN", "role": "이혈"}
     ]
   }
 ]

@@ -7,7 +7,9 @@
     "name_ko": "A1 (회음 상응점)",
     "name_hanja": "會陰相應點",
     "name_en": "KHT A1",
-    "aliases": ["수지 회음"],
+    "aliases": [
+      "수지 회음"
+    ],
     "is_key_point": true,
     "anatomical_location": "손바닥 손목 가로주름(완횡문) 정중앙",
     "location_method": "손목 안쪽 첫 번째 주름의 정중앙점",
@@ -15,10 +17,27 @@
     "stimulation_method": "서암뜸 또는 압봉 부착, 엄지로 1분간 지그시 지압",
     "cautions": "임산부는 과도한 강자극 피함",
     "summary": "원기 회복, 생식기·배뇨 기능 및 기본방 핵심 기점",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.50, "y": 0.86, "side": "bilateral", "precision": "exact", "anchor_landmark": "손목 가로주름 정중앙"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.5,
+        "y": 0.86,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "손목 가로주름 정중앙"
+      }
+    ],
     "effects": [
-      {"symptom_code": "fatigue_vitality", "relevance": 3, "efficacy_detail": "수지침 기본방의 기점으로 전신 원기 보강"},
-      {"symptom_code": "edema_urinary", "relevance": 2, "efficacy_detail": "배뇨 불편감 및 하초 순환 보조"}
+      {
+        "symptom_code": "fatigue_vitality",
+        "relevance": 3,
+        "efficacy_detail": "수지침 기본방의 기점으로 전신 원기 보강"
+      },
+      {
+        "symptom_code": "edema_urinary",
+        "relevance": 2,
+        "efficacy_detail": "배뇨 불편감 및 하초 순환 보조"
+      }
     ]
   },
   {
@@ -29,7 +48,10 @@
     "name_ko": "A3 (중극·방광모혈 상응)",
     "name_hanja": "中極相應點",
     "name_en": "KHT A3",
-    "aliases": ["수지 중극", "방광모혈"],
+    "aliases": [
+      "수지 중극",
+      "방광모혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "손바닥 정중선, A1과 A8 사이 하단부",
     "location_method": "A1에서 A8 길이의 약 3/8 위 지점",
@@ -37,10 +59,27 @@
     "stimulation_method": "압봉 또는 서암뜸 온열 자극",
     "cautions": "임산부 강자극 주의",
     "summary": "방광·배뇨 장애 및 하복부 냉증·생리통 완화 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.50, "y": 0.81, "side": "bilateral", "precision": "exact", "anchor_landmark": "A1 위 3등분점"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.5,
+        "y": 0.81,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "A1 위 3등분점"
+      }
+    ],
     "effects": [
-      {"symptom_code": "edema_urinary", "relevance": 3, "efficacy_detail": "방광 모혈로 빈뇨·배뇨 불편감 완화"},
-      {"symptom_code": "menstrual_pain", "relevance": 2, "efficacy_detail": "하복부 냉증 및 월경통 보조 완화"}
+      {
+        "symptom_code": "edema_urinary",
+        "relevance": 3,
+        "efficacy_detail": "방광 모혈로 빈뇨·배뇨 불편감 완화"
+      },
+      {
+        "symptom_code": "menstrual_pain",
+        "relevance": 2,
+        "efficacy_detail": "하복부 냉증 및 월경통 보조 완화"
+      }
     ]
   },
   {
@@ -51,7 +90,10 @@
     "name_ko": "A4 (관원·소장모혈 상응)",
     "name_hanja": "關元相應點",
     "name_en": "KHT A4",
-    "aliases": ["수지 관원", "소장모혈"],
+    "aliases": [
+      "수지 관원",
+      "소장모혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "손바닥 정중선, A1과 A8의 정확히 중간 지점",
     "location_method": "손목 중앙(A1)과 배꼽 상응점(A8)의 1/2 지점",
@@ -59,11 +101,32 @@
     "stimulation_method": "서암뜸 온열 자극 또는 압봉 부착",
     "cautions": "임산부 강한 침 자극 피함",
     "summary": "하복부 냉증, 생리통, 만성피로 및 원기 보강 핵심 혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.50, "y": 0.79, "side": "bilateral", "precision": "exact", "anchor_landmark": "A1-A8 중점"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.5,
+        "y": 0.79,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "A1-A8 중점"
+      }
+    ],
     "effects": [
-      {"symptom_code": "menstrual_pain", "relevance": 3, "efficacy_detail": "자궁·하복부 순환을 도와 생리통·생리불순 완화"},
-      {"symptom_code": "fatigue_vitality", "relevance": 3, "efficacy_detail": "단전 상응점으로 원기 회복과 냉증 개선"},
-      {"symptom_code": "cold_extremities", "relevance": 2, "efficacy_detail": "하복부·수족 냉증 완화"}
+      {
+        "symptom_code": "menstrual_pain",
+        "relevance": 3,
+        "efficacy_detail": "자궁·하복부 순환을 도와 생리통·생리불순 완화"
+      },
+      {
+        "symptom_code": "fatigue_vitality",
+        "relevance": 3,
+        "efficacy_detail": "단전 상응점으로 원기 회복과 냉증 개선"
+      },
+      {
+        "symptom_code": "cold_extremities",
+        "relevance": 2,
+        "efficacy_detail": "하복부·수족 냉증 완화"
+      }
     ]
   },
   {
@@ -74,7 +137,10 @@
     "name_ko": "A5 (석문·삼초모혈 상응)",
     "name_hanja": "石門相應點",
     "name_en": "KHT A5",
-    "aliases": ["수지 석문", "삼초모혈"],
+    "aliases": [
+      "수지 석문",
+      "삼초모혈"
+    ],
     "is_key_point": false,
     "anatomical_location": "손바닥 정중선, A4 바로 위 지점",
     "location_method": "A4와 A6의 중간 지점",
@@ -82,10 +148,27 @@
     "stimulation_method": "압봉 또는 부드러운 지압",
     "cautions": "과도한 압박 지양",
     "summary": "하복부 팽만, 수분 대사 및 부종 완화 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.50, "y": 0.77, "side": "bilateral", "precision": "exact", "anchor_landmark": "A4 바로 위"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.5,
+        "y": 0.77,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "A4 바로 위"
+      }
+    ],
     "effects": [
-      {"symptom_code": "edema_urinary", "relevance": 2, "efficacy_detail": "삼초 수분 대사 조절로 부종 완화"},
-      {"symptom_code": "diarrhea_ibs", "relevance": 2, "efficacy_detail": "하복부 가스 및 복통 완화"}
+      {
+        "symptom_code": "edema_urinary",
+        "relevance": 2,
+        "efficacy_detail": "삼초 수분 대사 조절로 부종 완화"
+      },
+      {
+        "symptom_code": "diarrhea_ibs",
+        "relevance": 2,
+        "efficacy_detail": "하복부 가스 및 복통 완화"
+      }
     ]
   },
   {
@@ -96,7 +179,9 @@
     "name_ko": "A6 (기해 상응점)",
     "name_hanja": "氣海相應點",
     "name_en": "KHT A6",
-    "aliases": ["수지 기해"],
+    "aliases": [
+      "수지 기해"
+    ],
     "is_key_point": true,
     "anatomical_location": "손바닥 정중선, A4와 A8의 중간 지점",
     "location_method": "A1~A8의 3/4 위 지점",
@@ -104,11 +189,32 @@
     "stimulation_method": "서암뜸 또는 지압봉으로 1~2분 지압",
     "cautions": "임산부 강자극 주의",
     "summary": "원기 부족, 복통, 변비 및 만성피로 개선 기본방 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.50, "y": 0.75, "side": "bilateral", "precision": "exact", "anchor_landmark": "A4-A8 중점"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.5,
+        "y": 0.75,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "A4-A8 중점"
+      }
+    ],
     "effects": [
-      {"symptom_code": "fatigue_vitality", "relevance": 3, "efficacy_detail": "기력 저하 및 만성 피로 회복 기본방 요혈"},
-      {"symptom_code": "menstrual_pain", "relevance": 2, "efficacy_detail": "아랫배 냉증 및 월경통 완화"},
-      {"symptom_code": "diarrhea_ibs", "relevance": 2, "efficacy_detail": "아랫배 통증 및 장 기능 조절"}
+      {
+        "symptom_code": "fatigue_vitality",
+        "relevance": 3,
+        "efficacy_detail": "기력 저하 및 만성 피로 회복 기본방 요혈"
+      },
+      {
+        "symptom_code": "menstrual_pain",
+        "relevance": 2,
+        "efficacy_detail": "아랫배 냉증 및 월경통 완화"
+      },
+      {
+        "symptom_code": "diarrhea_ibs",
+        "relevance": 2,
+        "efficacy_detail": "아랫배 통증 및 장 기능 조절"
+      }
     ]
   },
   {
@@ -119,7 +225,10 @@
     "name_ko": "A8 (신궐·배꼽 상응점)",
     "name_hanja": "神闕相應點",
     "name_en": "KHT A8",
-    "aliases": ["수지 신궐", "손바닥 배꼽점"],
+    "aliases": [
+      "수지 신궐",
+      "손바닥 배꼽점"
+    ],
     "is_key_point": true,
     "anatomical_location": "손바닥 정중선에서 A1과 A16의 정확히 중간 지점",
     "location_method": "손목 주름(A1)과 중지 뿌리 아래 심장점(A16)의 1/2 지점",
@@ -127,11 +236,32 @@
     "stimulation_method": "서암뜸 온열 자극 또는 압봉 부착",
     "cautions": "복부 급성 염증 시 전문 진료 병행",
     "summary": "복부 순환, 장염·설사·복통 및 전신 기본방 핵심 혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.50, "y": 0.70, "side": "bilateral", "precision": "exact", "anchor_landmark": "A1-A16 정중앙"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.5,
+        "y": 0.7,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "A1-A16 정중앙"
+      }
+    ],
     "effects": [
-      {"symptom_code": "diarrhea_ibs", "relevance": 3, "efficacy_detail": "배꼽 상응점으로 설사·복통·냉복통 완화"},
-      {"symptom_code": "fatigue_vitality", "relevance": 3, "efficacy_detail": "수지침 기본방 핵심점(A1·A6·A8·A12·A16)"},
-      {"symptom_code": "cold_extremities", "relevance": 2, "efficacy_detail": "복부 온열 순환 촉진"}
+      {
+        "symptom_code": "diarrhea_ibs",
+        "relevance": 3,
+        "efficacy_detail": "배꼽 상응점으로 설사·복통·냉복통 완화"
+      },
+      {
+        "symptom_code": "fatigue_vitality",
+        "relevance": 3,
+        "efficacy_detail": "수지침 기본방 핵심점(A1·A6·A8·A12·A16)"
+      },
+      {
+        "symptom_code": "cold_extremities",
+        "relevance": 2,
+        "efficacy_detail": "복부 온열 순환 촉진"
+      }
     ]
   },
   {
@@ -142,7 +272,9 @@
     "name_ko": "A10 (하완 상응점)",
     "name_hanja": "下脘相應點",
     "name_en": "KHT A10",
-    "aliases": ["수지 하완"],
+    "aliases": [
+      "수지 하완"
+    ],
     "is_key_point": false,
     "anatomical_location": "손바닥 정중선, A8과 A12의 중간 지점",
     "location_method": "배꼽점(A8)과 중완점(A12)의 1/2 지점",
@@ -150,9 +282,22 @@
     "stimulation_method": "압봉 또는 부드러운 지압",
     "cautions": "식후 바로 강하게 누르지 않음",
     "summary": "소화불량, 위하수 및 식후 더부룩함 완화 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.50, "y": 0.66, "side": "bilateral", "precision": "exact", "anchor_landmark": "A8-A12 중점"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.5,
+        "y": 0.66,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "A8-A12 중점"
+      }
+    ],
     "effects": [
-      {"symptom_code": "indigestion", "relevance": 2, "efficacy_detail": "위 하부 배출을 도와 식후 더부룩함 완화"}
+      {
+        "symptom_code": "indigestion",
+        "relevance": 2,
+        "efficacy_detail": "위 하부 배출을 도와 식후 더부룩함 완화"
+      }
     ]
   },
   {
@@ -163,7 +308,10 @@
     "name_ko": "A12 (중완·위모혈 상응)",
     "name_hanja": "中脘相應點",
     "name_en": "KHT A12",
-    "aliases": ["수지 중완", "위모혈"],
+    "aliases": [
+      "수지 중완",
+      "위모혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "손바닥 정중앙, A8과 A16의 정확히 중간 지점",
     "location_method": "손바닥 한가운데(A8~A16의 1/2 지점)",
@@ -171,11 +319,32 @@
     "stimulation_method": "압봉 부착, 서암뜸, 또는 1~2분간 지그시 지압",
     "cautions": "위궤양 출혈 등 응급 증상은 의료기관 방문",
     "summary": "소화불량, 급체, 위염, 속쓰림 완화의 최핵심 수지침 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.50, "y": 0.62, "side": "bilateral", "precision": "exact", "anchor_landmark": "손바닥 정중앙"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.5,
+        "y": 0.62,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "손바닥 정중앙"
+      }
+    ],
     "effects": [
-      {"symptom_code": "indigestion", "relevance": 3, "efficacy_detail": "위장 기능 활성화 및 급체·소화불량 완화의 대표 요혈"},
-      {"symptom_code": "gastritis_heartburn", "relevance": 3, "efficacy_detail": "위염, 속쓰림, 명치 통증 완화"},
-      {"symptom_code": "nausea_motion", "relevance": 2, "efficacy_detail": "메스꺼움 및 구토감 진정"}
+      {
+        "symptom_code": "indigestion",
+        "relevance": 3,
+        "efficacy_detail": "위장 기능 활성화 및 급체·소화불량 완화의 대표 요혈"
+      },
+      {
+        "symptom_code": "gastritis_heartburn",
+        "relevance": 3,
+        "efficacy_detail": "위염, 속쓰림, 명치 통증 완화"
+      },
+      {
+        "symptom_code": "nausea_motion",
+        "relevance": 2,
+        "efficacy_detail": "메스꺼움 및 구토감 진정"
+      }
     ]
   },
   {
@@ -186,7 +355,10 @@
     "name_ko": "A14 (거궐·심모혈 상응)",
     "name_hanja": "巨闕相應點",
     "name_en": "KHT A14",
-    "aliases": ["수지 거궐", "심모혈"],
+    "aliases": [
+      "수지 거궐",
+      "심모혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "손바닥 정중선, A12와 A16의 중간 지점",
     "location_method": "손바닥 중앙(A12)과 심장점(A16)의 1/2 지점",
@@ -194,10 +366,27 @@
     "stimulation_method": "부드러운 지압 또는 압봉 부착",
     "cautions": "급성 흉통 시 즉시 응급 진료",
     "summary": "명치 답답함, 역류성 속쓰림, 가슴 두근거림 완화 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.50, "y": 0.58, "side": "bilateral", "precision": "exact", "anchor_landmark": "A12-A16 중점"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.5,
+        "y": 0.58,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "A12-A16 중점"
+      }
+    ],
     "effects": [
-      {"symptom_code": "gastritis_heartburn", "relevance": 3, "efficacy_detail": "명치 끝 통증과 위산 역류 불편감 완화"},
-      {"symptom_code": "palpitation_chest", "relevance": 2, "efficacy_detail": "심모혈로 가슴 답답함 진정"}
+      {
+        "symptom_code": "gastritis_heartburn",
+        "relevance": 3,
+        "efficacy_detail": "명치 끝 통증과 위산 역류 불편감 완화"
+      },
+      {
+        "symptom_code": "palpitation_chest",
+        "relevance": 2,
+        "efficacy_detail": "심모혈로 가슴 답답함 진정"
+      }
     ]
   },
   {
@@ -208,7 +397,9 @@
     "name_ko": "A16 (심장·구미 상응점)",
     "name_hanja": "心臟相應點",
     "name_en": "KHT A16",
-    "aliases": ["수지 심장점"],
+    "aliases": [
+      "수지 심장점"
+    ],
     "is_key_point": true,
     "anatomical_location": "손바닥 상부 정중선, 제3중수골두 바로 아래 손금 부근",
     "location_method": "중지 뿌리 관절(A20)에서 손바닥 쪽으로 내려온 심장 상응 위치",
@@ -216,11 +407,32 @@
     "stimulation_method": "압봉 부착 또는 천천히 호흡하며 지압",
     "cautions": "과도한 강자극 지양",
     "summary": "심장 순환, 가슴 두근거림, 스트레스 및 불면 완화 핵심 혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.50, "y": 0.53, "side": "bilateral", "precision": "exact", "anchor_landmark": "제3중수골두 하단 손금 중앙"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.5,
+        "y": 0.53,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "제3중수골두 하단 손금 중앙"
+      }
+    ],
     "effects": [
-      {"symptom_code": "palpitation_chest", "relevance": 3, "efficacy_detail": "심장 상응점으로 가슴 두근거림과 답답함 진정"},
-      {"symptom_code": "stress_anxiety", "relevance": 3, "efficacy_detail": "스트레스·불안으로 인한 흉부 긴장 완화"},
-      {"symptom_code": "insomnia", "relevance": 2, "efficacy_detail": "심신 안정으로 입면 보조"}
+      {
+        "symptom_code": "palpitation_chest",
+        "relevance": 3,
+        "efficacy_detail": "심장 상응점으로 가슴 두근거림과 답답함 진정"
+      },
+      {
+        "symptom_code": "stress_anxiety",
+        "relevance": 3,
+        "efficacy_detail": "스트레스·불안으로 인한 흉부 긴장 완화"
+      },
+      {
+        "symptom_code": "insomnia",
+        "relevance": 2,
+        "efficacy_detail": "심신 안정으로 입면 보조"
+      }
     ]
   },
   {
@@ -231,7 +443,10 @@
     "name_ko": "A18 (단중·심포모혈 상응)",
     "name_hanja": "膻中相應點",
     "name_en": "KHT A18",
-    "aliases": ["수지 단중", "심포모혈"],
+    "aliases": [
+      "수지 단중",
+      "심포모혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "손바닥 상부 정중선, A16과 A20의 중간 지점",
     "location_method": "제3중수골두 중심부(중지 뿌리 바로 아래 도톰한 부분)",
@@ -239,10 +454,27 @@
     "stimulation_method": "압봉 부착 또는 엄지로 1분간 지압",
     "cautions": "뼈 위를 과도하게 문지르지 않음",
     "summary": "가슴 답답함, 화병·스트레스, 기침·천식 완화 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.50, "y": 0.47, "side": "bilateral", "precision": "exact", "anchor_landmark": "A16-A20 중점"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.5,
+        "y": 0.47,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "A16-A20 중점"
+      }
+    ],
     "effects": [
-      {"symptom_code": "stress_anxiety", "relevance": 3, "efficacy_detail": "울체된 기운을 풀어 화병과 가슴 답답함 해소"},
-      {"symptom_code": "cough_asthma", "relevance": 2, "efficacy_detail": "흉부 순환 개선으로 숨참·기침 완화"}
+      {
+        "symptom_code": "stress_anxiety",
+        "relevance": 3,
+        "efficacy_detail": "울체된 기운을 풀어 화병과 가슴 답답함 해소"
+      },
+      {
+        "symptom_code": "cough_asthma",
+        "relevance": 2,
+        "efficacy_detail": "흉부 순환 개선으로 숨참·기침 완화"
+      }
     ]
   },
   {
@@ -253,7 +485,10 @@
     "name_ko": "A20 (천돌·기관지 상응점)",
     "name_hanja": "天突相應點",
     "name_en": "KHT A20",
-    "aliases": ["수지 천돌", "기관지점"],
+    "aliases": [
+      "수지 천돌",
+      "기관지점"
+    ],
     "is_key_point": true,
     "anatomical_location": "중지(제3지) 손바닥 쪽 뿌리 가로주름(근위지절 기저) 정중앙",
     "location_method": "가운데손가락이 손바닥과 만나는 첫 번째 가로주름 정중앙",
@@ -261,10 +496,27 @@
     "stimulation_method": "압봉 부착 또는 지압봉으로 30초~1분 가볍게 지압",
     "cautions": "목 통증·고열 동반 시 병원 진료 병행",
     "summary": "기침, 가래, 인후통, 목 이물감 완화 핵심 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.50, "y": 0.42, "side": "bilateral", "precision": "exact", "anchor_landmark": "중지 기저 가로주름 중앙"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.5,
+        "y": 0.42,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "중지 기저 가로주름 중앙"
+      }
+    ],
     "effects": [
-      {"symptom_code": "cough_asthma", "relevance": 3, "efficacy_detail": "기관지·인후 상응점으로 기침·가래·목아픔 완화"},
-      {"symptom_code": "common_cold", "relevance": 2, "efficacy_detail": "목감기 초기 증상 완화"}
+      {
+        "symptom_code": "cough_asthma",
+        "relevance": 3,
+        "efficacy_detail": "기관지·인후 상응점으로 기침·가래·목아픔 완화"
+      },
+      {
+        "symptom_code": "common_cold",
+        "relevance": 2,
+        "efficacy_detail": "목감기 초기 증상 완화"
+      }
     ]
   },
   {
@@ -275,7 +527,9 @@
     "name_ko": "A22 (인후·갑상선 상응점)",
     "name_hanja": "咽喉相應點",
     "name_en": "KHT A22",
-    "aliases": ["수지 인후점"],
+    "aliases": [
+      "수지 인후점"
+    ],
     "is_key_point": false,
     "anatomical_location": "중지 첫째 마디(기저~중간 관절) 정중앙",
     "location_method": "A20과 A24의 중간 지점",
@@ -283,9 +537,22 @@
     "stimulation_method": "압봉 또는 부드러운 점압",
     "cautions": "피부 자극 주의",
     "summary": "편도선 불편감, 쉰 목소리, 목 이물감 완화 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.50, "y": 0.35, "side": "bilateral", "precision": "exact", "anchor_landmark": "중지 근위지절 정중앙"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.5,
+        "y": 0.35,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "중지 근위지절 정중앙"
+      }
+    ],
     "effects": [
-      {"symptom_code": "cough_asthma", "relevance": 3, "efficacy_detail": "인후통과 쉰 목소리 완화"}
+      {
+        "symptom_code": "cough_asthma",
+        "relevance": 3,
+        "efficacy_detail": "인후통과 쉰 목소리 완화"
+      }
     ]
   },
   {
@@ -296,7 +563,9 @@
     "name_ko": "A24 (염천·턱밑 상응점)",
     "name_hanja": "廉泉相應點",
     "name_en": "KHT A24",
-    "aliases": ["수지 염천"],
+    "aliases": [
+      "수지 염천"
+    ],
     "is_key_point": false,
     "anatomical_location": "중지 두 번째 가로주름(근위지절관절) 정중앙",
     "location_method": "중지 안쪽 가운데 관절 주름 정중앙",
@@ -304,10 +573,27 @@
     "stimulation_method": "압봉 또는 지압봉 점압",
     "cautions": "관절 과압박 지양",
     "summary": "인후 건조, 구내염, 턱밑 긴장 완화 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.50, "y": 0.28, "side": "bilateral", "precision": "exact", "anchor_landmark": "중지 중간 관절 주름 중앙"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.5,
+        "y": 0.28,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "중지 중간 관절 주름 중앙"
+      }
+    ],
     "effects": [
-      {"symptom_code": "toothache_jaw", "relevance": 2, "efficacy_detail": "턱 주변 및 구강 불편감 완화"},
-      {"symptom_code": "cough_asthma", "relevance": 2, "efficacy_detail": "목 마름과 기침 보조 완화"}
+      {
+        "symptom_code": "toothache_jaw",
+        "relevance": 2,
+        "efficacy_detail": "턱 주변 및 구강 불편감 완화"
+      },
+      {
+        "symptom_code": "cough_asthma",
+        "relevance": 2,
+        "efficacy_detail": "목 마름과 기침 보조 완화"
+      }
     ]
   },
   {
@@ -318,7 +604,9 @@
     "name_ko": "A26 (입·치아 상응점)",
     "name_hanja": "口齒相應點",
     "name_en": "KHT A26",
-    "aliases": ["수지 입상응점"],
+    "aliases": [
+      "수지 입상응점"
+    ],
     "is_key_point": false,
     "anatomical_location": "중지 둘째 마디(중위지절) 정중앙",
     "location_method": "A24와 A28의 중간 지점",
@@ -326,9 +614,22 @@
     "stimulation_method": "압봉 또는 뾰족하지 않은 지압봉으로 압통점 자극",
     "cautions": "충치·치주염은 치과 치료 병행",
     "summary": "치통, 잇몸 통증, 구내염 보조 완화 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.50, "y": 0.22, "side": "bilateral", "precision": "exact", "anchor_landmark": "중지 둘째 마디 중앙"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.5,
+        "y": 0.22,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "중지 둘째 마디 중앙"
+      }
+    ],
     "effects": [
-      {"symptom_code": "toothache_jaw", "relevance": 3, "efficacy_detail": "구강 및 치통 완화 상응점"}
+      {
+        "symptom_code": "toothache_jaw",
+        "relevance": 3,
+        "efficacy_detail": "구강 및 치통 완화 상응점"
+      }
     ]
   },
   {
@@ -339,7 +640,9 @@
     "name_ko": "A28 (코·인중 상응점)",
     "name_hanja": "鼻相應點",
     "name_en": "KHT A28",
-    "aliases": ["수지 코상응점"],
+    "aliases": [
+      "수지 코상응점"
+    ],
     "is_key_point": true,
     "anatomical_location": "중지 끝마디(원위지절) 가로주름 정중앙(DIP 관절)",
     "location_method": "중지 끝에서 첫 번째 관절 주름 정중앙",
@@ -347,10 +650,27 @@
     "stimulation_method": "압봉 부착 또는 지압봉으로 30초간 지압",
     "cautions": "과도한 압박으로 피부 손상 주의",
     "summary": "코막힘, 알레르기 비염, 콧물 완화의 핵심 상응 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.50, "y": 0.16, "side": "bilateral", "precision": "exact", "anchor_landmark": "중지 끝관절 주름 중앙"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.5,
+        "y": 0.16,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "중지 끝관절 주름 중앙"
+      }
+    ],
     "effects": [
-      {"symptom_code": "nasal_congestion", "relevance": 3, "efficacy_detail": "코 상응점으로 코막힘·비염·콧물 완화에 핵심 활용"},
-      {"symptom_code": "common_cold", "relevance": 2, "efficacy_detail": "코감기 증상 완화"}
+      {
+        "symptom_code": "nasal_congestion",
+        "relevance": 3,
+        "efficacy_detail": "코 상응점으로 코막힘·비염·콧물 완화에 핵심 활용"
+      },
+      {
+        "symptom_code": "common_cold",
+        "relevance": 2,
+        "efficacy_detail": "코감기 증상 완화"
+      }
     ]
   },
   {
@@ -361,7 +681,10 @@
     "name_ko": "A30 (인당·전두부 상응점)",
     "name_hanja": "印堂相應點",
     "name_en": "KHT A30",
-    "aliases": ["수지 인당", "수지 이마점"],
+    "aliases": [
+      "수지 인당",
+      "수지 이마점"
+    ],
     "is_key_point": true,
     "anatomical_location": "중지 끝마디 지문부 정중앙(A28과 A33의 중간)",
     "location_method": "중지 지문 정중앙",
@@ -369,11 +692,32 @@
     "stimulation_method": "압봉 또는 지압봉으로 지그시 압박",
     "cautions": "무리한 강자극 피함",
     "summary": "앞머리 두통, 눈의 피로, 불면증 및 집중력 저하 완화 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.50, "y": 0.10, "side": "bilateral", "precision": "exact", "anchor_landmark": "중지 지문 정중앙"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.5,
+        "y": 0.1,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "중지 지문 정중앙"
+      }
+    ],
     "effects": [
-      {"symptom_code": "headache", "relevance": 3, "efficacy_detail": "이마·앞머리 두통 완화의 대표 상응점"},
-      {"symptom_code": "insomnia", "relevance": 2, "efficacy_detail": "두뇌 긴장 완화 및 수면 보조"},
-      {"symptom_code": "eye_fatigue", "relevance": 2, "efficacy_detail": "미간·안구 피로 완화"}
+      {
+        "symptom_code": "headache",
+        "relevance": 3,
+        "efficacy_detail": "이마·앞머리 두통 완화의 대표 상응점"
+      },
+      {
+        "symptom_code": "insomnia",
+        "relevance": 2,
+        "efficacy_detail": "두뇌 긴장 완화 및 수면 보조"
+      },
+      {
+        "symptom_code": "eye_fatigue",
+        "relevance": 2,
+        "efficacy_detail": "미간·안구 피로 완화"
+      }
     ]
   },
   {
@@ -384,7 +728,10 @@
     "name_ko": "A33 (백회·정수리 상응점)",
     "name_hanja": "百會相應點",
     "name_en": "KHT A33",
-    "aliases": ["수지 백회", "중지 선단점"],
+    "aliases": [
+      "수지 백회",
+      "중지 선단점"
+    ],
     "is_key_point": true,
     "anatomical_location": "중지(제3지) 가장 끝단 정중앙",
     "location_method": "가운데손가락 최선단 중앙",
@@ -392,14 +739,34 @@
     "stimulation_method": "손끝을 지압봉이나 반대쪽 엄지로 30초간 꾹꾹 자극",
     "cautions": "출혈 자극(사혈)은 위생·소독 철저 또는 비침습 지압 권장",
     "summary": "두통, 어지럼증, 혈압 상승감, 정신 맑힘 및 응급 각성 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.50, "y": 0.05, "side": "bilateral", "precision": "exact", "anchor_landmark": "중지 최선단"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.5,
+        "y": 0.05,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "중지 최선단"
+      }
+    ],
     "effects": [
-      {"symptom_code": "headache", "relevance": 3, "efficacy_detail": "정수리 두통 및 머리 무거움 해소"},
-      {"symptom_code": "dizziness", "relevance": 3, "efficacy_detail": "뇌혈류 순환 개선으로 어지럼증 완화"},
-      {"symptom_code": "hypertension_support", "relevance": 2, "efficacy_detail": "상열감 및 혈압 상승 시 안정 보조"}
+      {
+        "symptom_code": "headache",
+        "relevance": 3,
+        "efficacy_detail": "정수리 두통 및 머리 무거움 해소"
+      },
+      {
+        "symptom_code": "dizziness",
+        "relevance": 3,
+        "efficacy_detail": "뇌혈류 순환 개선으로 어지럼증 완화"
+      },
+      {
+        "symptom_code": "hypertension_support",
+        "relevance": 2,
+        "efficacy_detail": "상열감 및 혈압 상승 시 안정 보조"
+      }
     ]
   },
-
   {
     "code": "KHT-B1",
     "tradition_code": "kht",
@@ -408,7 +775,9 @@
     "name_ko": "B1 (장강·꼬리뼈 상응점)",
     "name_hanja": "長强相應點",
     "name_en": "KHT B1",
-    "aliases": ["수지 장강"],
+    "aliases": [
+      "수지 장강"
+    ],
     "is_key_point": false,
     "anatomical_location": "손등 손목 관절 가로선 정중앙",
     "location_method": "손등 쪽 손목 주름 정가운데 오목한 부위",
@@ -416,9 +785,22 @@
     "stimulation_method": "압봉 또는 부드러운 지압",
     "cautions": "강한 압박 지양",
     "summary": "꼬리뼈·천골 통증, 치질 보조 및 하체 순환 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.50, "y": 0.86, "side": "bilateral", "precision": "exact", "anchor_landmark": "손등 손목 정중앙"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.5,
+        "y": 0.86,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "손등 손목 정중앙"
+      }
+    ],
     "effects": [
-      {"symptom_code": "low_back_pain", "relevance": 2, "efficacy_detail": "천골·꼬리뼈 주변 요통 완화"}
+      {
+        "symptom_code": "low_back_pain",
+        "relevance": 2,
+        "efficacy_detail": "천골·꼬리뼈 주변 요통 완화"
+      }
     ]
   },
   {
@@ -429,7 +811,10 @@
     "name_ko": "B7 (명문·요추 상응점)",
     "name_hanja": "命門相應點",
     "name_en": "KHT B7",
-    "aliases": ["수지 명문", "허리 요혈"],
+    "aliases": [
+      "수지 명문",
+      "허리 요혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "손등 정중선, 제3중수골 하단 1/3 부근(B1~B14의 중간)",
     "location_method": "손등 정중앙에서 손목 쪽으로 1/3 내려온 요추 상응 부위",
@@ -437,10 +822,27 @@
     "stimulation_method": "압봉 부착 또는 지압봉으로 압통점을 1~2분 지압",
     "cautions": "급성 허리 디스크 마비 증상 시 전문 치료 우선",
     "summary": "요통, 허리 삐끗함(요추 염좌), 신장 피로 회복 핵심 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.50, "y": 0.71, "side": "bilateral", "precision": "exact", "anchor_landmark": "손등 제3중수골 하부"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.5,
+        "y": 0.71,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "손등 제3중수골 하부"
+      }
+    ],
     "effects": [
-      {"symptom_code": "low_back_pain", "relevance": 3, "efficacy_detail": "요추 중앙 상응점으로 급·만성 요통 완화의 핵심 혈"},
-      {"symptom_code": "fatigue_vitality", "relevance": 2, "efficacy_detail": "원기 보강 및 허리 힘 회복"}
+      {
+        "symptom_code": "low_back_pain",
+        "relevance": 3,
+        "efficacy_detail": "요추 중앙 상응점으로 급·만성 요통 완화의 핵심 혈"
+      },
+      {
+        "symptom_code": "fatigue_vitality",
+        "relevance": 2,
+        "efficacy_detail": "원기 보강 및 허리 힘 회복"
+      }
     ]
   },
   {
@@ -451,7 +853,9 @@
     "name_ko": "B14 (지양·흉추 중앙 상응점)",
     "name_hanja": "至陽相應點",
     "name_en": "KHT B14",
-    "aliases": ["수지 등중앙점"],
+    "aliases": [
+      "수지 등중앙점"
+    ],
     "is_key_point": false,
     "anatomical_location": "손등 정중선, 제3중수골 중상부",
     "location_method": "손등 정중앙보다 약간 위(B7과 B19 사이)",
@@ -459,10 +863,27 @@
     "stimulation_method": "압봉 또는 지압봉 자극",
     "cautions": "힘줄 위 과압박 주의",
     "summary": "등 결림, 흉추 뻐근함, 소화기 배후 통증 완화 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.50, "y": 0.56, "side": "bilateral", "precision": "exact", "anchor_landmark": "손등 제3중수골 중상부"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.5,
+        "y": 0.56,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "손등 제3중수골 중상부"
+      }
+    ],
     "effects": [
-      {"symptom_code": "neck_shoulder_pain", "relevance": 2, "efficacy_detail": "등 한가운데 뻐근함과 결림 완화"},
-      {"symptom_code": "indigestion", "relevance": 2, "efficacy_detail": "위장 장애로 등 쪽이 뭉칠 때 보조 활용"}
+      {
+        "symptom_code": "neck_shoulder_pain",
+        "relevance": 2,
+        "efficacy_detail": "등 한가운데 뻐근함과 결림 완화"
+      },
+      {
+        "symptom_code": "indigestion",
+        "relevance": 2,
+        "efficacy_detail": "위장 장애로 등 쪽이 뭉칠 때 보조 활용"
+      }
     ]
   },
   {
@@ -473,7 +894,9 @@
     "name_ko": "B19 (대추·경추 하부 상응점)",
     "name_hanja": "大椎相應點",
     "name_en": "KHT B19",
-    "aliases": ["수지 대추"],
+    "aliases": [
+      "수지 대추"
+    ],
     "is_key_point": true,
     "anatomical_location": "손등 중지 뿌리 관절(제3중수지절관절) 정중앙 바로 아래",
     "location_method": "주먹을 쥐었을 때 튀어나오는 중지 너클(관절) 중앙",
@@ -481,10 +904,27 @@
     "stimulation_method": "압봉 부착 또는 따뜻한 손으로 1~2분 마사지",
     "cautions": "관절 뼈가 돌출된 부위이므로 부드럽게 압박",
     "summary": "뒷목 뻣뻣함, 어깨결림, 감기·발열·오한 완화 대표 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.50, "y": 0.43, "side": "bilateral", "precision": "exact", "anchor_landmark": "중지 등쪽 뿌리 너클 중앙"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.5,
+        "y": 0.43,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "중지 등쪽 뿌리 너클 중앙"
+      }
+    ],
     "effects": [
-      {"symptom_code": "neck_shoulder_pain", "relevance": 3, "efficacy_detail": "경추 7번 상응점으로 거북목·어깨결림 완화의 핵심 혈"},
-      {"symptom_code": "common_cold", "relevance": 3, "efficacy_detail": "초기 감기 오한과 발열 완화"}
+      {
+        "symptom_code": "neck_shoulder_pain",
+        "relevance": 3,
+        "efficacy_detail": "경추 7번 상응점으로 거북목·어깨결림 완화의 핵심 혈"
+      },
+      {
+        "symptom_code": "common_cold",
+        "relevance": 3,
+        "efficacy_detail": "초기 감기 오한과 발열 완화"
+      }
     ]
   },
   {
@@ -495,7 +935,10 @@
     "name_ko": "B24 (풍부·후두부 상응점)",
     "name_hanja": "風府相應點",
     "name_en": "KHT B24",
-    "aliases": ["수지 풍부", "뒷목 상응점"],
+    "aliases": [
+      "수지 풍부",
+      "뒷목 상응점"
+    ],
     "is_key_point": true,
     "anatomical_location": "중지 손등 쪽 끝마디 관절(DIP) 정중앙",
     "location_method": "가운데손가락 손등 첫 번째 마디 관절 중앙",
@@ -503,11 +946,32 @@
     "stimulation_method": "압봉 또는 지압봉으로 1분간 지그시 지압",
     "cautions": "과도한 강자극 주의",
     "summary": "뒷골 당김, 후두부 두통, 뇌혈류 순환 및 눈 피로 완화 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.50, "y": 0.21, "side": "bilateral", "precision": "exact", "anchor_landmark": "중지 등쪽 끝관절 중앙"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.5,
+        "y": 0.21,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "중지 등쪽 끝관절 중앙"
+      }
+    ],
     "effects": [
-      {"symptom_code": "headache", "relevance": 3, "efficacy_detail": "뒷목·후두부 두통 완화의 핵심 요혈"},
-      {"symptom_code": "neck_shoulder_pain", "relevance": 2, "efficacy_detail": "후두하근 긴장 및 뒷목 뻣뻣함 완화"},
-      {"symptom_code": "hypertension_support", "relevance": 2, "efficacy_detail": "뒷골 당김 및 혈압 안정 보조"}
+      {
+        "symptom_code": "headache",
+        "relevance": 3,
+        "efficacy_detail": "뒷목·후두부 두통 완화의 핵심 요혈"
+      },
+      {
+        "symptom_code": "neck_shoulder_pain",
+        "relevance": 2,
+        "efficacy_detail": "후두하근 긴장 및 뒷목 뻣뻣함 완화"
+      },
+      {
+        "symptom_code": "hypertension_support",
+        "relevance": 2,
+        "efficacy_detail": "뒷골 당김 및 혈압 안정 보조"
+      }
     ]
   },
   {
@@ -518,7 +982,9 @@
     "name_ko": "B25 (뇌호·후두골 상응점)",
     "name_hanja": "腦戶相應點",
     "name_en": "KHT B25",
-    "aliases": ["수지 뇌호"],
+    "aliases": [
+      "수지 뇌호"
+    ],
     "is_key_point": false,
     "anatomical_location": "중지 손등 쪽 끝마디(B24와 손톱 뿌리 사이)",
     "location_method": "B24에서 손톱 뿌리 방향으로 1/3 위 지점",
@@ -526,10 +992,27 @@
     "stimulation_method": "압봉 또는 가벼운 점압",
     "cautions": "손톱 뿌리 손상 주의",
     "summary": "후두부 두통, 어지럼증, 안구 피로 보조 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.50, "y": 0.16, "side": "bilateral", "precision": "exact", "anchor_landmark": "중지 손톱 뿌리 아래"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.5,
+        "y": 0.16,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "중지 손톱 뿌리 아래"
+      }
+    ],
     "effects": [
-      {"symptom_code": "headache", "relevance": 2, "efficacy_detail": "후두부 긴장성 두통 보조 완화"},
-      {"symptom_code": "dizziness", "relevance": 2, "efficacy_detail": "어지럼증 및 머리 맑힘 보조"}
+      {
+        "symptom_code": "headache",
+        "relevance": 2,
+        "efficacy_detail": "후두부 긴장성 두통 보조 완화"
+      },
+      {
+        "symptom_code": "dizziness",
+        "relevance": 2,
+        "efficacy_detail": "어지럼증 및 머리 맑힘 보조"
+      }
     ]
   },
   {
@@ -540,7 +1023,9 @@
     "name_ko": "B27 (백회 배측 상응점)",
     "name_hanja": "百會背側相應點",
     "name_en": "KHT B27",
-    "aliases": ["수지 독기맥 종점"],
+    "aliases": [
+      "수지 독기맥 종점"
+    ],
     "is_key_point": true,
     "anatomical_location": "중지 손톱 끝 중앙 바로 위 최선단",
     "location_method": "중지 손톱 끝 가장자리 정중앙",
@@ -548,13 +1033,29 @@
     "stimulation_method": "손끝 지압 또는 압봉",
     "cautions": "감염 주의",
     "summary": "정수리 두통, 스트레스 해소 및 뇌 순환 활성화 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.50, "y": 0.05, "side": "bilateral", "precision": "exact", "anchor_landmark": "중지 손톱 최선단"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.5,
+        "y": 0.05,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "중지 손톱 최선단"
+      }
+    ],
     "effects": [
-      {"symptom_code": "headache", "relevance": 3, "efficacy_detail": "두정부 두통 완화"},
-      {"symptom_code": "stress_anxiety", "relevance": 2, "efficacy_detail": "뇌 긴장 이완"}
+      {
+        "symptom_code": "headache",
+        "relevance": 3,
+        "efficacy_detail": "두정부 두통 완화"
+      },
+      {
+        "symptom_code": "stress_anxiety",
+        "relevance": 2,
+        "efficacy_detail": "뇌 긴장 이완"
+      }
     ]
   },
-
   {
     "code": "KHT-C1",
     "tradition_code": "kht",
@@ -563,7 +1064,10 @@
     "name_ko": "C1 (중부·폐모혈 상응)",
     "name_hanja": "中府相應點",
     "name_en": "KHT C1",
-    "aliases": ["수지 중부", "폐모혈"],
+    "aliases": [
+      "수지 중부",
+      "폐모혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "손바닥 상부, A16에서 약지(제4지) 쪽으로 옆에 위치한 폐 모혈",
     "location_method": "A16과 제4중수골 사이 손바닥 상부 외측",
@@ -571,10 +1075,27 @@
     "stimulation_method": "압봉 또는 1분간 지압",
     "cautions": "과도한 강자극 지양",
     "summary": "기침, 가래, 기관지염, 천식 및 호흡기 강화 핵심 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.60, "y": 0.53, "side": "bilateral", "precision": "approximate", "anchor_landmark": "A16 약지쪽 외측"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.6,
+        "y": 0.53,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "A16 약지쪽 외측"
+      }
+    ],
     "effects": [
-      {"symptom_code": "cough_asthma", "relevance": 3, "efficacy_detail": "폐 모혈로 기침·천식·기관지 불편감 완화"},
-      {"symptom_code": "common_cold", "relevance": 2, "efficacy_detail": "호흡기 감기 증상 완화"}
+      {
+        "symptom_code": "cough_asthma",
+        "relevance": 3,
+        "efficacy_detail": "폐 모혈로 기침·천식·기관지 불편감 완화"
+      },
+      {
+        "symptom_code": "common_cold",
+        "relevance": 2,
+        "efficacy_detail": "호흡기 감기 증상 완화"
+      }
     ]
   },
   {
@@ -585,7 +1106,9 @@
     "name_ko": "C8 (열결 상응점)",
     "name_hanja": "列缺相應點",
     "name_en": "KHT C8",
-    "aliases": ["수지 열결"],
+    "aliases": [
+      "수지 열결"
+    ],
     "is_key_point": true,
     "anatomical_location": "약지(제4지) 손바닥 쪽 중지 방향 측면, 중간 마디 하부",
     "location_method": "약지 첫째~둘째 마디 관절 부근 내측선",
@@ -593,10 +1116,27 @@
     "stimulation_method": "압봉 부착 또는 지압봉 자극",
     "cautions": "피부 손상 주의",
     "summary": "감기, 기침, 코막힘 및 뒷목 두통 완화 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.64, "y": 0.34, "side": "bilateral", "precision": "approximate", "anchor_landmark": "약지 중지측 중간 관절 부근"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.64,
+        "y": 0.34,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "약지 중지측 중간 관절 부근"
+      }
+    ],
     "effects": [
-      {"symptom_code": "cough_asthma", "relevance": 3, "efficacy_detail": "폐기맥 요혈로 기침·목아픔 완화"},
-      {"symptom_code": "common_cold", "relevance": 2, "efficacy_detail": "초기 감기 및 오한 완화"}
+      {
+        "symptom_code": "cough_asthma",
+        "relevance": 3,
+        "efficacy_detail": "폐기맥 요혈로 기침·목아픔 완화"
+      },
+      {
+        "symptom_code": "common_cold",
+        "relevance": 2,
+        "efficacy_detail": "초기 감기 및 오한 완화"
+      }
     ]
   },
   {
@@ -607,7 +1147,9 @@
     "name_ko": "C9 (태연·폐원혈 상응)",
     "name_hanja": "太淵相應點",
     "name_en": "KHT C9",
-    "aliases": ["수지 태연"],
+    "aliases": [
+      "수지 태연"
+    ],
     "is_key_point": false,
     "anatomical_location": "약지 손바닥 쪽 중지 방향 측면, 둘째 마디 관절 부근",
     "location_method": "C8 바로 위 약지 둘째 마디 측면",
@@ -615,9 +1157,22 @@
     "stimulation_method": "압봉 또는 부드러운 지압",
     "cautions": "과압박 지양",
     "summary": "만성 기침, 호흡기 허약, 손목 불편감 완화 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.65, "y": 0.28, "side": "bilateral", "precision": "approximate", "anchor_landmark": "약지 둘째 마디 중지측"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.65,
+        "y": 0.28,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "약지 둘째 마디 중지측"
+      }
+    ],
     "effects": [
-      {"symptom_code": "cough_asthma", "relevance": 2, "efficacy_detail": "폐 기운 보강 및 만성 기침 완화"}
+      {
+        "symptom_code": "cough_asthma",
+        "relevance": 2,
+        "efficacy_detail": "폐 기운 보강 및 만성 기침 완화"
+      }
     ]
   },
   {
@@ -628,7 +1183,9 @@
     "name_ko": "C13 (소상·폐정혈 상응)",
     "name_hanja": "少商相應點",
     "name_en": "KHT C13",
-    "aliases": ["수지 소상"],
+    "aliases": [
+      "수지 소상"
+    ],
     "is_key_point": true,
     "anatomical_location": "약지(제4지) 끝마디 중지 쪽 손톱 모서리 옆",
     "location_method": "약지 손톱 뿌리 중지 쪽 모서리 외측",
@@ -636,13 +1193,29 @@
     "stimulation_method": "지압봉이나 손끝으로 30초씩 지압",
     "cautions": "비침습 지압 권장",
     "summary": "급성 인후통, 편도 부음, 기침 및 감기 열 내림 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.66, "y": 0.14, "side": "bilateral", "precision": "exact", "anchor_landmark": "약지 끝 중지측 모서리"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.66,
+        "y": 0.14,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "약지 끝 중지측 모서리"
+      }
+    ],
     "effects": [
-      {"symptom_code": "cough_asthma", "relevance": 3, "efficacy_detail": "급성 목아픔·편도염 불편감 완화"},
-      {"symptom_code": "common_cold", "relevance": 3, "efficacy_detail": "감기 발열 초기 증상 완화"}
+      {
+        "symptom_code": "cough_asthma",
+        "relevance": 3,
+        "efficacy_detail": "급성 목아픔·편도염 불편감 완화"
+      },
+      {
+        "symptom_code": "common_cold",
+        "relevance": 3,
+        "efficacy_detail": "감기 발열 초기 증상 완화"
+      }
     ]
   },
-
   {
     "code": "KHT-D1",
     "tradition_code": "kht",
@@ -651,7 +1224,9 @@
     "name_ko": "D1 (상양·대장정혈 상응)",
     "name_hanja": "商陽相應點",
     "name_en": "KHT D1",
-    "aliases": ["수지 상양"],
+    "aliases": [
+      "수지 상양"
+    ],
     "is_key_point": true,
     "anatomical_location": "손등 쪽 약지(제4지) 끝마디 중지 쪽 손톱 모서리",
     "location_method": "약지 손등 손톱 뿌리 중지 방향 모서리",
@@ -659,10 +1234,27 @@
     "stimulation_method": "지압봉이나 압봉으로 자극",
     "cautions": "피부 손상 주의",
     "summary": "치통, 인후통, 변비 및 열성 두통 완화 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.35, "y": 0.14, "side": "bilateral", "precision": "exact", "anchor_landmark": "약지 등쪽 손톱 중지측 모서리"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.35,
+        "y": 0.14,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "약지 등쪽 손톱 중지측 모서리"
+      }
+    ],
     "effects": [
-      {"symptom_code": "toothache_jaw", "relevance": 2, "efficacy_detail": "치통과 잇몸 열감 완화"},
-      {"symptom_code": "constipation", "relevance": 2, "efficacy_detail": "대장 열성 변비 보조 완화"}
+      {
+        "symptom_code": "toothache_jaw",
+        "relevance": 2,
+        "efficacy_detail": "치통과 잇몸 열감 완화"
+      },
+      {
+        "symptom_code": "constipation",
+        "relevance": 2,
+        "efficacy_detail": "대장 열성 변비 보조 완화"
+      }
     ]
   },
   {
@@ -673,7 +1265,9 @@
     "name_ko": "D3 (합곡 상응점)",
     "name_hanja": "合谷相應點",
     "name_en": "KHT D3",
-    "aliases": ["수지 합곡"],
+    "aliases": [
+      "수지 합곡"
+    ],
     "is_key_point": true,
     "anatomical_location": "손등 쪽 약지(제4지) 중지 방향 측면, 끝~중간 관절 사이",
     "location_method": "약지 등쪽 중지 방향 둘째 마디 측면",
@@ -681,12 +1275,37 @@
     "stimulation_method": "압봉 부착 또는 1분간 지그시 지압",
     "cautions": "임산부는 강한 대장기맥 자극 주의",
     "summary": "두통, 치통, 소화불량, 코막힘, 어깨결림 만능 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.35, "y": 0.27, "side": "bilateral", "precision": "approximate", "anchor_landmark": "약지 등쪽 둘째마디 중지측"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.35,
+        "y": 0.27,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "약지 등쪽 둘째마디 중지측"
+      }
+    ],
     "effects": [
-      {"symptom_code": "headache", "relevance": 3, "efficacy_detail": "두통과 안면 긴장 완화의 대표 수지혈"},
-      {"symptom_code": "indigestion", "relevance": 3, "efficacy_detail": "체기와 위장 정체 완화"},
-      {"symptom_code": "nasal_congestion", "relevance": 2, "efficacy_detail": "비염·코막힘 완화"},
-      {"symptom_code": "toothache_jaw", "relevance": 2, "efficacy_detail": "치통 완화"}
+      {
+        "symptom_code": "headache",
+        "relevance": 3,
+        "efficacy_detail": "두통과 안면 긴장 완화의 대표 수지혈"
+      },
+      {
+        "symptom_code": "indigestion",
+        "relevance": 3,
+        "efficacy_detail": "체기와 위장 정체 완화"
+      },
+      {
+        "symptom_code": "nasal_congestion",
+        "relevance": 2,
+        "efficacy_detail": "비염·코막힘 완화"
+      },
+      {
+        "symptom_code": "toothache_jaw",
+        "relevance": 2,
+        "efficacy_detail": "치통 완화"
+      }
     ]
   },
   {
@@ -697,7 +1316,9 @@
     "name_ko": "D7 (곡지 상응점)",
     "name_hanja": "曲池相應點",
     "name_en": "KHT D7",
-    "aliases": ["수지 곡지"],
+    "aliases": [
+      "수지 곡지"
+    ],
     "is_key_point": true,
     "anatomical_location": "손등 약지 뿌리 관절(MCP) 중지 쪽 측면",
     "location_method": "약지 등쪽 뿌리 관절 안쪽(중지 방향) 오목한 곳",
@@ -705,11 +1326,32 @@
     "stimulation_method": "압봉 또는 지압봉으로 1분 자극",
     "cautions": "관절 과압박 지양",
     "summary": "변비, 고혈압 보조, 피부 가려움 및 팔·어깨 통증 완화 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.37, "y": 0.44, "side": "bilateral", "precision": "approximate", "anchor_landmark": "약지 뿌리 관절 중지측"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.37,
+        "y": 0.44,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "약지 뿌리 관절 중지측"
+      }
+    ],
     "effects": [
-      {"symptom_code": "constipation", "relevance": 3, "efficacy_detail": "대장 운동을 촉진하여 변비 완화"},
-      {"symptom_code": "hypertension_support", "relevance": 2, "efficacy_detail": "상열감 및 혈압 안정 보조"},
-      {"symptom_code": "arm_wrist_pain", "relevance": 2, "efficacy_detail": "팔꿈치·상지 통증 완화"}
+      {
+        "symptom_code": "constipation",
+        "relevance": 3,
+        "efficacy_detail": "대장 운동을 촉진하여 변비 완화"
+      },
+      {
+        "symptom_code": "hypertension_support",
+        "relevance": 2,
+        "efficacy_detail": "상열감 및 혈압 안정 보조"
+      },
+      {
+        "symptom_code": "arm_wrist_pain",
+        "relevance": 2,
+        "efficacy_detail": "팔꿈치·상지 통증 완화"
+      }
     ]
   },
   {
@@ -720,7 +1362,9 @@
     "name_ko": "D12 (견우·어깨 상응점)",
     "name_hanja": "肩髃相應點",
     "name_en": "KHT D12",
-    "aliases": ["수지 견우"],
+    "aliases": [
+      "수지 견우"
+    ],
     "is_key_point": false,
     "anatomical_location": "손등 제3·4중수골 사이 상부",
     "location_method": "약지 뿌리에서 손등 쪽으로 약간 내려온 제3·4중수골 간극",
@@ -728,13 +1372,29 @@
     "stimulation_method": "압봉 부착 또는 지압",
     "cautions": "힘줄 사이 부드럽게 압박",
     "summary": "어깨 통증, 오십견 및 팔 올림 불편감 완화 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.40, "y": 0.56, "side": "bilateral", "precision": "approximate", "anchor_landmark": "손등 3·4중수골 사이 상부"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.4,
+        "y": 0.56,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "손등 3·4중수골 사이 상부"
+      }
+    ],
     "effects": [
-      {"symptom_code": "neck_shoulder_pain", "relevance": 3, "efficacy_detail": "어깨 관절 통증 및 결림 완화"},
-      {"symptom_code": "arm_wrist_pain", "relevance": 2, "efficacy_detail": "팔 들기 불편감 보조 완화"}
+      {
+        "symptom_code": "neck_shoulder_pain",
+        "relevance": 3,
+        "efficacy_detail": "어깨 관절 통증 및 결림 완화"
+      },
+      {
+        "symptom_code": "arm_wrist_pain",
+        "relevance": 2,
+        "efficacy_detail": "팔 들기 불편감 보조 완화"
+      }
     ]
   },
-
   {
     "code": "KHT-E2",
     "tradition_code": "kht",
@@ -743,7 +1403,9 @@
     "name_ko": "E2 (눈·승읍 상응점)",
     "name_hanja": "眼相應點",
     "name_en": "KHT E2",
-    "aliases": ["수지 눈상응점"],
+    "aliases": [
+      "수지 눈상응점"
+    ],
     "is_key_point": true,
     "anatomical_location": "중지 끝마디 지문부, A28과 A30 사이 양옆",
     "location_method": "중지 끝마디 눈 위치에 해당하는 A라인 양옆 2mm 지점",
@@ -751,9 +1413,22 @@
     "stimulation_method": "압봉 또는 지압봉으로 부드럽게 점압",
     "cautions": "눈 질환 의심 시 안과 진료 병행",
     "summary": "눈의 피로, 안구건조, 충혈 및 눈 침침함 완화 핵심 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.47, "y": 0.13, "side": "bilateral", "precision": "exact", "anchor_landmark": "중지 지문부 A29 양옆"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.47,
+        "y": 0.13,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "중지 지문부 A29 양옆"
+      }
+    ],
     "effects": [
-      {"symptom_code": "eye_fatigue", "relevance": 3, "efficacy_detail": "안구 피로와 침침함 완화의 대표 수지침 상응점"}
+      {
+        "symptom_code": "eye_fatigue",
+        "relevance": 3,
+        "efficacy_detail": "안구 피로와 침침함 완화의 대표 수지침 상응점"
+      }
     ]
   },
   {
@@ -764,7 +1439,10 @@
     "name_ko": "E8 (인영·경동맥 상응점)",
     "name_hanja": "人迎相應點",
     "name_en": "KHT E8",
-    "aliases": ["수지 인영", "뇌혈류점"],
+    "aliases": [
+      "수지 인영",
+      "뇌혈류점"
+    ],
     "is_key_point": true,
     "anatomical_location": "중지 첫째 마디(근위지절) A22 양옆 외측선",
     "location_method": "중지 목 부위(A22)의 양옆 측면",
@@ -772,11 +1450,32 @@
     "stimulation_method": "압봉 부착 또는 부드러운 지압",
     "cautions": "과도한 강자극 지양",
     "summary": "두통, 어지럼증, 뇌혈류 순환 및 혈압 관리 핵심 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.46, "y": 0.35, "side": "bilateral", "precision": "exact", "anchor_landmark": "중지 첫째마디 A22 양옆"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.46,
+        "y": 0.35,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "중지 첫째마디 A22 양옆"
+      }
+    ],
     "effects": [
-      {"symptom_code": "headache", "relevance": 3, "efficacy_detail": "경동맥 상응점으로 두통·편두통 혈류 조절"},
-      {"symptom_code": "dizziness", "relevance": 3, "efficacy_detail": "뇌혈류 부족성 어지럼증 완화"},
-      {"symptom_code": "hypertension_support", "relevance": 3, "efficacy_detail": "혈압 상승 안정 보조"}
+      {
+        "symptom_code": "headache",
+        "relevance": 3,
+        "efficacy_detail": "경동맥 상응점으로 두통·편두통 혈류 조절"
+      },
+      {
+        "symptom_code": "dizziness",
+        "relevance": 3,
+        "efficacy_detail": "뇌혈류 부족성 어지럼증 완화"
+      },
+      {
+        "symptom_code": "hypertension_support",
+        "relevance": 3,
+        "efficacy_detail": "혈압 상승 안정 보조"
+      }
     ]
   },
   {
@@ -787,7 +1486,10 @@
     "name_ko": "E22 (천추·대장모혈 상응)",
     "name_hanja": "天樞相應點",
     "name_en": "KHT E22",
-    "aliases": ["수지 천추", "대장모혈"],
+    "aliases": [
+      "수지 천추",
+      "대장모혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "손바닥 배꼽 상응점(A8)의 양옆 외측",
     "location_method": "A8에서 좌우로 약 5~7mm 떨어진 지점",
@@ -795,122 +1497,237 @@
     "stimulation_method": "압봉 또는 서암뜸 온열 자극",
     "cautions": "임산부 강자극 주의",
     "summary": "변비, 설사, 과민성 대장 및 아랫배 가스 완화 핵심 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.43, "y": 0.70, "side": "bilateral", "precision": "exact", "anchor_landmark": "A8 양옆 외측"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.43,
+        "y": 0.7,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "A8 양옆 외측"
+      }
+    ],
     "effects": [
-      {"symptom_code": "constipation", "relevance": 3, "efficacy_detail": "대장 모혈로 변비 해소의 대표 수지혈"},
-      {"symptom_code": "diarrhea_ibs", "relevance": 3, "efficacy_detail": "설사·복통·과민성 대장 조절"}
+      {
+        "symptom_code": "constipation",
+        "relevance": 3,
+        "efficacy_detail": "대장 모혈로 변비 해소의 대표 수지혈"
+      },
+      {
+        "symptom_code": "diarrhea_ibs",
+        "relevance": 3,
+        "efficacy_detail": "설사·복통·과민성 대장 조절"
+      }
     ]
   },
   {
     "code": "KHT-E38",
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
-    "region_code": "finger_index",
+    "region_code": "finger_thumb",
     "name_ko": "E38 (족삼리 상응점)",
     "name_hanja": "足三里相應點",
     "name_en": "KHT E38",
-    "aliases": ["수지 족삼리"],
+    "aliases": [
+      "수지 족삼리"
+    ],
     "is_key_point": true,
-    "anatomical_location": "검지(제2지) 손바닥 쪽 첫째~둘째 관절 부근 외측",
+    "anatomical_location": "엄지(제1지) 손바닥 쪽 첫째 마디 하단 외측 (족삼리 상응)",
     "location_method": "검지 첫째 마디 상단, 중지 반대쪽(요측) 측면",
     "proportional_measure": "위기맥 합혈 상응 (검지 하단 관절)",
     "stimulation_method": "압봉 또는 1~2분간 지그시 지압",
     "cautions": "무리한 강자극 지양",
     "summary": "위장 기능 강화, 소화불량, 무릎 통증 및 피로회복 핵심 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.34, "y": 0.36, "side": "bilateral", "precision": "approximate", "anchor_landmark": "검지 첫째마디 상단"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.235,
+        "y": 0.56,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "검지 첫째마디 상단"
+      }
+    ],
     "effects": [
-      {"symptom_code": "indigestion", "relevance": 3, "efficacy_detail": "위기맥 핵심 혈로 소화 촉진 및 위장 강화"},
-      {"symptom_code": "fatigue_vitality", "relevance": 3, "efficacy_detail": "전신 피로 회복과 면역력 보강"},
-      {"symptom_code": "knee_leg_pain", "relevance": 2, "efficacy_detail": "무릎·다리 뻐근함 완화"}
+      {
+        "symptom_code": "indigestion",
+        "relevance": 3,
+        "efficacy_detail": "위기맥 핵심 혈로 소화 촉진 및 위장 강화"
+      },
+      {
+        "symptom_code": "fatigue_vitality",
+        "relevance": 3,
+        "efficacy_detail": "전신 피로 회복과 면역력 보강"
+      },
+      {
+        "symptom_code": "knee_leg_pain",
+        "relevance": 2,
+        "efficacy_detail": "무릎·다리 뻐근함 완화"
+      }
     ]
   },
   {
     "code": "KHT-E42",
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
-    "region_code": "finger_index",
+    "region_code": "finger_thumb",
     "name_ko": "E42 (충양·위원혈 상응)",
     "name_hanja": "衝陽相應點",
     "name_en": "KHT E42",
-    "aliases": ["수지 충양"],
+    "aliases": [
+      "수지 충양"
+    ],
     "is_key_point": false,
-    "anatomical_location": "검지 손바닥 쪽 둘째 마디 측면",
+    "anatomical_location": "엄지(제1지) 손바닥 쪽 둘째 마디 외측 (충양 상응)",
     "location_method": "검지 중간 관절과 끝관절 사이",
     "proportional_measure": "검지 중위지절 측면",
     "stimulation_method": "압봉 또는 점압",
     "cautions": "피부 자극 주의",
     "summary": "소화불량, 식욕부진, 발목 통증 보조 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.32, "y": 0.24, "side": "bilateral", "precision": "approximate", "anchor_landmark": "검지 둘째마디 측면"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.175,
+        "y": 0.48,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "검지 둘째마디 측면"
+      }
+    ],
     "effects": [
-      {"symptom_code": "indigestion", "relevance": 2, "efficacy_detail": "위 기능 활성화 및 식욕 개선"}
+      {
+        "symptom_code": "indigestion",
+        "relevance": 2,
+        "efficacy_detail": "위 기능 활성화 및 식욕 개선"
+      }
     ]
   },
   {
     "code": "KHT-E45",
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
-    "region_code": "finger_index",
+    "region_code": "finger_thumb",
     "name_ko": "E45 (여태·위정혈 상응)",
     "name_hanja": "厲兌相應點",
     "name_en": "KHT E45",
-    "aliases": ["수지 여태"],
+    "aliases": [
+      "수지 여태"
+    ],
     "is_key_point": true,
-    "anatomical_location": "검지(제2지) 끝마디 손톱 옆 선단부",
+    "anatomical_location": "엄지(제1지) 끝마디 바깥쪽 선단부 (여태·위정혈 상응)",
     "location_method": "검지 손톱 모서리 외측 끝부분",
     "proportional_measure": "위기맥 정혈 (검지 선단)",
     "stimulation_method": "지압봉으로 30초간 지압 또는 압봉",
     "cautions": "비침습 지압 권장",
     "summary": "급체, 위경련, 메스꺼움 응급 완화 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.31, "y": 0.14, "side": "bilateral", "precision": "exact", "anchor_landmark": "검지 끝 선단"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.145,
+        "y": 0.43,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "검지 끝 선단"
+      }
+    ],
     "effects": [
-      {"symptom_code": "indigestion", "relevance": 3, "efficacy_detail": "갑작스러운 급체와 소화 정체 시 즉각 활용"},
-      {"symptom_code": "nausea_motion", "relevance": 2, "efficacy_detail": "체기로 인한 메스꺼움 완화"}
+      {
+        "symptom_code": "indigestion",
+        "relevance": 3,
+        "efficacy_detail": "갑작스러운 급체와 소화 정체 시 즉각 활용"
+      },
+      {
+        "symptom_code": "nausea_motion",
+        "relevance": 2,
+        "efficacy_detail": "체기로 인한 메스꺼움 완화"
+      }
     ]
   },
-
   {
     "code": "KHT-F4",
     "tradition_code": "kht",
     "meridian_code": "KHT-F",
-    "region_code": "finger_index",
+    "region_code": "finger_pinky",
     "name_ko": "F4 (공손 상응점)",
     "name_hanja": "公孫相應點",
     "name_en": "KHT F4",
-    "aliases": ["수지 공손"],
+    "aliases": [
+      "수지 공손"
+    ],
     "is_key_point": true,
-    "anatomical_location": "검지(제2지) 손바닥 쪽 중지 방향 측면, 둘째 마디 부근",
+    "anatomical_location": "소지(제5지) 손바닥 쪽 약지 방향 둘째 마디 측면 (공손 상응)",
     "location_method": "검지 안쪽(중지 방향) 둘째 마디 측면",
     "proportional_measure": "비기맥 낙혈 상응",
     "stimulation_method": "압봉 또는 지압",
     "cautions": "임산부 강한 자극 피함",
     "summary": "위통, 소화불량, 생리통 및 복부 팽만 완화 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.35, "y": 0.25, "side": "bilateral", "precision": "approximate", "anchor_landmark": "검지 둘째마디 중지측"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.79,
+        "y": 0.3,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "검지 둘째마디 중지측"
+      }
+    ],
     "effects": [
-      {"symptom_code": "gastritis_heartburn", "relevance": 2, "efficacy_detail": "위통 및 명치 불편감 완화"},
-      {"symptom_code": "indigestion", "relevance": 2, "efficacy_detail": "비위 기능 조화 및 소화 개선"}
+      {
+        "symptom_code": "gastritis_heartburn",
+        "relevance": 2,
+        "efficacy_detail": "위통 및 명치 불편감 완화"
+      },
+      {
+        "symptom_code": "indigestion",
+        "relevance": 2,
+        "efficacy_detail": "비위 기능 조화 및 소화 개선"
+      }
     ]
   },
   {
     "code": "KHT-F6",
     "tradition_code": "kht",
     "meridian_code": "KHT-F",
-    "region_code": "finger_index",
+    "region_code": "finger_pinky",
     "name_ko": "F6 (삼음교 상응점)",
     "name_hanja": "三陰交相應點",
     "name_en": "KHT F6",
-    "aliases": ["수지 삼음교"],
+    "aliases": [
+      "수지 삼음교"
+    ],
     "is_key_point": true,
-    "anatomical_location": "검지(제2지) 손바닥 쪽 중지 방향 측면, 첫째 마디 중앙",
+    "anatomical_location": "소지(제5지) 손바닥 쪽 약지 방향 첫째 마디 중앙 (삼음교 상응)",
     "location_method": "검지 내측(중지 방향) 첫째 마디 중간",
     "proportional_measure": "비기맥 핵심 요혈",
     "stimulation_method": "압봉 부착 또는 부드러운 지압",
     "cautions": "임산부는 자극 피함",
     "summary": "생리통, 부인과 질환, 불면증 및 하체 부종 완화 핵심 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.36, "y": 0.34, "side": "bilateral", "precision": "approximate", "anchor_landmark": "검지 첫째마디 중지측"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.775,
+        "y": 0.38,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "검지 첫째마디 중지측"
+      }
+    ],
     "effects": [
-      {"symptom_code": "menstrual_pain", "relevance": 3, "efficacy_detail": "여성 생리통·생리불순 완화의 대표 수지혈"},
-      {"symptom_code": "edema_urinary", "relevance": 2, "efficacy_detail": "하체 붓기 및 수분 순환 개선"},
-      {"symptom_code": "insomnia", "relevance": 2, "efficacy_detail": "혈액순환 안정 및 숙면 보조"}
+      {
+        "symptom_code": "menstrual_pain",
+        "relevance": 3,
+        "efficacy_detail": "여성 생리통·생리불순 완화의 대표 수지혈"
+      },
+      {
+        "symptom_code": "edema_urinary",
+        "relevance": 2,
+        "efficacy_detail": "하체 붓기 및 수분 순환 개선"
+      },
+      {
+        "symptom_code": "insomnia",
+        "relevance": 2,
+        "efficacy_detail": "혈액순환 안정 및 숙면 보조"
+      }
     ]
   },
   {
@@ -921,7 +1738,10 @@
     "name_ko": "F19 (장문·비모혈 상응)",
     "name_hanja": "章門相應點",
     "name_en": "KHT F19",
-    "aliases": ["수지 장문", "비모혈"],
+    "aliases": [
+      "수지 장문",
+      "비모혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "손바닥 A12에서 검지(외측) 쪽으로 떨어진 비장·췌장 상응점",
     "location_method": "A12 수평선상에서 제2·3중수골 사이 부근",
@@ -929,123 +1749,237 @@
     "stimulation_method": "압봉 부착 또는 서암뜸",
     "cautions": "무리한 강자극 지양",
     "summary": "소화불량, 식욕부진, 만성피로 및 혈당 대사 보조 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.41, "y": 0.62, "side": "bilateral", "precision": "approximate", "anchor_landmark": "A12 좌측 비장 상응부"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.41,
+        "y": 0.62,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "A12 좌측 비장 상응부"
+      }
+    ],
     "effects": [
-      {"symptom_code": "indigestion", "relevance": 3, "efficacy_detail": "비·췌장 모혈로 만성 소화불량 개선"},
-      {"symptom_code": "fatigue_vitality", "relevance": 2, "efficacy_detail": "영양 대사 및 기력 회복 보조"}
+      {
+        "symptom_code": "indigestion",
+        "relevance": 3,
+        "efficacy_detail": "비·췌장 모혈로 만성 소화불량 개선"
+      },
+      {
+        "symptom_code": "fatigue_vitality",
+        "relevance": 2,
+        "efficacy_detail": "영양 대사 및 기력 회복 보조"
+      }
     ]
   },
-
   {
     "code": "KHT-G7",
     "tradition_code": "kht",
     "meridian_code": "KHT-G",
-    "region_code": "finger_pinky",
+    "region_code": "finger_index",
     "name_ko": "G7 (소해 상응점)",
     "name_hanja": "少海相應點",
     "name_en": "KHT G7",
-    "aliases": ["수지 소해"],
+    "aliases": [
+      "수지 소해"
+    ],
     "is_key_point": false,
-    "anatomical_location": "소지(제5지) 손바닥 쪽 약지 방향 측면, 첫째 마디 부근",
+    "anatomical_location": "검지(제2지) 손바닥 쪽 중지 방향 측면, 첫째 마디 상단 (팔 상응)",
     "location_method": "새끼손가락 안쪽(약지 방향) 첫째 마디 중앙",
     "proportional_measure": "심기맥 합혈 상응",
     "stimulation_method": "압봉 또는 부드러운 지압",
     "cautions": "과압박 지양",
     "summary": "가슴 두근거림, 팔 저림 및 심신 불안 완화 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.78, "y": 0.38, "side": "bilateral", "precision": "approximate", "anchor_landmark": "소지 첫째마디 약지측"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.355,
+        "y": 0.37,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "소지 첫째마디 약지측"
+      }
+    ],
     "effects": [
-      {"symptom_code": "palpitation_chest", "relevance": 2, "efficacy_detail": "심계항진 및 긴장 완화"},
-      {"symptom_code": "stress_anxiety", "relevance": 2, "efficacy_detail": "불안감 진정"}
+      {
+        "symptom_code": "palpitation_chest",
+        "relevance": 2,
+        "efficacy_detail": "심계항진 및 긴장 완화"
+      },
+      {
+        "symptom_code": "stress_anxiety",
+        "relevance": 2,
+        "efficacy_detail": "불안감 진정"
+      }
     ]
   },
   {
     "code": "KHT-G11",
     "tradition_code": "kht",
     "meridian_code": "KHT-G",
-    "region_code": "finger_pinky",
+    "region_code": "finger_index",
     "name_ko": "G11 (신문·심원혈 상응)",
     "name_hanja": "神門相應點",
     "name_en": "KHT G11",
-    "aliases": ["수지 신문"],
+    "aliases": [
+      "수지 신문"
+    ],
     "is_key_point": true,
-    "anatomical_location": "소지(제5지) 손바닥 쪽 약지 방향 측면, 둘째 마디 관절 부근",
+    "anatomical_location": "검지(제2지) 손바닥 쪽 중지 방향 측면, 둘째 마디 관절 부근 (심원혈 상응)",
     "location_method": "새끼손가락 중간 관절 약지 쪽 측면",
     "proportional_measure": "심기맥 원혈 상응",
     "stimulation_method": "압봉 부착 또는 잠들기 전 1분간 부드럽게 지압",
     "cautions": "과도한 강자극 피함",
     "summary": "불면증, 스트레스, 불안, 가슴 두근거림 완화 핵심 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.79, "y": 0.30, "side": "bilateral", "precision": "approximate", "anchor_landmark": "소지 중간관절 약지측"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.345,
+        "y": 0.28,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "소지 중간관절 약지측"
+      }
+    ],
     "effects": [
-      {"symptom_code": "insomnia", "relevance": 3, "efficacy_detail": "심신 안정으로 불면증 개선 핵심 수지혈"},
-      {"symptom_code": "stress_anxiety", "relevance": 3, "efficacy_detail": "긴장·불안 및 스트레스 완화"},
-      {"symptom_code": "palpitation_chest", "relevance": 2, "efficacy_detail": "가슴 두근거림 진정"}
+      {
+        "symptom_code": "insomnia",
+        "relevance": 3,
+        "efficacy_detail": "심신 안정으로 불면증 개선 핵심 수지혈"
+      },
+      {
+        "symptom_code": "stress_anxiety",
+        "relevance": 3,
+        "efficacy_detail": "긴장·불안 및 스트레스 완화"
+      },
+      {
+        "symptom_code": "palpitation_chest",
+        "relevance": 2,
+        "efficacy_detail": "가슴 두근거림 진정"
+      }
     ]
   },
   {
     "code": "KHT-G15",
     "tradition_code": "kht",
     "meridian_code": "KHT-G",
-    "region_code": "finger_pinky",
+    "region_code": "finger_index",
     "name_ko": "G15 (소충·심정혈 상응)",
     "name_hanja": "少衝相應點",
     "name_en": "KHT G15",
-    "aliases": ["수지 소충"],
+    "aliases": [
+      "수지 소충"
+    ],
     "is_key_point": true,
-    "anatomical_location": "소지(제5지) 끝마디 약지 쪽 손톱 모서리",
+    "anatomical_location": "검지(제2지) 끝마디 중지 방향 손톱 모서리 (심정혈 상응)",
     "location_method": "새끼손가락 끝 약지 방향 모서리",
     "proportional_measure": "심기맥 정혈 (소지 선단)",
     "stimulation_method": "손끝 지압 또는 압봉",
     "cautions": "비침습 지압 권장",
     "summary": "가슴 답답함, 갑작스러운 긴장, 수족냉증 완화 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.81, "y": 0.22, "side": "bilateral", "precision": "exact", "anchor_landmark": "소지 끝 약지측"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.335,
+        "y": 0.14,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "소지 끝 약지측"
+      }
+    ],
     "effects": [
-      {"symptom_code": "palpitation_chest", "relevance": 3, "efficacy_detail": "심장 순환 활성화 및 가슴 답답함 완화"},
-      {"symptom_code": "cold_extremities", "relevance": 2, "efficacy_detail": "말초 혈류 개선"}
+      {
+        "symptom_code": "palpitation_chest",
+        "relevance": 3,
+        "efficacy_detail": "심장 순환 활성화 및 가슴 답답함 완화"
+      },
+      {
+        "symptom_code": "cold_extremities",
+        "relevance": 2,
+        "efficacy_detail": "말초 혈류 개선"
+      }
     ]
   },
-
   {
     "code": "KHT-H2",
     "tradition_code": "kht",
     "meridian_code": "KHT-H",
-    "region_code": "finger_pinky",
+    "region_code": "finger_index",
     "name_ko": "H2 (전곡·후계 상응점)",
     "name_hanja": "後谿相應點",
     "name_en": "KHT H2",
-    "aliases": ["수지 후계"],
+    "aliases": [
+      "수지 후계"
+    ],
     "is_key_point": true,
-    "anatomical_location": "손등 쪽 소지(제5지) 둘째 마디 측면",
+    "anatomical_location": "손등 쪽 검지(제2지) 둘째 마디 측면 (후계 상응)",
     "location_method": "새끼손가락 손등 둘째 마디 관절 부근",
     "proportional_measure": "소장기맥 핵심 요혈",
     "stimulation_method": "압봉 또는 지압봉 자극",
     "cautions": "과압박 지양",
     "summary": "뒷목 뻣뻣함, 어깨결림, 요통 및 생리통 완화 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.19, "y": 0.28, "side": "bilateral", "precision": "approximate", "anchor_landmark": "소지 등쪽 둘째마디"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.66,
+        "y": 0.25,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "소지 등쪽 둘째마디"
+      }
+    ],
     "effects": [
-      {"symptom_code": "neck_shoulder_pain", "relevance": 3, "efficacy_detail": "뒷목과 견갑골 주변 통증 완화"},
-      {"symptom_code": "low_back_pain", "relevance": 2, "efficacy_detail": "허리 삐끗함 및 척추 긴장 완화"}
+      {
+        "symptom_code": "neck_shoulder_pain",
+        "relevance": 3,
+        "efficacy_detail": "뒷목과 견갑골 주변 통증 완화"
+      },
+      {
+        "symptom_code": "low_back_pain",
+        "relevance": 2,
+        "efficacy_detail": "허리 삐끗함 및 척추 긴장 완화"
+      }
     ]
   },
   {
     "code": "KHT-H3",
     "tradition_code": "kht",
     "meridian_code": "KHT-H",
-    "region_code": "finger_pinky",
+    "region_code": "finger_index",
     "name_ko": "H3 (완골·소장원혈 상응)",
     "name_hanja": "腕骨相應點",
     "name_en": "KHT H3",
-    "aliases": ["수지 완골"],
+    "aliases": [
+      "수지 완골"
+    ],
     "is_key_point": false,
-    "anatomical_location": "손등 쪽 소지 첫째~둘째 관절 부근",
+    "anatomical_location": "손등 쪽 검지(제2지) 첫째~둘째 관절 부근 (완골 상응)",
     "location_method": "소지 등쪽 첫째 마디 상단",
     "proportional_measure": "소장기맥 원혈 상응",
     "stimulation_method": "압봉 또는 지압",
     "cautions": "피부 자극 주의",
     "summary": "어깨·팔 통증, 손목 저림 및 이명 보조 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.20, "y": 0.35, "side": "bilateral", "precision": "approximate", "anchor_landmark": "소지 등쪽 첫째마디 상단"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.655,
+        "y": 0.34,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "소지 등쪽 첫째마디 상단"
+      }
+    ],
     "effects": [
-      {"symptom_code": "arm_wrist_pain", "relevance": 2, "efficacy_detail": "손목 및 팔 외측 통증 완화"},
-      {"symptom_code": "tinnitus_ear", "relevance": 2, "efficacy_detail": "이명 보조 완화"}
+      {
+        "symptom_code": "arm_wrist_pain",
+        "relevance": 2,
+        "efficacy_detail": "손목 및 팔 외측 통증 완화"
+      },
+      {
+        "symptom_code": "tinnitus_ear",
+        "relevance": 2,
+        "efficacy_detail": "이명 보조 완화"
+      }
     ]
   },
   {
@@ -1056,20 +1990,34 @@
     "name_ko": "H7 (소해·견갑 상응점)",
     "name_hanja": "肩胛相應點",
     "name_en": "KHT H7",
-    "aliases": ["수지 견갑점"],
+    "aliases": [
+      "수지 견갑점"
+    ],
     "is_key_point": false,
-    "anatomical_location": "손등 소지 뿌리 관절(제5MCP) 바로 아래",
+    "anatomical_location": "손등 검지 뿌리 관절(제2MCP) 바로 아래 (견갑 상응)",
     "location_method": "새끼손가락 등쪽 뿌리 관절 하단",
     "proportional_measure": "소장기맥 합혈 상응",
     "stimulation_method": "압봉 부착 또는 지압",
     "cautions": "과도한 압박 지양",
     "summary": "견갑골 통증, 오십견, 등 상부 결림 완화 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.23, "y": 0.48, "side": "bilateral", "precision": "approximate", "anchor_landmark": "소지 뿌리 관절 아래"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.63,
+        "y": 0.48,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "소지 뿌리 관절 아래"
+      }
+    ],
     "effects": [
-      {"symptom_code": "neck_shoulder_pain", "relevance": 3, "efficacy_detail": "날개뼈(견갑골) 결림 및 어깨 통증 완화"}
+      {
+        "symptom_code": "neck_shoulder_pain",
+        "relevance": 3,
+        "efficacy_detail": "날개뼈(견갑골) 결림 및 어깨 통증 완화"
+      }
     ]
   },
-
   {
     "code": "KHT-I2",
     "tradition_code": "kht",
@@ -1078,7 +2026,9 @@
     "name_ko": "I2 (천주·후두측 상응점)",
     "name_hanja": "天柱相應點",
     "name_en": "KHT I2",
-    "aliases": ["수지 천주"],
+    "aliases": [
+      "수지 천주"
+    ],
     "is_key_point": true,
     "anatomical_location": "중지 손등 끝마디 B24 양옆 외측",
     "location_method": "중지 등쪽 끝관절(B24)에서 좌우로 약 3mm 떨어진 지점",
@@ -1086,11 +2036,32 @@
     "stimulation_method": "압봉 부착 또는 지압봉 점압",
     "cautions": "피부 손상 주의",
     "summary": "후두부 두통, 눈의 피로, 뒷목 뻣뻣함 완화 핵심 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.46, "y": 0.21, "side": "bilateral", "precision": "exact", "anchor_landmark": "중지 등쪽 B24 양옆"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.46,
+        "y": 0.21,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "중지 등쪽 B24 양옆"
+      }
+    ],
     "effects": [
-      {"symptom_code": "headache", "relevance": 3, "efficacy_detail": "후두부 두통 및 뒷골 당김 완화"},
-      {"symptom_code": "eye_fatigue", "relevance": 2, "efficacy_detail": "눈 피로와 시야 침침함 개선"},
-      {"symptom_code": "neck_shoulder_pain", "relevance": 2, "efficacy_detail": "뒷목 근육 이완"}
+      {
+        "symptom_code": "headache",
+        "relevance": 3,
+        "efficacy_detail": "후두부 두통 및 뒷골 당김 완화"
+      },
+      {
+        "symptom_code": "eye_fatigue",
+        "relevance": 2,
+        "efficacy_detail": "눈 피로와 시야 침침함 개선"
+      },
+      {
+        "symptom_code": "neck_shoulder_pain",
+        "relevance": 2,
+        "efficacy_detail": "뒷목 근육 이완"
+      }
     ]
   },
   {
@@ -1101,7 +2072,9 @@
     "name_ko": "I14 (심수 상응점)",
     "name_hanja": "心兪相應點",
     "name_en": "KHT I14",
-    "aliases": ["수지 심수"],
+    "aliases": [
+      "수지 심수"
+    ],
     "is_key_point": false,
     "anatomical_location": "손등 B14 양옆 외측(제3중수골 양옆)",
     "location_method": "손등 정중선 상부 양옆 흉추 배수혈 위치",
@@ -1109,10 +2082,27 @@
     "stimulation_method": "압봉 또는 부드러운 지압",
     "cautions": "과압박 지양",
     "summary": "가슴 두근거림, 불면증, 등 상부 결림 완화 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.44, "y": 0.55, "side": "bilateral", "precision": "approximate", "anchor_landmark": "손등 B14 양옆"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.44,
+        "y": 0.55,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "손등 B14 양옆"
+      }
+    ],
     "effects": [
-      {"symptom_code": "insomnia", "relevance": 2, "efficacy_detail": "심신 안정 및 수면 질 보조"},
-      {"symptom_code": "palpitation_chest", "relevance": 2, "efficacy_detail": "가슴 답답함과 등 통증 동반 시 활용"}
+      {
+        "symptom_code": "insomnia",
+        "relevance": 2,
+        "efficacy_detail": "심신 안정 및 수면 질 보조"
+      },
+      {
+        "symptom_code": "palpitation_chest",
+        "relevance": 2,
+        "efficacy_detail": "가슴 답답함과 등 통증 동반 시 활용"
+      }
     ]
   },
   {
@@ -1123,7 +2113,10 @@
     "name_ko": "I19 (신수 상응점)",
     "name_hanja": "腎兪相應點",
     "name_en": "KHT I19",
-    "aliases": ["수지 신수", "허리 양옆 요혈"],
+    "aliases": [
+      "수지 신수",
+      "허리 양옆 요혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "손등 요추 상응점(B7)의 양옆 외측",
     "location_method": "B7에서 좌우로 약 5~7mm 떨어진 허리 배수혈 자리",
@@ -1131,11 +2124,32 @@
     "stimulation_method": "압봉 부착 또는 지압봉으로 1~2분 지압",
     "cautions": "급성 요추 손상 시 안정 병행",
     "summary": "만성 요통, 허리 뻐근함, 부종 및 신장 피로 회복 핵심 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.44, "y": 0.71, "side": "bilateral", "precision": "exact", "anchor_landmark": "손등 B7 양옆"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.44,
+        "y": 0.71,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "손등 B7 양옆"
+      }
+    ],
     "effects": [
-      {"symptom_code": "low_back_pain", "relevance": 3, "efficacy_detail": "허리 양옆 근육 긴장과 만성 요통 완화의 대표 혈"},
-      {"symptom_code": "edema_urinary", "relevance": 2, "efficacy_detail": "신장 기능 보조 및 부종 완화"},
-      {"symptom_code": "fatigue_vitality", "relevance": 2, "efficacy_detail": "피로 누적 회복"}
+      {
+        "symptom_code": "low_back_pain",
+        "relevance": 3,
+        "efficacy_detail": "허리 양옆 근육 긴장과 만성 요통 완화의 대표 혈"
+      },
+      {
+        "symptom_code": "edema_urinary",
+        "relevance": 2,
+        "efficacy_detail": "신장 기능 보조 및 부종 완화"
+      },
+      {
+        "symptom_code": "fatigue_vitality",
+        "relevance": 2,
+        "efficacy_detail": "피로 누적 회복"
+      }
     ]
   },
   {
@@ -1146,7 +2160,9 @@
     "name_ko": "I21 (대장수 상응점)",
     "name_hanja": "大腸兪相應點",
     "name_en": "KHT I21",
-    "aliases": ["수지 대장수"],
+    "aliases": [
+      "수지 대장수"
+    ],
     "is_key_point": true,
     "anatomical_location": "손등 I19 바로 아래(손목 방향), 제3중수골 하부 양옆",
     "location_method": "I19에서 손목 쪽으로 내려온 요추 하부 양측",
@@ -1154,10 +2170,27 @@
     "stimulation_method": "압봉 부착 또는 지압",
     "cautions": "무리한 강자극 지양",
     "summary": "하부 요통, 좌골신경통, 변비 동반 허리 통증 완화 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.45, "y": 0.76, "side": "bilateral", "precision": "exact", "anchor_landmark": "손등 I19 바로 아래"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.45,
+        "y": 0.76,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "손등 I19 바로 아래"
+      }
+    ],
     "effects": [
-      {"symptom_code": "low_back_pain", "relevance": 3, "efficacy_detail": "허리 하부 통증과 좌골신경통 완화"},
-      {"symptom_code": "constipation", "relevance": 2, "efficacy_detail": "대장 기능 저하 동반 변비 보조"}
+      {
+        "symptom_code": "low_back_pain",
+        "relevance": 3,
+        "efficacy_detail": "허리 하부 통증과 좌골신경통 완화"
+      },
+      {
+        "symptom_code": "constipation",
+        "relevance": 2,
+        "efficacy_detail": "대장 기능 저하 동반 변비 보조"
+      }
     ]
   },
   {
@@ -1168,7 +2201,9 @@
     "name_ko": "I38 (곤륜·아킬레스 상응점)",
     "name_hanja": "崑崙相應點",
     "name_en": "KHT I38",
-    "aliases": ["수지 곤륜"],
+    "aliases": [
+      "수지 곤륜"
+    ],
     "is_key_point": true,
     "anatomical_location": "손등 쪽 소지(제5지) 끝관절 외측(방광기맥 하단)",
     "location_method": "새끼손가락 등쪽 끝마디 관절 부근",
@@ -1176,13 +2211,29 @@
     "stimulation_method": "압봉 또는 지압봉 자극",
     "cautions": "임산부는 강한 곤륜 상응 자극 주의",
     "summary": "요통, 뒷목 결림, 좌골신경통 및 발목 통증 완화 핵심 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.21, "y": 0.27, "side": "bilateral", "precision": "approximate", "anchor_landmark": "소지 등쪽 끝관절 부근"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.21,
+        "y": 0.27,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "소지 등쪽 끝관절 부근"
+      }
+    ],
     "effects": [
-      {"symptom_code": "low_back_pain", "relevance": 3, "efficacy_detail": "방광기맥 원위부 요혈로 요통·좌골통 완화"},
-      {"symptom_code": "knee_leg_pain", "relevance": 2, "efficacy_detail": "종아리 당김 및 발목 통증 완화"}
+      {
+        "symptom_code": "low_back_pain",
+        "relevance": 3,
+        "efficacy_detail": "방광기맥 원위부 요혈로 요통·좌골통 완화"
+      },
+      {
+        "symptom_code": "knee_leg_pain",
+        "relevance": 2,
+        "efficacy_detail": "종아리 당김 및 발목 통증 완화"
+      }
     ]
   },
-
   {
     "code": "KHT-J1",
     "tradition_code": "kht",
@@ -1191,7 +2242,9 @@
     "name_ko": "J1 (용천·신정혈 상응)",
     "name_hanja": "湧泉相應點",
     "name_en": "KHT J1",
-    "aliases": ["수지 용천"],
+    "aliases": [
+      "수지 용천"
+    ],
     "is_key_point": true,
     "anatomical_location": "소지(제5지) 끝마디 외측(바깥쪽) 손톱 모서리",
     "location_method": "새끼손가락 손바닥 쪽 끝단 바깥 모서리",
@@ -1199,10 +2252,27 @@
     "stimulation_method": "손끝 지압 또는 압봉",
     "cautions": "피부 손상 주의",
     "summary": "피로회복, 두통, 부종 및 원기 각성 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.84, "y": 0.22, "side": "bilateral", "precision": "exact", "anchor_landmark": "소지 끝 외측 모서리"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.84,
+        "y": 0.22,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "소지 끝 외측 모서리"
+      }
+    ],
     "effects": [
-      {"symptom_code": "fatigue_vitality", "relevance": 3, "efficacy_detail": "원기 회복과 만성 피로 해소"},
-      {"symptom_code": "edema_urinary", "relevance": 2, "efficacy_detail": "신장 순환 및 부종 완화"}
+      {
+        "symptom_code": "fatigue_vitality",
+        "relevance": 3,
+        "efficacy_detail": "원기 회복과 만성 피로 해소"
+      },
+      {
+        "symptom_code": "edema_urinary",
+        "relevance": 2,
+        "efficacy_detail": "신장 순환 및 부종 완화"
+      }
     ]
   },
   {
@@ -1213,7 +2283,9 @@
     "name_ko": "J2 (연곡 상응점)",
     "name_hanja": "然谷相應點",
     "name_en": "KHT J2",
-    "aliases": ["수지 연곡"],
+    "aliases": [
+      "수지 연곡"
+    ],
     "is_key_point": false,
     "anatomical_location": "소지 끝마디와 둘째 마디 관절 사이 외측",
     "location_method": "J1 아래 소지 외측 끝관절 부근",
@@ -1221,9 +2293,22 @@
     "stimulation_method": "압봉 또는 부드러운 점압",
     "cautions": "과압박 지양",
     "summary": "목 건조, 구강 열감, 생리불순 보조 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.83, "y": 0.26, "side": "bilateral", "precision": "approximate", "anchor_landmark": "소지 외측 끝관절"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.83,
+        "y": 0.26,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "소지 외측 끝관절"
+      }
+    ],
     "effects": [
-      {"symptom_code": "edema_urinary", "relevance": 2, "efficacy_detail": "신장 열감 및 배뇨 불편 완화"}
+      {
+        "symptom_code": "edema_urinary",
+        "relevance": 2,
+        "efficacy_detail": "신장 열감 및 배뇨 불편 완화"
+      }
     ]
   },
   {
@@ -1234,7 +2319,9 @@
     "name_ko": "J3 (태계·신원혈 상응)",
     "name_hanja": "太谿相應點",
     "name_en": "KHT J3",
-    "aliases": ["수지 태계"],
+    "aliases": [
+      "수지 태계"
+    ],
     "is_key_point": true,
     "anatomical_location": "소지(제5지) 손바닥 쪽 외측, 둘째 마디 중간 관절 부근",
     "location_method": "새끼손가락 중간 관절 바깥쪽 측면",
@@ -1242,11 +2329,32 @@
     "stimulation_method": "압봉 부착 또는 1분간 지압",
     "cautions": "과도한 압박 피함",
     "summary": "만성피로, 요통, 이명, 부종 및 수족냉증 완화 핵심 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.82, "y": 0.31, "side": "bilateral", "precision": "approximate", "anchor_landmark": "소지 중간관절 외측"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.82,
+        "y": 0.31,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "소지 중간관절 외측"
+      }
+    ],
     "effects": [
-      {"symptom_code": "fatigue_vitality", "relevance": 3, "efficacy_detail": "신장 원기 보강 및 만성 피로 회복"},
-      {"symptom_code": "low_back_pain", "relevance": 2, "efficacy_detail": "신허성 만성 요통 완화"},
-      {"symptom_code": "tinnitus_ear", "relevance": 2, "efficacy_detail": "피로성 이명 보조 완화"}
+      {
+        "symptom_code": "fatigue_vitality",
+        "relevance": 3,
+        "efficacy_detail": "신장 원기 보강 및 만성 피로 회복"
+      },
+      {
+        "symptom_code": "low_back_pain",
+        "relevance": 2,
+        "efficacy_detail": "신허성 만성 요통 완화"
+      },
+      {
+        "symptom_code": "tinnitus_ear",
+        "relevance": 2,
+        "efficacy_detail": "피로성 이명 보조 완화"
+      }
     ]
   },
   {
@@ -1257,7 +2365,10 @@
     "name_ko": "J23 (경문·신모혈 상응)",
     "name_hanja": "京門相應點",
     "name_en": "KHT J23",
-    "aliases": ["수지 경문", "신모혈"],
+    "aliases": [
+      "수지 경문",
+      "신모혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "손바닥 하부, A6 양옆에서 바깥쪽(E22 아래)",
     "location_method": "손바닥 A6~A8 하단 양옆 신장 모혈 위치",
@@ -1265,13 +2376,29 @@
     "stimulation_method": "압봉 부착 또는 서암뜸",
     "cautions": "신장 질환 병력 시 전문 진료 병행",
     "summary": "부종, 배뇨 장애, 허리 뻐근함 및 피로 회복 핵심 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.44, "y": 0.74, "side": "bilateral", "precision": "approximate", "anchor_landmark": "A6 외측 하부"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.44,
+        "y": 0.74,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "A6 외측 하부"
+      }
+    ],
     "effects": [
-      {"symptom_code": "edema_urinary", "relevance": 3, "efficacy_detail": "신장 모혈로 부종과 배뇨 기능 관리"},
-      {"symptom_code": "low_back_pain", "relevance": 2, "efficacy_detail": "신장 피로 동반 허리 통증 완화"}
+      {
+        "symptom_code": "edema_urinary",
+        "relevance": 3,
+        "efficacy_detail": "신장 모혈로 부종과 배뇨 기능 관리"
+      },
+      {
+        "symptom_code": "low_back_pain",
+        "relevance": 2,
+        "efficacy_detail": "신장 피로 동반 허리 통증 완화"
+      }
     ]
   },
-
   {
     "code": "KHT-K9",
     "tradition_code": "kht",
@@ -1280,7 +2407,9 @@
     "name_ko": "K9 (내관 상응점)",
     "name_hanja": "內關相應點",
     "name_en": "KHT K9",
-    "aliases": ["수지 내관"],
+    "aliases": [
+      "수지 내관"
+    ],
     "is_key_point": true,
     "anatomical_location": "약지(제4지) 손바닥 쪽 정중앙선, 둘째 마디 중간 관절 부근",
     "location_method": "약지 안쪽 가운데 관절 주름 정중앙 바로 아래",
@@ -1288,12 +2417,37 @@
     "stimulation_method": "압봉 부착 또는 엄지로 1~2분간 지그시 지압",
     "cautions": "과도한 강자극 지양",
     "summary": "멀미, 메스꺼움, 스트레스, 가슴 답답함, 불면증 핵심 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.67, "y": 0.30, "side": "bilateral", "precision": "exact", "anchor_landmark": "약지 전면 중간관절 정중앙"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.67,
+        "y": 0.3,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "약지 전면 중간관절 정중앙"
+      }
+    ],
     "effects": [
-      {"symptom_code": "nausea_motion", "relevance": 3, "efficacy_detail": "멀미·메스꺼움·입덧 완화의 최핵심 수지혈"},
-      {"symptom_code": "stress_anxiety", "relevance": 3, "efficacy_detail": "자율신경 안정 및 스트레스 완화"},
-      {"symptom_code": "palpitation_chest", "relevance": 3, "efficacy_detail": "가슴 두근거림과 답답함 완화"},
-      {"symptom_code": "insomnia", "relevance": 2, "efficacy_detail": "긴장성 불면 완화"}
+      {
+        "symptom_code": "nausea_motion",
+        "relevance": 3,
+        "efficacy_detail": "멀미·메스꺼움·입덧 완화의 최핵심 수지혈"
+      },
+      {
+        "symptom_code": "stress_anxiety",
+        "relevance": 3,
+        "efficacy_detail": "자율신경 안정 및 스트레스 완화"
+      },
+      {
+        "symptom_code": "palpitation_chest",
+        "relevance": 3,
+        "efficacy_detail": "가슴 두근거림과 답답함 완화"
+      },
+      {
+        "symptom_code": "insomnia",
+        "relevance": 2,
+        "efficacy_detail": "긴장성 불면 완화"
+      }
     ]
   },
   {
@@ -1304,7 +2458,9 @@
     "name_ko": "K10 (대릉·심포원혈 상응)",
     "name_hanja": "大陵相應點",
     "name_en": "KHT K10",
-    "aliases": ["수지 대릉"],
+    "aliases": [
+      "수지 대릉"
+    ],
     "is_key_point": false,
     "anatomical_location": "약지 손바닥 쪽 정중앙선, 둘째 마디 중앙",
     "location_method": "K9 바로 위 약지 둘째 마디 정중앙",
@@ -1312,10 +2468,27 @@
     "stimulation_method": "압봉 또는 부드러운 지압",
     "cautions": "무리한 압박 피함",
     "summary": "가슴 답답함, 손목 통증, 불면 및 위장 긴장 완화 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.67, "y": 0.25, "side": "bilateral", "precision": "exact", "anchor_landmark": "약지 전면 둘째마디 중앙"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.67,
+        "y": 0.25,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "약지 전면 둘째마디 중앙"
+      }
+    ],
     "effects": [
-      {"symptom_code": "stress_anxiety", "relevance": 2, "efficacy_detail": "심포 원혈로 화병·스트레스 진정"},
-      {"symptom_code": "arm_wrist_pain", "relevance": 2, "efficacy_detail": "손목 뻐근함 보조 완화"}
+      {
+        "symptom_code": "stress_anxiety",
+        "relevance": 2,
+        "efficacy_detail": "심포 원혈로 화병·스트레스 진정"
+      },
+      {
+        "symptom_code": "arm_wrist_pain",
+        "relevance": 2,
+        "efficacy_detail": "손목 뻐근함 보조 완화"
+      }
     ]
   },
   {
@@ -1326,7 +2499,9 @@
     "name_ko": "K15 (중충·심포정혈 상응)",
     "name_hanja": "中衝相應點",
     "name_en": "KHT K15",
-    "aliases": ["수지 중충"],
+    "aliases": [
+      "수지 중충"
+    ],
     "is_key_point": false,
     "anatomical_location": "약지(제4지) 끝단 정중앙",
     "location_method": "약지 최선단 정중앙",
@@ -1334,13 +2509,29 @@
     "stimulation_method": "손끝 지압봉 자극",
     "cautions": "비침습 지압 권장",
     "summary": "혈압 상승감, 가슴 답답함, 수족냉증 및 응급 피로 회복 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.67, "y": 0.13, "side": "bilateral", "precision": "exact", "anchor_landmark": "약지 최선단 정중앙"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.67,
+        "y": 0.13,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "약지 최선단 정중앙"
+      }
+    ],
     "effects": [
-      {"symptom_code": "cold_extremities", "relevance": 2, "efficacy_detail": "손끝 말초 순환 활성화"},
-      {"symptom_code": "palpitation_chest", "relevance": 2, "efficacy_detail": "흉부 답답함 완화"}
+      {
+        "symptom_code": "cold_extremities",
+        "relevance": 2,
+        "efficacy_detail": "손끝 말초 순환 활성화"
+      },
+      {
+        "symptom_code": "palpitation_chest",
+        "relevance": 2,
+        "efficacy_detail": "흉부 답답함 완화"
+      }
     ]
   },
-
   {
     "code": "KHT-L4",
     "tradition_code": "kht",
@@ -1349,7 +2540,9 @@
     "name_ko": "L4 (외관 상응점)",
     "name_hanja": "外關相應點",
     "name_en": "KHT L4",
-    "aliases": ["수지 외관"],
+    "aliases": [
+      "수지 외관"
+    ],
     "is_key_point": true,
     "anatomical_location": "손등 쪽 약지(제4지) 정중앙선, 둘째 마디 중간 관절 부근",
     "location_method": "약지 등쪽 가운데 관절 중앙(K9의 정확히 반대편)",
@@ -1357,11 +2550,32 @@
     "stimulation_method": "압봉 부착 또는 K9과 함께 앞뒤로 집어 1분 지압",
     "cautions": "관절 과압박 지양",
     "summary": "편두통, 이명, 감기 몸살, 어깨결림 및 손목 통증 완화 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.33, "y": 0.30, "side": "bilateral", "precision": "exact", "anchor_landmark": "약지 등쪽 중간관절 정중앙"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.33,
+        "y": 0.3,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "약지 등쪽 중간관절 정중앙"
+      }
+    ],
     "effects": [
-      {"symptom_code": "migraine", "relevance": 3, "efficacy_detail": "측두부 편두통 완화의 핵심 요혈"},
-      {"symptom_code": "tinnitus_ear", "relevance": 3, "efficacy_detail": "삼초기맥 요혈로 이명·귀 먹먹함 완화"},
-      {"symptom_code": "common_cold", "relevance": 2, "efficacy_detail": "감기 몸살 및 오한 완화"}
+      {
+        "symptom_code": "migraine",
+        "relevance": 3,
+        "efficacy_detail": "측두부 편두통 완화의 핵심 요혈"
+      },
+      {
+        "symptom_code": "tinnitus_ear",
+        "relevance": 3,
+        "efficacy_detail": "삼초기맥 요혈로 이명·귀 먹먹함 완화"
+      },
+      {
+        "symptom_code": "common_cold",
+        "relevance": 2,
+        "efficacy_detail": "감기 몸살 및 오한 완화"
+      }
     ]
   },
   {
@@ -1372,7 +2586,9 @@
     "name_ko": "L12 (견료·어깨 외측 상응점)",
     "name_hanja": "肩髎相應點",
     "name_en": "KHT L12",
-    "aliases": ["수지 견료"],
+    "aliases": [
+      "수지 견료"
+    ],
     "is_key_point": false,
     "anatomical_location": "손등 약지 뿌리 관절 아래(제4중수골 상부 중앙)",
     "location_method": "약지 등쪽 뿌리 관절에서 손등 쪽으로 약간 아래",
@@ -1380,13 +2596,29 @@
     "stimulation_method": "압봉 또는 지압",
     "cautions": "과압박 지양",
     "summary": "어깨 외측 통증, 팔 저림 및 삼초 순환 개선 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.33, "y": 0.50, "side": "bilateral", "precision": "approximate", "anchor_landmark": "손등 제4중수골 상부"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.33,
+        "y": 0.5,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "손등 제4중수골 상부"
+      }
+    ],
     "effects": [
-      {"symptom_code": "neck_shoulder_pain", "relevance": 2, "efficacy_detail": "어깨 바깥쪽 통증 완화"},
-      {"symptom_code": "arm_wrist_pain", "relevance": 2, "efficacy_detail": "상지 외측 저림 보조 완화"}
+      {
+        "symptom_code": "neck_shoulder_pain",
+        "relevance": 2,
+        "efficacy_detail": "어깨 바깥쪽 통증 완화"
+      },
+      {
+        "symptom_code": "arm_wrist_pain",
+        "relevance": 2,
+        "efficacy_detail": "상지 외측 저림 보조 완화"
+      }
     ]
   },
-
   {
     "code": "KHT-M3",
     "tradition_code": "kht",
@@ -1395,7 +2627,10 @@
     "name_ko": "M3 (태양·측두 상응점)",
     "name_hanja": "太陽相應點",
     "name_en": "KHT M3",
-    "aliases": ["수지 측두점", "편두통 요혈"],
+    "aliases": [
+      "수지 측두점",
+      "편두통 요혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "중지 끝마디 양옆 측면(손톱 뿌리 높이 측면)",
     "location_method": "중지 끝마디 옆면(관자놀이 상응 위치)",
@@ -1403,10 +2638,27 @@
     "stimulation_method": "압봉 부착 또는 양옆에서 집어 1분간 지압",
     "cautions": "피부 손상 주의",
     "summary": "편두통, 관자놀이 지끈거림, 눈 피로 완화의 대표 상응점",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.46, "y": 0.12, "side": "bilateral", "precision": "exact", "anchor_landmark": "중지 끝마디 측면"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.46,
+        "y": 0.12,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "중지 끝마디 측면"
+      }
+    ],
     "effects": [
-      {"symptom_code": "migraine", "relevance": 3, "efficacy_detail": "관자놀이 편두통 완화의 최핵심 수지혈"},
-      {"symptom_code": "eye_fatigue", "relevance": 2, "efficacy_detail": "측두부 긴장 동반 안구 피로 완화"}
+      {
+        "symptom_code": "migraine",
+        "relevance": 3,
+        "efficacy_detail": "관자놀이 편두통 완화의 최핵심 수지혈"
+      },
+      {
+        "symptom_code": "eye_fatigue",
+        "relevance": 2,
+        "efficacy_detail": "측두부 긴장 동반 안구 피로 완화"
+      }
     ]
   },
   {
@@ -1417,7 +2669,9 @@
     "name_ko": "M5 (풍지 상응점)",
     "name_hanja": "風池相應點",
     "name_en": "KHT M5",
-    "aliases": ["수지 풍지"],
+    "aliases": [
+      "수지 풍지"
+    ],
     "is_key_point": true,
     "anatomical_location": "중지 손등 쪽 끝관절(B24) 바깥 측면",
     "location_method": "I2 바깥쪽, 중지 끝관절 측면 모서리",
@@ -1425,12 +2679,37 @@
     "stimulation_method": "압봉 부착 또는 지압봉으로 1분 자극",
     "cautions": "과압박 지양",
     "summary": "편두통, 뒷목 결림, 어지럼증, 감기 몸살 완화 핵심 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.45, "y": 0.21, "side": "bilateral", "precision": "exact", "anchor_landmark": "중지 끝관절 외측면"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.45,
+        "y": 0.21,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "중지 끝관절 외측면"
+      }
+    ],
     "effects": [
-      {"symptom_code": "headache", "relevance": 3, "efficacy_detail": "뒷목·측두 두통 완화"},
-      {"symptom_code": "migraine", "relevance": 3, "efficacy_detail": "편두통 완화"},
-      {"symptom_code": "neck_shoulder_pain", "relevance": 3, "efficacy_detail": "목 측면·뒷목 긴장 완화"},
-      {"symptom_code": "dizziness", "relevance": 2, "efficacy_detail": "어지럼증 완화"}
+      {
+        "symptom_code": "headache",
+        "relevance": 3,
+        "efficacy_detail": "뒷목·측두 두통 완화"
+      },
+      {
+        "symptom_code": "migraine",
+        "relevance": 3,
+        "efficacy_detail": "편두통 완화"
+      },
+      {
+        "symptom_code": "neck_shoulder_pain",
+        "relevance": 3,
+        "efficacy_detail": "목 측면·뒷목 긴장 완화"
+      },
+      {
+        "symptom_code": "dizziness",
+        "relevance": 2,
+        "efficacy_detail": "어지럼증 완화"
+      }
     ]
   },
   {
@@ -1441,7 +2720,10 @@
     "name_ko": "M11 (견정·승모근 상응점)",
     "name_hanja": "肩井相應點",
     "name_en": "KHT M11",
-    "aliases": ["수지 견정", "어깨결림 요혈"],
+    "aliases": [
+      "수지 견정",
+      "어깨결림 요혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "손등 중지 뿌리 관절(B19) 양옆 외측",
     "location_method": "중지 너클(B19)에서 검지·약지 쪽으로 약간 옆 지점",
@@ -1449,100 +2731,196 @@
     "stimulation_method": "압봉 부착 또는 지압봉으로 압통점을 1~2분 지압",
     "cautions": "임산부는 강한 견정 상응 자극 피함",
     "summary": "어깨결림, 승모근 뭉침, 거북목 통증 완화의 대표 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.56, "y": 0.43, "side": "bilateral", "precision": "exact", "anchor_landmark": "중지 너클 B19 옆"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.56,
+        "y": 0.43,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "중지 너클 B19 옆"
+      }
+    ],
     "effects": [
-      {"symptom_code": "neck_shoulder_pain", "relevance": 3, "efficacy_detail": "승모근 뭉침과 만성 어깨결림 완화의 대표 수지혈"}
+      {
+        "symptom_code": "neck_shoulder_pain",
+        "relevance": 3,
+        "efficacy_detail": "승모근 뭉침과 만성 어깨결림 완화의 대표 수지혈"
+      }
     ]
   },
   {
     "code": "KHT-M28",
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
-    "region_code": "finger_index",
+    "region_code": "finger_thumb",
     "name_ko": "M28 (양릉천 상응점)",
     "name_hanja": "陽陵泉相應點",
     "name_en": "KHT M28",
-    "aliases": ["수지 양릉천"],
+    "aliases": [
+      "수지 양릉천"
+    ],
     "is_key_point": true,
-    "anatomical_location": "손등 쪽 검지(제2지) 첫째 마디 상단 정중앙선",
+    "anatomical_location": "손등 쪽 엄지(제1지) 뿌리 관절 상단 중앙선 (양릉천 상응)",
     "location_method": "검지 등쪽 첫째~둘째 관절 부근",
     "proportional_measure": "담기맥 합혈 상응",
     "stimulation_method": "압봉 또는 지압",
     "cautions": "과압박 지양",
     "summary": "무릎·다리 외측 통증, 근육 뭉침(담결림), 옆구리 통증 완화 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.66, "y": 0.35, "side": "bilateral", "precision": "approximate", "anchor_landmark": "검지 등쪽 첫째마디 상단"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.775,
+        "y": 0.54,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "검지 등쪽 첫째마디 상단"
+      }
+    ],
     "effects": [
-      {"symptom_code": "knee_leg_pain", "relevance": 3, "efficacy_detail": "근육·힘줄 긴장과 무릎 외측 통증 완화"},
-      {"symptom_code": "low_back_pain", "relevance": 2, "efficacy_detail": "측면 근육성 요통 및 좌골신경통 보조"}
+      {
+        "symptom_code": "knee_leg_pain",
+        "relevance": 3,
+        "efficacy_detail": "근육·힘줄 긴장과 무릎 외측 통증 완화"
+      },
+      {
+        "symptom_code": "low_back_pain",
+        "relevance": 2,
+        "efficacy_detail": "측면 근육성 요통 및 좌골신경통 보조"
+      }
     ]
   },
   {
     "code": "KHT-M31",
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
-    "region_code": "finger_index",
+    "region_code": "finger_thumb",
     "name_ko": "M31 (족임읍 상응점)",
     "name_hanja": "足臨泣相應點",
     "name_en": "KHT M31",
-    "aliases": ["수지 족임읍"],
+    "aliases": [
+      "수지 족임읍"
+    ],
     "is_key_point": true,
-    "anatomical_location": "손등 쪽 검지(제2지) 끝관절 부근",
+    "anatomical_location": "손등 쪽 엄지(제1지) 끝관절 부근 중앙선 (족임읍 상응)",
     "location_method": "검지 등쪽 끝마디 관절 중앙",
     "proportional_measure": "담기맥 수혈 상응",
     "stimulation_method": "압봉 또는 지압봉 자극",
     "cautions": "피부 손상 주의",
     "summary": "편두통, 이명, 눈 피로 및 발목 외측 염좌 보조 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.67, "y": 0.22, "side": "bilateral", "precision": "approximate", "anchor_landmark": "검지 등쪽 끝관절"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.815,
+        "y": 0.47,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "검지 등쪽 끝관절"
+      }
+    ],
     "effects": [
-      {"symptom_code": "migraine", "relevance": 3, "efficacy_detail": "담기맥 편두통 핵심 원위혈"},
-      {"symptom_code": "tinnitus_ear", "relevance": 2, "efficacy_detail": "귀 먹먹함 및 이명 보조"}
+      {
+        "symptom_code": "migraine",
+        "relevance": 3,
+        "efficacy_detail": "담기맥 편두통 핵심 원위혈"
+      },
+      {
+        "symptom_code": "tinnitus_ear",
+        "relevance": 2,
+        "efficacy_detail": "귀 먹먹함 및 이명 보조"
+      }
     ]
   },
   {
     "code": "KHT-M32",
     "tradition_code": "kht",
     "meridian_code": "KHT-M",
-    "region_code": "finger_index",
+    "region_code": "finger_thumb",
     "name_ko": "M32 (족규음·담정혈 상응)",
     "name_hanja": "足竅陰相應點",
     "name_en": "KHT M32",
-    "aliases": ["수지 족규음"],
+    "aliases": [
+      "수지 족규음"
+    ],
     "is_key_point": false,
-    "anatomical_location": "손등 쪽 검지 끝단 손톱 중앙 아래",
+    "anatomical_location": "손등 쪽 엄지(제1지) 끝단 손톱 중앙 아래 (족규음·담정혈 상응)",
     "location_method": "검지 손톱 끝 외측 선단",
     "proportional_measure": "담기맥 정혈 (검지 선단)",
     "stimulation_method": "손끝 지압 또는 압봉",
     "cautions": "비침습 지압 권장",
     "summary": "편두통, 숙면 방해(꿈 많음), 눈 피로 완화 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.68, "y": 0.14, "side": "bilateral", "precision": "exact", "anchor_landmark": "검지 등쪽 선단"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.855,
+        "y": 0.41,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "검지 등쪽 선단"
+      }
+    ],
     "effects": [
-      {"symptom_code": "migraine", "relevance": 2, "efficacy_detail": "급성 편두통 보조 완화"},
-      {"symptom_code": "eye_fatigue", "relevance": 2, "efficacy_detail": "눈 충혈·피로 완화"}
+      {
+        "symptom_code": "migraine",
+        "relevance": 2,
+        "efficacy_detail": "급성 편두통 보조 완화"
+      },
+      {
+        "symptom_code": "eye_fatigue",
+        "relevance": 2,
+        "efficacy_detail": "눈 충혈·피로 완화"
+      }
     ]
   },
-
   {
     "code": "KHT-N5",
     "tradition_code": "kht",
     "meridian_code": "KHT-N",
-    "region_code": "finger_index",
+    "region_code": "finger_thumb",
     "name_ko": "N5 (태충·간원혈 상응)",
     "name_hanja": "太衝相應點",
     "name_en": "KHT N5",
-    "aliases": ["수지 태충"],
+    "aliases": [
+      "수지 태충"
+    ],
     "is_key_point": true,
-    "anatomical_location": "검지(제2지) 손바닥 쪽 엄지 방향 측면, 둘째 마디 부근",
+    "anatomical_location": "엄지(제1지) 손바닥 쪽 내측 관절 부근 (태충·간원혈 상응)",
     "location_method": "검지 바깥쪽(엄지 방향) 둘째 마디 측면",
     "proportional_measure": "간기맥 원혈 상응",
     "stimulation_method": "압봉 부착 또는 1분간 지그시 지압",
     "cautions": "과압박 지양",
     "summary": "스트레스, 두통, 눈의 피로, 간 피로·숙취 및 혈압 관리 핵심 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.30, "y": 0.24, "side": "bilateral", "precision": "approximate", "anchor_landmark": "검지 둘째마디 엄지측"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.215,
+        "y": 0.47,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "검지 둘째마디 엄지측"
+      }
+    ],
     "effects": [
-      {"symptom_code": "stress_anxiety", "relevance": 3, "efficacy_detail": "간기 울결을 풀어 스트레스·화병 완화"},
-      {"symptom_code": "liver_detox", "relevance": 3, "efficacy_detail": "간 피로와 숙취 해소 보조"},
-      {"symptom_code": "eye_fatigue", "relevance": 2, "efficacy_detail": "눈 피로와 충혈 완화"},
-      {"symptom_code": "hypertension_support", "relevance": 2, "efficacy_detail": "긴장성 혈압 상승 안정 보조"}
+      {
+        "symptom_code": "stress_anxiety",
+        "relevance": 3,
+        "efficacy_detail": "간기 울결을 풀어 스트레스·화병 완화"
+      },
+      {
+        "symptom_code": "liver_detox",
+        "relevance": 3,
+        "efficacy_detail": "간 피로와 숙취 해소 보조"
+      },
+      {
+        "symptom_code": "eye_fatigue",
+        "relevance": 2,
+        "efficacy_detail": "눈 피로와 충혈 완화"
+      },
+      {
+        "symptom_code": "hypertension_support",
+        "relevance": 2,
+        "efficacy_detail": "긴장성 혈압 상승 안정 보조"
+      }
     ]
   },
   {
@@ -1553,7 +2931,9 @@
     "name_ko": "N17 (기문·담낭 상응점)",
     "name_hanja": "期門相應點",
     "name_en": "KHT N17",
-    "aliases": ["수지 기문"],
+    "aliases": [
+      "수지 기문"
+    ],
     "is_key_point": false,
     "anatomical_location": "손바닥 A12~A14 사이 약지 방향 외측(간·담 상응부)",
     "location_method": "A12에서 우상방(약지 방향)으로 이동한 지점",
@@ -1561,10 +2941,27 @@
     "stimulation_method": "압봉 또는 부드러운 지압",
     "cautions": "우상복부 급성 통증 시 병원 진료",
     "summary": "옆구리 결림, 소화불량, 간 피로 완화 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.57, "y": 0.60, "side": "bilateral", "precision": "approximate", "anchor_landmark": "A12 우상방 외측"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.57,
+        "y": 0.6,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "A12 우상방 외측"
+      }
+    ],
     "effects": [
-      {"symptom_code": "liver_detox", "relevance": 2, "efficacy_detail": "간·담 순환 보조"},
-      {"symptom_code": "indigestion", "relevance": 2, "efficacy_detail": "스트레스성 소화불량 완화"}
+      {
+        "symptom_code": "liver_detox",
+        "relevance": 2,
+        "efficacy_detail": "간·담 순환 보조"
+      },
+      {
+        "symptom_code": "indigestion",
+        "relevance": 2,
+        "efficacy_detail": "스트레스성 소화불량 완화"
+      }
     ]
   },
   {
@@ -1575,7 +2972,10 @@
     "name_ko": "N18 (간모혈 상응점)",
     "name_hanja": "肝募穴相應點",
     "name_en": "KHT N18",
-    "aliases": ["수지 간모혈", "간장 상응점"],
+    "aliases": [
+      "수지 간모혈",
+      "간장 상응점"
+    ],
     "is_key_point": true,
     "anatomical_location": "손바닥 A14에서 약지 방향 외측(제3·4중수골 사이 상부)",
     "location_method": "손바닥 A12와 A16 사이의 우측(오른손 기준 우상복부 간 위치)",
@@ -1583,14 +2983,34 @@
     "stimulation_method": "압봉 부착 또는 서암뜸 온열 자극",
     "cautions": "과도한 강자극 지양",
     "summary": "간 피로, 만성피로, 숙취, 눈의 피로 및 스트레스 핵심 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.58, "y": 0.57, "side": "bilateral", "precision": "exact", "anchor_landmark": "A14 약지쪽 외측 간 상응부"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.58,
+        "y": 0.57,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "A14 약지쪽 외측 간 상응부"
+      }
+    ],
     "effects": [
-      {"symptom_code": "liver_detox", "relevance": 3, "efficacy_detail": "간 모혈로 간 피로·숙취 회복의 대표 수지혈"},
-      {"symptom_code": "fatigue_vitality", "relevance": 3, "efficacy_detail": "만성 피로와 아침 피곤감 개선"},
-      {"symptom_code": "eye_fatigue", "relevance": 3, "efficacy_detail": "간-눈 연계로 시력 피로·건조감 완화"}
+      {
+        "symptom_code": "liver_detox",
+        "relevance": 3,
+        "efficacy_detail": "간 모혈로 간 피로·숙취 회복의 대표 수지혈"
+      },
+      {
+        "symptom_code": "fatigue_vitality",
+        "relevance": 3,
+        "efficacy_detail": "만성 피로와 아침 피곤감 개선"
+      },
+      {
+        "symptom_code": "eye_fatigue",
+        "relevance": 3,
+        "efficacy_detail": "간-눈 연계로 시력 피로·건조감 완화"
+      }
     ]
   },
-
   {
     "code": "KHT-E24",
     "tradition_code": "kht",
@@ -1599,7 +3019,9 @@
     "name_ko": "E24 (대거·하복부 상응점)",
     "name_hanja": "大巨相應點",
     "name_en": "KHT E24",
-    "aliases": ["수지 대거"],
+    "aliases": [
+      "수지 대거"
+    ],
     "is_key_point": false,
     "anatomical_location": "손바닥 E22 바로 아래, A6 양옆 외측",
     "location_method": "E22에서 손목 방향으로 약간 아래",
@@ -1607,10 +3029,27 @@
     "stimulation_method": "압봉 또는 서암뜸",
     "cautions": "임산부 강자극 피함",
     "summary": "하복부 팽만, 변비, 생리통 보조 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.43, "y": 0.75, "side": "bilateral", "precision": "approximate", "anchor_landmark": "E22 바로 아래"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.43,
+        "y": 0.75,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "E22 바로 아래"
+      }
+    ],
     "effects": [
-      {"symptom_code": "constipation", "relevance": 2, "efficacy_detail": "하복부 정체 및 변비 보조 완화"},
-      {"symptom_code": "menstrual_pain", "relevance": 2, "efficacy_detail": "아랫배 냉통 보조 완화"}
+      {
+        "symptom_code": "constipation",
+        "relevance": 2,
+        "efficacy_detail": "하복부 정체 및 변비 보조 완화"
+      },
+      {
+        "symptom_code": "menstrual_pain",
+        "relevance": 2,
+        "efficacy_detail": "아랫배 냉통 보조 완화"
+      }
     ]
   },
   {
@@ -1621,7 +3060,9 @@
     "name_ko": "E21 (활육문·위장 측면 상응)",
     "name_hanja": "滑肉門相應點",
     "name_en": "KHT E21",
-    "aliases": ["수지 활육문"],
+    "aliases": [
+      "수지 활육문"
+    ],
     "is_key_point": false,
     "anatomical_location": "손바닥 A10 양옆 외측(E22 바로 위)",
     "location_method": "A10 수평선상 위기맥 라인",
@@ -1629,10 +3070,27 @@
     "stimulation_method": "압봉 또는 부드러운 지압",
     "cautions": "과압박 지양",
     "summary": "위장 경련, 속더부룩함 및 메스꺼움 완화 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.43, "y": 0.66, "side": "bilateral", "precision": "approximate", "anchor_landmark": "A10 양옆"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.43,
+        "y": 0.66,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "A10 양옆"
+      }
+    ],
     "effects": [
-      {"symptom_code": "indigestion", "relevance": 2, "efficacy_detail": "A12와 병용하여 소화 촉진"},
-      {"symptom_code": "nausea_motion", "relevance": 2, "efficacy_detail": "위장 울렁거림 완화"}
+      {
+        "symptom_code": "indigestion",
+        "relevance": 2,
+        "efficacy_detail": "A12와 병용하여 소화 촉진"
+      },
+      {
+        "symptom_code": "nausea_motion",
+        "relevance": 2,
+        "efficacy_detail": "위장 울렁거림 완화"
+      }
     ]
   },
   {
@@ -1643,7 +3101,9 @@
     "name_ko": "B11 (척중·흉요추 이행부 상응)",
     "name_hanja": "脊中相應點",
     "name_en": "KHT B11",
-    "aliases": ["수지 척중"],
+    "aliases": [
+      "수지 척중"
+    ],
     "is_key_point": false,
     "anatomical_location": "손등 정중선, B7과 B14의 중간(제3중수골 중앙)",
     "location_method": "손등 정중앙 흉추 하부~요추 상부 상응 지점",
@@ -1651,10 +3111,27 @@
     "stimulation_method": "압봉 부착 또는 지압",
     "cautions": "과도한 압박 지양",
     "summary": "등 허리 경계 통증, 소화기 연동 등 결림 완화 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.50, "y": 0.63, "side": "bilateral", "precision": "exact", "anchor_landmark": "손등 정중앙"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.5,
+        "y": 0.63,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "손등 정중앙"
+      }
+    ],
     "effects": [
-      {"symptom_code": "low_back_pain", "relevance": 2, "efficacy_detail": "등 하부~허리 상부 통증 완화"},
-      {"symptom_code": "indigestion", "relevance": 2, "efficacy_detail": "비위 허약으로 인한 등 뻐근함 보조"}
+      {
+        "symptom_code": "low_back_pain",
+        "relevance": 2,
+        "efficacy_detail": "등 하부~허리 상부 통증 완화"
+      },
+      {
+        "symptom_code": "indigestion",
+        "relevance": 2,
+        "efficacy_detail": "비위 허약으로 인한 등 뻐근함 보조"
+      }
     ]
   },
   {
@@ -1665,7 +3142,9 @@
     "name_ko": "I16 (간수·비수 상응부)",
     "name_hanja": "肝兪相應點",
     "name_en": "KHT I16",
-    "aliases": ["수지 간수"],
+    "aliases": [
+      "수지 간수"
+    ],
     "is_key_point": false,
     "anatomical_location": "손등 B11~B14 사이 양옆 외측",
     "location_method": "손등 정중앙 약간 위 양옆",
@@ -1673,10 +3152,27 @@
     "stimulation_method": "압봉 또는 지압봉 자극",
     "cautions": "힘줄 사이 부드럽게 자극",
     "summary": "등 결림, 간 피로, 눈 피로 및 소화불량 배후 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.44, "y": 0.62, "side": "bilateral", "precision": "approximate", "anchor_landmark": "손등 중앙 양옆"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.44,
+        "y": 0.62,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "손등 중앙 양옆"
+      }
+    ],
     "effects": [
-      {"symptom_code": "liver_detox", "relevance": 2, "efficacy_detail": "간수 배수혈 상응으로 간 피로 완화"},
-      {"symptom_code": "eye_fatigue", "relevance": 2, "efficacy_detail": "눈 피로 보조 완화"}
+      {
+        "symptom_code": "liver_detox",
+        "relevance": 2,
+        "efficacy_detail": "간수 배수혈 상응으로 간 피로 완화"
+      },
+      {
+        "symptom_code": "eye_fatigue",
+        "relevance": 2,
+        "efficacy_detail": "눈 피로 보조 완화"
+      }
     ]
   },
   {
@@ -1687,7 +3183,9 @@
     "name_ko": "M4 (귀·이문 상응점)",
     "name_hanja": "耳相應點",
     "name_en": "KHT M4",
-    "aliases": ["수지 귀상응점"],
+    "aliases": [
+      "수지 귀상응점"
+    ],
     "is_key_point": true,
     "anatomical_location": "중지 끝마디 양옆 측면, M3와 M5의 중간",
     "location_method": "중지 끝마디 옆면(귀 상응 위치)",
@@ -1695,10 +3193,27 @@
     "stimulation_method": "압봉 또는 지압봉 점압",
     "cautions": "중이염 급성 통증 시 병원 진료",
     "summary": "이명, 귀 먹먹함, 어지럼증 및 턱관절 통증 완화 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.45, "y": 0.16, "side": "bilateral", "precision": "exact", "anchor_landmark": "중지 끝마디 측면 중앙"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.45,
+        "y": 0.16,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "중지 끝마디 측면 중앙"
+      }
+    ],
     "effects": [
-      {"symptom_code": "tinnitus_ear", "relevance": 3, "efficacy_detail": "귀 상응점으로 이명과 귀 먹먹함 완화"},
-      {"symptom_code": "dizziness", "relevance": 2, "efficacy_detail": "전정 어지럼증 보조 완화"}
+      {
+        "symptom_code": "tinnitus_ear",
+        "relevance": 3,
+        "efficacy_detail": "귀 상응점으로 이명과 귀 먹먹함 완화"
+      },
+      {
+        "symptom_code": "dizziness",
+        "relevance": 2,
+        "efficacy_detail": "전정 어지럼증 보조 완화"
+      }
     ]
   },
   {
@@ -1709,7 +3224,9 @@
     "name_ko": "C5 (척택 상응점)",
     "name_hanja": "尺澤相應點",
     "name_en": "KHT C5",
-    "aliases": ["수지 척택"],
+    "aliases": [
+      "수지 척택"
+    ],
     "is_key_point": false,
     "anatomical_location": "약지(제4지) 손바닥 쪽 뿌리 관절 중지 방향 측면",
     "location_method": "약지 뿌리 주름 중지 쪽 모서리",
@@ -1717,54 +3234,109 @@
     "stimulation_method": "압봉 또는 지압",
     "cautions": "과압박 지양",
     "summary": "열성 기침, 가래, 팔꿈치 통증 완화 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.63, "y": 0.43, "side": "bilateral", "precision": "approximate", "anchor_landmark": "약지 뿌리 관절 중지측"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.63,
+        "y": 0.43,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "약지 뿌리 관절 중지측"
+      }
+    ],
     "effects": [
-      {"symptom_code": "cough_asthma", "relevance": 2, "efficacy_detail": "열성 기침과 가래 진정"},
-      {"symptom_code": "arm_wrist_pain", "relevance": 2, "efficacy_detail": "팔꿈치 안쪽 통증 보조"}
+      {
+        "symptom_code": "cough_asthma",
+        "relevance": 2,
+        "efficacy_detail": "열성 기침과 가래 진정"
+      },
+      {
+        "symptom_code": "arm_wrist_pain",
+        "relevance": 2,
+        "efficacy_detail": "팔꿈치 안쪽 통증 보조"
+      }
     ]
   },
   {
     "code": "KHT-E40",
     "tradition_code": "kht",
     "meridian_code": "KHT-E",
-    "region_code": "finger_index",
+    "region_code": "finger_thumb",
     "name_ko": "E40 (풍륭 상응점)",
     "name_hanja": "豐隆相應點",
     "name_en": "KHT E40",
-    "aliases": ["수지 풍륭"],
+    "aliases": [
+      "수지 풍륭"
+    ],
     "is_key_point": false,
-    "anatomical_location": "검지 손바닥 쪽 첫째 마디와 둘째 마디 사이 외측",
+    "anatomical_location": "엄지(제1지) 손바닥 쪽 첫째~둘째 관절 외측 (풍륭 상응)",
     "location_method": "E38과 E42의 중간 지점",
     "proportional_measure": "E38~E42의 1/2 지점",
     "stimulation_method": "압봉 또는 부드러운 지압",
     "cautions": "피부 자극 주의",
     "summary": "가래·담음 해소, 어지럼증, 소화불량 및 부종 완화 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.33, "y": 0.30, "side": "bilateral", "precision": "approximate", "anchor_landmark": "검지 중간관절 외측"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.205,
+        "y": 0.52,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "검지 중간관절 외측"
+      }
+    ],
     "effects": [
-      {"symptom_code": "cough_asthma", "relevance": 2, "efficacy_detail": "가래 배출과 기관지 불편 완화"},
-      {"symptom_code": "dizziness", "relevance": 2, "efficacy_detail": "담음성 어지럼증·머리 무거움 완화"}
+      {
+        "symptom_code": "cough_asthma",
+        "relevance": 2,
+        "efficacy_detail": "가래 배출과 기관지 불편 완화"
+      },
+      {
+        "symptom_code": "dizziness",
+        "relevance": 2,
+        "efficacy_detail": "담음성 어지럼증·머리 무거움 완화"
+      }
     ]
   },
   {
     "code": "KHT-N1",
     "tradition_code": "kht",
     "meridian_code": "KHT-N",
-    "region_code": "finger_index",
+    "region_code": "finger_thumb",
     "name_ko": "N1 (대돈·간정혈 상응)",
     "name_hanja": "大敦相應點",
     "name_en": "KHT N1",
-    "aliases": ["수지 대돈"],
+    "aliases": [
+      "수지 대돈"
+    ],
     "is_key_point": false,
-    "anatomical_location": "검지(제2지) 끝마디 엄지 방향 손톱 모서리",
+    "anatomical_location": "엄지(제1지) 끝마디 검지 방향(내측) 선단부 (대돈·간정혈 상응)",
     "location_method": "검지 끝단 엄지 쪽 모서리",
     "proportional_measure": "간기맥 정혈",
     "stimulation_method": "지압봉 또는 압봉",
     "cautions": "비침습 지압 권장",
     "summary": "극심한 피로, 숙취, 생리통 및 두통 보조 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.29, "y": 0.14, "side": "bilateral", "precision": "exact", "anchor_landmark": "검지 끝 엄지측 모서리"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.165,
+        "y": 0.41,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "검지 끝 엄지측 모서리"
+      }
+    ],
     "effects": [
-      {"symptom_code": "liver_detox", "relevance": 2, "efficacy_detail": "간기 순환 활성화 및 숙취 보조"},
-      {"symptom_code": "menstrual_pain", "relevance": 2, "efficacy_detail": "하복부 울체 완화"}
+      {
+        "symptom_code": "liver_detox",
+        "relevance": 2,
+        "efficacy_detail": "간기 순환 활성화 및 숙취 보조"
+      },
+      {
+        "symptom_code": "menstrual_pain",
+        "relevance": 2,
+        "efficacy_detail": "하복부 울체 완화"
+      }
     ]
   },
   {
@@ -1775,7 +3347,9 @@
     "name_ko": "I33 (위중·무릎 뒤 상응점)",
     "name_hanja": "委中相應點",
     "name_en": "KHT I33",
-    "aliases": ["수지 위중"],
+    "aliases": [
+      "수지 위중"
+    ],
     "is_key_point": true,
     "anatomical_location": "손등 쪽 소지(제5지) 첫째 마디 상단 관절(PIP)",
     "location_method": "새끼손가락 등쪽 가운데 관절 정중앙",
@@ -1783,10 +3357,27 @@
     "stimulation_method": "압봉 또는 1분간 지압",
     "cautions": "과압박 지양",
     "summary": "급성 요통, 무릎 뒤 당김 및 종아리 쥐 완화 핵심 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.20, "y": 0.36, "side": "bilateral", "precision": "approximate", "anchor_landmark": "소지 등쪽 중간관절"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.2,
+        "y": 0.36,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "소지 등쪽 중간관절"
+      }
+    ],
     "effects": [
-      {"symptom_code": "low_back_pain", "relevance": 3, "efficacy_detail": "위중 상응점으로 허리·등 통증 완화"},
-      {"symptom_code": "knee_leg_pain", "relevance": 3, "efficacy_detail": "무릎 뒤 오금 당김과 종아리 통증 완화"}
+      {
+        "symptom_code": "low_back_pain",
+        "relevance": 3,
+        "efficacy_detail": "위중 상응점으로 허리·등 통증 완화"
+      },
+      {
+        "symptom_code": "knee_leg_pain",
+        "relevance": 3,
+        "efficacy_detail": "무릎 뒤 오금 당김과 종아리 통증 완화"
+      }
     ]
   },
   {
@@ -1797,7 +3388,9 @@
     "name_ko": "D2 (이간 상응점)",
     "name_hanja": "二間相應點",
     "name_en": "KHT D2",
-    "aliases": ["수지 이간"],
+    "aliases": [
+      "수지 이간"
+    ],
     "is_key_point": false,
     "anatomical_location": "손등 쪽 약지 끝관절 중지 방향 측면",
     "location_method": "D1과 D3 사이 끝관절 측면",
@@ -1805,54 +3398,109 @@
     "stimulation_method": "압봉 또는 점압",
     "cautions": "피부 자극 주의",
     "summary": "치통, 코피, 안면 열감 및 변비 보조 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.35, "y": 0.21, "side": "bilateral", "precision": "approximate", "anchor_landmark": "약지 등쪽 끝관절 중지측"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.35,
+        "y": 0.21,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "약지 등쪽 끝관절 중지측"
+      }
+    ],
     "effects": [
-      {"symptom_code": "toothache_jaw", "relevance": 2, "efficacy_detail": "열성 치통 완화"},
-      {"symptom_code": "nasal_congestion", "relevance": 2, "efficacy_detail": "비강 열감 및 코막힘 보조"}
+      {
+        "symptom_code": "toothache_jaw",
+        "relevance": 2,
+        "efficacy_detail": "열성 치통 완화"
+      },
+      {
+        "symptom_code": "nasal_congestion",
+        "relevance": 2,
+        "efficacy_detail": "비강 열감 및 코막힘 보조"
+      }
     ]
   },
   {
     "code": "KHT-F1",
     "tradition_code": "kht",
     "meridian_code": "KHT-F",
-    "region_code": "finger_index",
+    "region_code": "finger_pinky",
     "name_ko": "F1 (은백·비정혈 상응)",
     "name_hanja": "隱白相應點",
     "name_en": "KHT F1",
-    "aliases": ["수지 은백"],
+    "aliases": [
+      "수지 은백"
+    ],
     "is_key_point": false,
-    "anatomical_location": "검지 끝마디 중지 쪽 손톱 모서리",
+    "anatomical_location": "소지(제5지) 끝마디 약지 방향(내측) 손톱 모서리 (은백·비정혈 상응)",
     "location_method": "검지 손바닥 쪽 끝단 중지 방향 모서리",
     "proportional_measure": "비기맥 정혈",
     "stimulation_method": "지압봉 점압 또는 압봉",
     "cautions": "비침습 지압 권장",
     "summary": "복부 팽만, 생리 과다 보조, 불면·악몽 완화 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.34, "y": 0.14, "side": "bilateral", "precision": "exact", "anchor_landmark": "검지 끝 중지측 모서리"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.805,
+        "y": 0.22,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "검지 끝 중지측 모서리"
+      }
+    ],
     "effects": [
-      {"symptom_code": "indigestion", "relevance": 2, "efficacy_detail": "복부 팽만과 소화 정체 완화"},
-      {"symptom_code": "insomnia", "relevance": 2, "efficacy_detail": "꿈이 많고 선잠 잘 때 보조"}
+      {
+        "symptom_code": "indigestion",
+        "relevance": 2,
+        "efficacy_detail": "복부 팽만과 소화 정체 완화"
+      },
+      {
+        "symptom_code": "insomnia",
+        "relevance": 2,
+        "efficacy_detail": "꿈이 많고 선잠 잘 때 보조"
+      }
     ]
   },
   {
     "code": "KHT-H1",
     "tradition_code": "kht",
     "meridian_code": "KHT-H",
-    "region_code": "finger_pinky",
+    "region_code": "finger_index",
     "name_ko": "H1 (소택·소장정혈 상응)",
     "name_hanja": "少澤相應點",
     "name_en": "KHT H1",
-    "aliases": ["수지 소택"],
+    "aliases": [
+      "수지 소택"
+    ],
     "is_key_point": false,
-    "anatomical_location": "손등 쪽 소지 끝단 외측 손톱 모서리",
+    "anatomical_location": "손등 쪽 검지(제2지) 끝단 중지 방향 손톱 모서리 (소장정혈 상응)",
     "location_method": "새끼손가락 손등 손톱 바깥쪽 모서리",
     "proportional_measure": "소장기맥 정혈",
     "stimulation_method": "손끝 지압봉 자극",
     "cautions": "비침습 지압 권장",
     "summary": "목·어깨 급성 결림, 두통 및 유선 순환 보조 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.18, "y": 0.21, "side": "bilateral", "precision": "exact", "anchor_landmark": "소지 등쪽 선단 외측"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.665,
+        "y": 0.14,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "소지 등쪽 선단 외측"
+      }
+    ],
     "effects": [
-      {"symptom_code": "neck_shoulder_pain", "relevance": 2, "efficacy_detail": "어깨·목 급성 긴장 완화"},
-      {"symptom_code": "headache", "relevance": 2, "efficacy_detail": "열성 두통 보조"}
+      {
+        "symptom_code": "neck_shoulder_pain",
+        "relevance": 2,
+        "efficacy_detail": "어깨·목 급성 긴장 완화"
+      },
+      {
+        "symptom_code": "headache",
+        "relevance": 2,
+        "efficacy_detail": "열성 두통 보조"
+      }
     ]
   },
   {
@@ -1863,7 +3511,9 @@
     "name_ko": "L1 (관충·삼초정혈 상응)",
     "name_hanja": "關衝相應點",
     "name_en": "KHT L1",
-    "aliases": ["수지 관충"],
+    "aliases": [
+      "수지 관충"
+    ],
     "is_key_point": false,
     "anatomical_location": "손등 쪽 약지 끝단 손톱 정중앙 아래",
     "location_method": "약지 손등 끝선단",
@@ -1871,32 +3521,68 @@
     "stimulation_method": "지압봉 또는 압봉",
     "cautions": "비침습 지압 권장",
     "summary": "두통, 귀 울림, 목 통증 및 감기 발열 보조 요혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.33, "y": 0.13, "side": "bilateral", "precision": "exact", "anchor_landmark": "약지 등쪽 최선단"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.33,
+        "y": 0.13,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "약지 등쪽 최선단"
+      }
+    ],
     "effects": [
-      {"symptom_code": "headache", "relevance": 2, "efficacy_detail": "측두부 두통 및 열감 완화"},
-      {"symptom_code": "tinnitus_ear", "relevance": 2, "efficacy_detail": "귀 먹먹함 완화"}
+      {
+        "symptom_code": "headache",
+        "relevance": 2,
+        "efficacy_detail": "측두부 두통 및 열감 완화"
+      },
+      {
+        "symptom_code": "tinnitus_ear",
+        "relevance": 2,
+        "efficacy_detail": "귀 먹먹함 완화"
+      }
     ]
   },
   {
     "code": "KHT-N9",
     "tradition_code": "kht",
     "meridian_code": "KHT-N",
-    "region_code": "finger_index",
+    "region_code": "finger_thumb",
     "name_ko": "N9 (곡천 상응점)",
     "name_hanja": "曲泉相應點",
     "name_en": "KHT N9",
-    "aliases": ["수지 곡천"],
+    "aliases": [
+      "수지 곡천"
+    ],
     "is_key_point": false,
-    "anatomical_location": "검지 손바닥 쪽 엄지 방향 첫째 마디 관절 부근",
+    "anatomical_location": "엄지(제1지) 손바닥 쪽 내측 뿌리 관절 부근 (곡천 상응)",
     "location_method": "검지 엄지 쪽 첫째 마디 상단",
     "proportional_measure": "간기맥 합혈 상응",
     "stimulation_method": "압봉 또는 부드러운 지압",
     "cautions": "과압박 지양",
     "summary": "무릎 안쪽 통증, 피로 회복 및 생리통 보조 요혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.31, "y": 0.36, "side": "bilateral", "precision": "approximate", "anchor_landmark": "검지 첫째마디 엄지측"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.265,
+        "y": 0.53,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "검지 첫째마디 엄지측"
+      }
+    ],
     "effects": [
-      {"symptom_code": "knee_leg_pain", "relevance": 2, "efficacy_detail": "무릎 내측 통증 완화"},
-      {"symptom_code": "fatigue_vitality", "relevance": 2, "efficacy_detail": "간혈 보강 및 피로 완화"}
+      {
+        "symptom_code": "knee_leg_pain",
+        "relevance": 2,
+        "efficacy_detail": "무릎 내측 통증 완화"
+      },
+      {
+        "symptom_code": "fatigue_vitality",
+        "relevance": 2,
+        "efficacy_detail": "간혈 보강 및 피로 완화"
+      }
     ]
   }
 ]

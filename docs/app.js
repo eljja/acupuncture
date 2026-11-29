@@ -11,6 +11,8 @@ const VIEW_ORDER = [
   "ear_lateral",
 ];
 
+const BILATERAL_VIEWS = new Set(["body_front", "body_back", "head_face"]);
+
 const VIEW_SHORT_LABELS = {
   body_front: "인체 전면",
   body_back: "인체 후면",
@@ -35,6 +37,8 @@ const MERIDIAN_COLORS = {
   "KHT-M": "#2dd4bf", "KHT-N": "#84cc16",
 };
 
+const FAV_STORAGE_KEY = "acupuncture_atlas_favorites_v1";
+
 const state = {
   data: null,
   currentView: "body_front",
@@ -42,10 +46,14 @@ const state = {
   showAllPoints: false,
   showMeridianLines: true,
   showLabels: false,
+  showBilateral: true,
+  footSideFilter: "all", // all | right | left
   meridianFilter: "",
   highlightedCodes: new Set(),
+  activeOrganFilter: null,
+  activePrescriptionCode: null,
+  favorites: new Set(),
   activeTab: "detail",
-  // Pan & Zoom transform in viewport coordinates
   scale: 1,
   minScale: 0.75,
   maxScale: 6.5,
@@ -64,6 +72,7 @@ const state = {
 };
 
 const els = {};
+let toastTimer = null;
 
 function $(id) {
   return document.getElementById(id);
@@ -75,6 +84,55 @@ function escapeHtml(str) {
     .replaceAll("<", "&lt;")
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;");
+}
+
+function showToast(msg) {
+  if (!els.toast) return;
+  els.toast.textContent = msg;
+  els.toast.classList.remove("hidden");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => els.toast.classList.add("hidden"), 2200);
+}
+
+function loadFavorites() {
+  try {
+    const raw = localStorage.getItem(FAV_STORAGE_KEY);
+    if (raw) {
+      const arr = JSON.parse(raw);
+      if (Array.isArray(arr)) state.favorites = new Set(arr);
+    }
+  } catch {
+    // ignore storage restrictions
+  }
+}
+
+function saveFavorites() {
+  try {
+    localStorage.setItem(FAV_STORAGE_KEY, JSON.stringify(Array.from(state.favorites)));
+  } catch {
+    // ignore
+  }
+  if (els.favCount) els.favCount.textContent = String(state.favorites.size);
+}
+
+function syncUrlHash() {
+  const params = new URLSearchParams();
+  if (state.currentView) params.set("view", state.currentView);
+  if (state.selectedCode) params.set("point", state.selectedCode);
+  const next = `#${params.toString()}`;
+  if (window.location.hash !== next) {
+    history.replaceState(null, "", next);
+  }
+}
+
+function parseUrlHash() {
+  const raw = window.location.hash.replace(/^#/, "");
+  if (!raw) return {};
+  const p = new URLSearchParams(raw);
+  return {
+    view: p.get("view") || null,
+    point: p.get("point") || null,
+  };
 }
 
 function colorForMeridian(code) {
@@ -131,6 +189,9 @@ function updateInverseScaledElements() {
     el.style.fontSize = `${(11 * inv).toFixed(2)}px`;
     el.style.strokeWidth = `${(3.2 * inv).toFixed(2)}px`;
   });
+  els.atlasSvg.querySelectorAll(".point-side-badge").forEach((el) => {
+    el.style.fontSize = `${(7.5 * inv).toFixed(2)}px`;
+  });
 }
 
 function fitStageToViewport() {
@@ -138,7 +199,7 @@ function fitStageToViewport() {
   const view = getViewMeta(state.currentView);
   if (!view || rect.width <= 0 || rect.height <= 0) return;
 
-  const pad = 26;
+  const pad = 24;
   const availW = Math.max(120, rect.width - pad * 2);
   const availH = Math.max(120, rect.height - pad * 2);
   const ratio = view.aspect_ratio || 0.65;
@@ -175,7 +236,7 @@ function zoomAt(factor, clientX, clientY) {
   applyTransform();
 }
 
-function focusOnPoint(code, targetScale = 2.4) {
+function focusOnPoint(code, targetScale = 2.3) {
   const pt = state.data.points[code];
   if (!pt) return;
   const coord = pt.coordinates.find((c) => c.view_code === state.currentView);
@@ -219,6 +280,12 @@ function populateMeridianFilter() {
   els.meridianFilter.innerHTML = options.join("");
 }
 
+function updateViewSpecificControls() {
+  const isBilateralView = BILATERAL_VIEWS.has(state.currentView);
+  els.btnBilateral.classList.toggle("hidden", !isBilateralView);
+  els.footSideGroup.classList.toggle("hidden", state.currentView !== "foot_sole");
+}
+
 function switchView(viewCode, selectCodeAfter = null, shouldZoom = false) {
   state.currentView = viewCode;
   state.meridianFilter = "";
@@ -227,6 +294,7 @@ function switchView(viewCode, selectCodeAfter = null, shouldZoom = false) {
 
   renderViewTabs();
   populateMeridianFilter();
+  updateViewSpecificControls();
 
   els.atlasImage.src = view.image;
   els.atlasImage.alt = view.name_ko;
@@ -234,6 +302,8 @@ function switchView(viewCode, selectCodeAfter = null, shouldZoom = false) {
 
   if (selectCodeAfter && state.data.points[selectCodeAfter]) {
     selectPoint(selectCodeAfter, { switchViewIfNeeded: false, zoom: shouldZoom });
+  } else {
+    syncUrlHash();
   }
 }
 
@@ -243,9 +313,14 @@ function renderSvgLayer() {
   const H = state.stageH;
   const markers = getMarkersForView(state.currentView);
   const hasHighlight = state.highlightedCodes.size > 0;
+  const allowMirror = state.showBilateral && BILATERAL_VIEWS.has(state.currentView);
 
-  // Determine which markers to display
-  const visible = markers.filter(({ point }) => {
+  const visible = markers.filter(({ point, coord }) => {
+    if (state.currentView === "foot_sole" && state.footSideFilter !== "all") {
+      if (coord.side !== "bilateral" && coord.side !== state.footSideFilter) {
+        return false;
+      }
+    }
     if (state.meridianFilter && point.meridian_code !== state.meridianFilter) {
       return false;
     }
@@ -253,7 +328,6 @@ function renderSvgLayer() {
       return true;
     }
     if (state.showAllPoints) return true;
-    // Foot reflexology and ear views have <= 50 points, show all cleanly by default
     if (state.currentView === "foot_sole" || state.currentView === "foot_dorsum" || state.currentView === "ear_lateral") {
       return true;
     }
@@ -268,7 +342,12 @@ function renderSvgLayer() {
       const ptsAttr = coord.zone_polygon
         .map(([px, py]) => `${(px * W).toFixed(1)},${(py * H).toFixed(1)}`)
         .join(" ");
-      const col = colorForMeridian(point.meridian_code);
+      const col =
+        coord.side === "left"
+          ? "#fb7185"
+          : coord.side === "right"
+          ? "#a3e635"
+          : colorForMeridian(point.meridian_code);
       const isSel = point.code === state.selectedCode ? "selected" : "";
       parts.push(
         `<polygon class="reflex-zone ${isSel}" data-code="${escapeHtml(point.code)}" points="${ptsAttr}" fill="${col}" stroke="${col}"></polygon>`
@@ -276,7 +355,7 @@ function renderSvgLayer() {
     }
   }
 
-  // 2. Meridian connecting polylines (for KHT / WHO sequential points)
+  // 2. Meridian connecting polylines (including mirrored bilateral lines)
   if (state.showMeridianLines) {
     const byMeridian = new Map();
     for (const m of visible) {
@@ -291,30 +370,47 @@ function renderSvgLayer() {
       const ptsAttr = list
         .map(({ coord }) => `${(coord.x * W).toFixed(1)},${(coord.y * H).toFixed(1)}`)
         .join(" ");
-      parts.push(
-        `<polyline class="meridian-line" points="${ptsAttr}" stroke="${colorForMeridian(mc)}"></polyline>`
-      );
+      const col = colorForMeridian(mc);
+      parts.push(`<polyline class="meridian-line" points="${ptsAttr}" stroke="${col}"></polyline>`);
+
+      if (allowMirror && mc !== "CV" && mc !== "GV") {
+        const mirAttr = list
+          .map(({ coord }) => `${((1 - coord.x) * W).toFixed(1)},${(coord.y * H).toFixed(1)}`)
+          .join(" ");
+        parts.push(`<polyline class="meridian-line" points="${mirAttr}" stroke="${col}" style="opacity:0.28"></polyline>`);
+      }
     }
   }
 
-  // 3. Acupoint dots (render selected & highlighted last so they stay on top)
+  // 3. Acupoint dots (selected & highlighted rendered last on top)
   visible.sort((a, b) => {
     const score = (x) =>
       x.point.code === state.selectedCode ? 3 : state.highlightedCodes.has(x.point.code) ? 2 : x.point.is_key_point ? 1 : 0;
     return score(a) - score(b);
   });
 
-  for (const { point, coord } of visible) {
-    const cx = (coord.x * W).toFixed(1);
+  const drawPoint = (point, coord, xNorm, isMirror) => {
+    const cx = (xNorm * W).toFixed(1);
     const cy = (coord.y * H).toFixed(1);
     const isSelected = point.code === state.selectedCode;
     const isHighlighted = state.highlightedCodes.has(point.code);
-    const col = isSelected ? "#fbbf24" : isHighlighted ? "#34d399" : colorForMeridian(point.meridian_code);
-    const baseR = isSelected ? 7.4 : isHighlighted ? 6.6 : point.is_key_point ? 5.6 : 3.9;
-    const opacity = hasHighlight && !isHighlighted && !isSelected ? 0.35 : 1;
+    const isUnilateralFoot = state.currentView === "foot_sole" && (coord.side === "left" || coord.side === "right");
+    const col = isSelected
+      ? "#fbbf24"
+      : isHighlighted
+      ? "#34d399"
+      : isUnilateralFoot
+      ? coord.side === "left"
+        ? "#fb7185"
+        : "#a3e635"
+      : colorForMeridian(point.meridian_code);
+    const baseR = isSelected ? 7.4 : isHighlighted ? 6.5 : point.is_key_point ? 5.6 : 3.9;
+    const opacity = hasHighlight && !isHighlighted && !isSelected ? 0.34 : isMirror ? 0.84 : 1;
     const shortName = point.name_ko.split(" (")[0];
 
-    parts.push(`<g class="point-group" data-code="${escapeHtml(point.code)}" opacity="${opacity}">`);
+    parts.push(
+      `<g class="point-group" data-code="${escapeHtml(point.code)}" opacity="${opacity}" tabindex="0" role="button" aria-label="${escapeHtml(point.name_ko)} (${escapeHtml(point.code)})">`
+    );
     if (isSelected) {
       parts.push(`<circle class="point-halo" cx="${cx}" cy="${cy}" r="12"></circle>`);
     } else if (isHighlighted) {
@@ -324,16 +420,29 @@ function renderSvgLayer() {
     parts.push(
       `<circle class="point-dot" data-base-r="${baseR}" cx="${cx}" cy="${cy}" r="${baseR}" fill="${col}"></circle>`
     );
-    parts.push(
-      `<text class="point-label" data-force="${isSelected || isHighlighted ? "1" : "0"}" x="${(parseFloat(cx) + 8).toFixed(1)}" y="${(parseFloat(cy) + 3.5).toFixed(1)}">${escapeHtml(shortName)}</text>`
-    );
+    if (isUnilateralFoot) {
+      parts.push(
+        `<text class="point-side-badge" x="${cx}" y="${cy}">${coord.side === "left" ? "L" : "R"}</text>`
+      );
+    }
+    if (!isMirror) {
+      parts.push(
+        `<text class="point-label" data-force="${isSelected || isHighlighted ? "1" : "0"}" x="${(parseFloat(cx) + 8).toFixed(1)}" y="${(parseFloat(cy) + 3.5).toFixed(1)}">${escapeHtml(shortName)}</text>`
+      );
+    }
     parts.push(`</g>`);
+  };
+
+  for (const { point, coord } of visible) {
+    drawPoint(point, coord, coord.x, false);
+    if (allowMirror && coord.side === "bilateral" && Math.abs(coord.x - 0.5) > 0.015) {
+      drawPoint(point, coord, 1 - coord.x, true);
+    }
   }
 
   svg.innerHTML = parts.join("");
   updateInverseScaledElements();
 
-  // Bind hover & click handlers
   svg.querySelectorAll("[data-code]").forEach((node) => {
     const code = node.dataset.code;
     node.addEventListener("mouseenter", (e) => showTooltip(code, e));
@@ -343,6 +452,12 @@ function renderSvgLayer() {
       e.stopPropagation();
       selectPoint(code, { switchViewIfNeeded: false, zoom: false });
     });
+    node.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        selectPoint(code, { switchViewIfNeeded: false, zoom: false });
+      }
+    });
   });
 }
 
@@ -350,9 +465,16 @@ function showTooltip(code, event) {
   const pt = state.data.points[code];
   if (!pt) return;
   const hanja = pt.name_hanja ? ` (${pt.name_hanja})` : "";
+  const coord = pt.coordinates.find((c) => c.view_code === state.currentView);
+  const sideNote =
+    state.currentView === "foot_sole" && coord && coord.side !== "bilateral"
+      ? coord.side === "left"
+        ? " · 왼발 전용"
+        : " · 오른발 전용"
+      : "";
   els.tooltip.innerHTML = `
     <div class="tooltip-title">${escapeHtml(pt.name_ko)}${escapeHtml(hanja)}</div>
-    <div class="tooltip-sub">${escapeHtml(pt.code)} · ${escapeHtml(pt.meridian_name_ko)}</div>
+    <div class="tooltip-sub">${escapeHtml(pt.code)} · ${escapeHtml(pt.meridian_name_ko)}${sideNote}</div>
     <div class="tooltip-desc">${escapeHtml(pt.summary)}</div>
   `;
   els.tooltip.classList.remove("hidden");
@@ -381,12 +503,15 @@ function setActiveTab(tabName) {
   els.tabDetail.classList.toggle("hidden", tabName !== "detail");
   els.tabSearch.classList.toggle("hidden", tabName !== "search");
   els.tabPrescriptions.classList.toggle("hidden", tabName !== "prescriptions");
+  els.tabFavorites.classList.toggle("hidden", tabName !== "favorites");
+  if (tabName === "favorites") renderFavoritesTab();
 }
 
 function selectPoint(code, { switchViewIfNeeded = true, zoom = false } = {}) {
   const pt = state.data.points[code];
   if (!pt) return;
   state.selectedCode = code;
+  state.activeOrganFilter = null;
 
   const onCurrent = pt.coordinates.some((c) => c.view_code === state.currentView);
   if (switchViewIfNeeded && !onCurrent && pt.coordinates.length > 0) {
@@ -400,7 +525,9 @@ function selectPoint(code, { switchViewIfNeeded = true, zoom = false } = {}) {
   }
   renderOrganEffectMap(pt);
   renderPointDetail(pt);
+  renderActiveRxBanner();
   setActiveTab("detail");
+  syncUrlHash();
 }
 
 function renderOrganEffectMap(pt, focusedOrganCode = null) {
@@ -422,7 +549,17 @@ function renderOrganEffectMap(pt, focusedOrganCode = null) {
   }
   const targetMap = new Map(targets.map((t, idx) => [t.organ_code, { ...t, rank: idx }]));
 
-  // Header summary badge & pills so the user understands immediately at a glance
+  els.btnOrganReset.classList.toggle("hidden", !focusedOrganCode);
+
+  // Show high-risk warning pill right in the middle panel header when relevant
+  const risk = pt && pt.safety ? pt.safety.risk_level : "low";
+  if (!focusedOrganCode && risk === "high") {
+    els.organRiskBadge.textContent = "⚠ 고주의";
+    els.organRiskBadge.classList.remove("hidden");
+  } else {
+    els.organRiskBadge.classList.add("hidden");
+  }
+
   if (focusedOrganCode && organByCode.has(focusedOrganCode)) {
     els.organActivePoint.textContent = `${organByCode.get(focusedOrganCode).name_ko} 관련 혈자리`;
   } else if (pt) {
@@ -448,7 +585,6 @@ function renderOrganEffectMap(pt, focusedOrganCode = null) {
     btn.addEventListener("click", () => filterByOrgan(btn.dataset.organ));
   });
 
-  // Render SVG over the 560 x 1000 coordinate box matching 0.558 ratio of body_organs.jpg
   const W = 560;
   const H = 1000;
   const defs = [];
@@ -465,14 +601,12 @@ function renderOrganEffectMap(pt, focusedOrganCode = null) {
   }
   layers.push(`<defs>${defs.join("")}</defs>`);
 
-  // 1. Subtle interactive hotspots for all organs so users can click any organ directly
   for (const o of organs) {
     const cx = (o.x * W).toFixed(1);
     const cy = (o.y * H).toFixed(1);
-    const isTarget = targetMap.has(o.code);
-    if (!isTarget) {
+    if (!targetMap.has(o.code)) {
       layers.push(
-        `<g class="organ-hotspot" data-organ="${escapeHtml(o.code)}">
+        `<g class="organ-hotspot" data-organ="${escapeHtml(o.code)}" tabindex="0" role="button" aria-label="${escapeHtml(o.name_ko)}">
           <title>${escapeHtml(o.name_ko)} — 클릭하여 관련 혈자리 보기</title>
           <circle class="organ-idle-dot" cx="${cx}" cy="${cy}" r="8" fill="${o.color}" stroke="${o.color}"></circle>
         </g>`
@@ -480,8 +614,6 @@ function renderOrganEffectMap(pt, focusedOrganCode = null) {
     }
   }
 
-  // 2. Highlighted target organs with glowing aura + leader-line callout cards
-  // Separate callout boxes onto left/right sides and prevent vertical overlap
   const activeEntries = targets
     .map((t) => ({ target: t, meta: organByCode.get(t.organ_code) }))
     .filter((x) => x.meta);
@@ -489,20 +621,18 @@ function renderOrganEffectMap(pt, focusedOrganCode = null) {
   const leftSlots = [];
   const rightSlots = [];
   for (const entry of activeEntries) {
-    const { meta } = entry;
-    const goRight = meta.x >= 0.50;
-    if (goRight) rightSlots.push(entry);
+    if (entry.meta.x >= 0.50) rightSlots.push(entry);
     else leftSlots.push(entry);
   }
 
   function layoutSlotY(list) {
     list.sort((a, b) => a.meta.y - b.meta.y);
-    const minGap = 76;
+    const minGap = 86;
     let prevY = 38;
     for (const item of list) {
-      let y = Math.max(52, Math.min(H - 64, item.meta.y * H));
+      let y = Math.max(54, Math.min(H - 68, item.meta.y * H));
       if (y < prevY + minGap) y = prevY + minGap;
-      item.boxY = Math.min(H - 58, y);
+      item.boxY = Math.min(H - 60, y);
       prevY = item.boxY;
     }
   }
@@ -525,15 +655,16 @@ function renderOrganEffectMap(pt, focusedOrganCode = null) {
       </g>`
     );
 
-    // Callout badge on left or right margin with clean leader polyline
     const isRight = meta.x >= 0.50;
-    const boxW = 166;
-    const boxH = 54;
-    const boxX = isRight ? W - boxW - 8 : 8;
+    const syms = (target.symptoms || []).slice(0, 2);
+    const hasLine2 = syms.length >= 2;
+    const boxW = 178;
+    const boxH = hasLine2 ? 66 : 52;
+    const boxX = isRight ? W - boxW - 6 : 6;
     const anchorX = isRight ? boxX : boxX + boxW;
-    const elbowX = isRight ? Math.max(cx + 18, anchorX - 18) : Math.min(cx - 18, anchorX + 18);
-    const symLine = (target.symptoms || []).slice(0, 2).join(" · ") || meta.category;
-    const shortSym = symLine.length > 15 ? `${symLine.slice(0, 14)}…` : symLine;
+    const elbowX = isRight ? Math.max(cx + 18, anchorX - 16) : Math.min(cx - 18, anchorX + 16);
+    const line1 = syms[0] || meta.category;
+    const line2 = syms[1] || "";
 
     layers.push(
       `<polyline class="organ-leader" points="${cx.toFixed(1)},${cy.toFixed(1)} ${elbowX.toFixed(1)},${boxY.toFixed(1)} ${anchorX.toFixed(1)},${boxY.toFixed(1)}" stroke="${meta.color}"></polyline>`
@@ -541,8 +672,9 @@ function renderOrganEffectMap(pt, focusedOrganCode = null) {
     layers.push(
       `<g class="organ-hotspot" data-organ="${escapeHtml(meta.code)}">
         <rect class="organ-callout-box" x="${boxX}" y="${(boxY - boxH / 2).toFixed(1)}" width="${boxW}" height="${boxH}" stroke="${meta.color}"></rect>
-        <text class="organ-callout-title" x="${boxX + 10}" y="${(boxY - 5).toFixed(1)}">${escapeHtml(meta.short_ko)}${isPrimary ? " ★" : ""}</text>
-        <text class="organ-callout-sub" x="${boxX + 10}" y="${(boxY + 14).toFixed(1)}">${escapeHtml(shortSym)}</text>
+        <text class="organ-callout-title" x="${boxX + 10}" y="${(boxY - (hasLine2 ? 12 : 4)).toFixed(1)}">${escapeHtml(meta.short_ko)}${isPrimary ? " ★" : ""}</text>
+        <text class="organ-callout-sub" x="${boxX + 10}" y="${(boxY + (hasLine2 ? 6 : 14)).toFixed(1)}">${escapeHtml(line1)}</text>
+        ${hasLine2 ? `<text class="organ-callout-sub" x="${boxX + 10}" y="${(boxY + 21).toFixed(1)}">${escapeHtml(line2)}</text>` : ""}
       </g>`
     );
   }
@@ -556,6 +688,10 @@ function renderOrganEffectMap(pt, focusedOrganCode = null) {
 function filterByOrgan(organCode) {
   const organ = (state.data.effect_organs || []).find((o) => o.code === organCode);
   if (!organ) return;
+
+  state.activeOrganFilter = organCode;
+  state.activePrescriptionCode = null;
+  renderActiveRxBanner();
 
   const matched = [];
   for (const pt of Object.values(state.data.points)) {
@@ -598,6 +734,43 @@ function filterByOrgan(organCode) {
   setActiveTab("search");
 }
 
+function renderActiveRxBanner() {
+  if (!state.activePrescriptionCode) {
+    els.rxBanner.classList.add("hidden");
+    els.rxBanner.innerHTML = "";
+    return;
+  }
+  const rx = state.data.prescriptions.find((r) => r.code === state.activePrescriptionCode);
+  if (!rx) {
+    els.rxBanner.classList.add("hidden");
+    return;
+  }
+
+  els.rxBanner.classList.remove("hidden");
+  els.rxBanner.innerHTML = `
+    <div class="rx-banner-top">
+      <span class="rx-banner-title">배합 처방: ${escapeHtml(rx.name_ko)} (${rx.points.length}혈)</span>
+      <button id="btn-rx-close" class="chip" type="button">닫기 ×</button>
+    </div>
+    ${rx.protocol ? `<div class="rx-banner-proto">${escapeHtml(rx.protocol)}</div>` : ""}
+    <div class="rx-steps">
+      ${rx.points
+        .map((p, idx) => {
+          const isAct = p.code === state.selectedCode ? "active" : "";
+          return `<button class="rx-step-btn ${isAct}" data-rx-step="${escapeHtml(p.code)}" type="button">${idx + 1}. ${escapeHtml(p.name_ko.split(" (")[0])} (${escapeHtml(p.code)})</button>`;
+        })
+        .join("")}
+    </div>
+  `;
+
+  els.rxBanner.querySelector("#btn-rx-close").addEventListener("click", clearHighlightsAndRx);
+  els.rxBanner.querySelectorAll("[data-rx-step]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      selectPoint(btn.dataset.rxStep, { switchViewIfNeeded: true, zoom: true });
+    });
+  });
+}
+
 function renderPointDetail(pt) {
   const safety = pt.safety || { risk_level: "low", side_effects: [], contraindications: [], precautions: [] };
   const riskLabel =
@@ -612,6 +785,7 @@ function renderPointDetail(pt) {
       : safety.risk_level === "moderate"
       ? "tag-risk-moderate"
       : "tag-emerald";
+  const isFav = state.favorites.has(pt.code);
 
   const effectsHtml = (pt.effects || [])
     .map(
@@ -764,6 +938,11 @@ function renderPointDetail(pt) {
       </h2>
       <div class="point-en">${escapeHtml(pt.name_en || "")} · 부위: ${escapeHtml(pt.region_name_ko)}</div>
       <p class="point-summary">${escapeHtml(pt.summary)}</p>
+      <div class="hero-actions">
+        <button id="btn-toggle-fav" class="action-btn ${isFav ? "fav-active" : ""}" type="button">${isFav ? "★ 즐겨찾기 저장됨" : "☆ 즐겨찾기"}</button>
+        <button id="btn-share-link" class="action-btn" type="button">링크 복사</button>
+        <button id="btn-focus-zoom" class="action-btn" type="button">위치 확대</button>
+      </div>
     </div>
 
     <div class="info-card">
@@ -796,6 +975,34 @@ function renderPointDetail(pt) {
     ${nearHtml}
   `;
 
+  els.tabDetail.querySelector("#btn-toggle-fav").addEventListener("click", () => {
+    if (state.favorites.has(pt.code)) {
+      state.favorites.delete(pt.code);
+      showToast(`${pt.name_ko.split(" (")[0]} 즐겨찾기 해제`);
+    } else {
+      state.favorites.add(pt.code);
+      showToast(`${pt.name_ko.split(" (")[0]} 즐겨찾기에 저장됨`);
+    }
+    saveFavorites();
+    renderPointDetail(pt);
+  });
+
+  els.tabDetail.querySelector("#btn-share-link").addEventListener("click", async () => {
+    syncUrlHash();
+    const url = window.location.href;
+    try {
+      await navigator.clipboard.writeText(url);
+      showToast("현재 혈자리 링크가 복사되었습니다");
+    } catch {
+      showToast("주소창의 URL을 복사해 공유하세요");
+    }
+  });
+
+  els.tabDetail.querySelector("#btn-focus-zoom").addEventListener("click", () => {
+    selectPoint(pt.code, { switchViewIfNeeded: true, zoom: true });
+    setMobilePane("atlas");
+  });
+
   els.tabDetail.querySelectorAll("[data-jump]").forEach((btn) => {
     btn.addEventListener("click", () => {
       selectPoint(btn.dataset.jump, { switchViewIfNeeded: true, zoom: true });
@@ -807,19 +1014,58 @@ function renderPointDetail(pt) {
   });
 }
 
+function renderFavoritesTab() {
+  const favCodes = Array.from(state.favorites).filter((c) => state.data.points[c]);
+  if (!favCodes.length) {
+    els.tabFavorites.innerHTML = `<div class="info-card"><div class="effect-desc">저장된 즐겨찾기가 없습니다. 혈자리 상세에서 <strong>☆ 즐겨찾기</strong>를 눌러 자주 보는 혈자리를 모아보세요.</div></div>`;
+    return;
+  }
+  els.tabFavorites.innerHTML = `
+    <button id="btn-highlight-favs" class="chip active" style="align-self:flex-start" type="button">도판에 즐겨찾기 모두 표시 (${favCodes.length})</button>
+    ${favCodes
+      .map((code) => {
+        const pt = state.data.points[code];
+        return `
+        <button class="list-card" data-code="${escapeHtml(pt.code)}" type="button">
+          <div class="list-card-head">
+            <span class="list-card-title">★ ${escapeHtml(pt.name_ko)}</span>
+            <span class="tag">${escapeHtml(pt.code)}</span>
+          </div>
+          <div class="list-card-desc">${escapeHtml(pt.tradition_name_ko)} · ${escapeHtml(pt.summary)}</div>
+        </button>`;
+      })
+      .join("")}
+  `;
+  els.tabFavorites.querySelector("#btn-highlight-favs").addEventListener("click", () => {
+    state.highlightedCodes = new Set(favCodes);
+    els.btnClearHighlight.classList.remove("hidden");
+    renderSvgLayer();
+    showToast(`즐겨찾기 ${favCodes.length}혈을 도판에 표시했습니다`);
+  });
+  els.tabFavorites.querySelectorAll(".list-card").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      selectPoint(btn.dataset.code, { switchViewIfNeeded: true, zoom: true });
+    });
+  });
+}
+
 function runSearch(query) {
   const q = query.trim().toLowerCase();
   els.btnSearchClear.classList.toggle("hidden", !q);
+  state.activeOrganFilter = null;
+  state.activePrescriptionCode = null;
+  renderActiveRxBanner();
+
   if (!q) {
     state.highlightedCodes.clear();
     els.btnClearHighlight.classList.add("hidden");
     els.searchCount.textContent = "0";
     els.tabSearch.innerHTML = `<div class="info-card"><div class="effect-desc">증상(예: 두통, 소화불량, 불면증), 혈자리명(합곡, A12, 용천), 영문 적응증(Migraine)을 검색해 보세요.</div></div>`;
     renderSvgLayer();
+    if (state.selectedCode) renderOrganEffectMap(state.data.points[state.selectedCode]);
     return;
   }
 
-  // Match symptoms + keywords
   const matchedSymCodes = new Set();
   for (const sym of state.data.symptoms) {
     const hay = `${sym.name_ko} ${sym.name_en || ""} ${sym.category} ${(sym.keywords || []).join(" ")}`.toLowerCase();
@@ -919,10 +1165,12 @@ function applyPrescriptionHighlight(rxCode) {
   const rx = state.data.prescriptions.find((r) => r.code === rxCode);
   if (!rx) return;
   const codes = rx.points.map((p) => p.code);
+  state.activePrescriptionCode = rxCode;
+  state.activeOrganFilter = null;
   state.highlightedCodes = new Set(codes);
   els.btnClearHighlight.classList.remove("hidden");
+  renderActiveRxBanner();
 
-  // Pick the view that contains the most points from this prescription
   const viewHits = new Map();
   for (const code of codes) {
     const pt = state.data.points[code];
@@ -944,6 +1192,32 @@ function applyPrescriptionHighlight(rxCode) {
   } else {
     selectPoint(codes[0], { switchViewIfNeeded: false, zoom: false });
   }
+  setMobilePane("atlas");
+}
+
+function clearHighlightsAndRx() {
+  state.highlightedCodes.clear();
+  state.activeOrganFilter = null;
+  state.activePrescriptionCode = null;
+  els.searchInput.value = "";
+  els.btnSearchClear.classList.add("hidden");
+  els.btnClearHighlight.classList.add("hidden");
+  renderActiveRxBanner();
+  renderSvgLayer();
+  if (state.selectedCode && state.data.points[state.selectedCode]) {
+    renderOrganEffectMap(state.data.points[state.selectedCode]);
+  }
+}
+
+function setMobilePane(paneName) {
+  if (!els.workspace) return;
+  els.workspace.dataset.mobilePane = paneName;
+  document.querySelectorAll(".mobile-pane-btn").forEach((b) => {
+    b.classList.toggle("active", b.dataset.pane === paneName);
+  });
+  if (paneName === "atlas") {
+    requestAnimationFrame(fitStageToViewport);
+  }
 }
 
 function bindViewportInteractions() {
@@ -960,6 +1234,7 @@ function bindViewportInteractions() {
   );
 
   vp.addEventListener("dblclick", (e) => {
+    if (e.target.closest(".zoom-bar, button")) return;
     zoomAt(1.6, e.clientX, e.clientY);
   });
 
@@ -1018,10 +1293,32 @@ function bindViewportInteractions() {
   });
   $("btn-zoom-reset").addEventListener("click", fitStageToViewport);
 
+  // Global keyboard shortcuts
+  window.addEventListener("keydown", (e) => {
+    const typing = ["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement?.tagName || "");
+    if (e.key === "/" && !typing) {
+      e.preventDefault();
+      els.searchInput.focus();
+      els.searchInput.select();
+    } else if (e.key === "Escape") {
+      clearHighlightsAndRx();
+      if (typing) document.activeElement.blur();
+    } else if (!typing && (e.key === "+" || e.key === "=")) {
+      const r = vp.getBoundingClientRect();
+      zoomAt(1.25, r.left + r.width / 2, r.top + r.height / 2);
+    } else if (!typing && e.key === "-") {
+      const r = vp.getBoundingClientRect();
+      zoomAt(1 / 1.25, r.left + r.width / 2, r.top + r.height / 2);
+    } else if (!typing && e.key === "0") {
+      fitStageToViewport();
+    }
+  });
+
   window.addEventListener("resize", fitStageToViewport);
 }
 
 async function init() {
+  els.workspace = document.querySelector(".workspace");
   els.headerStats = $("header-stats");
   els.viewTabs = $("view-tabs");
   els.viewport = $("viewport");
@@ -1032,8 +1329,13 @@ async function init() {
   els.organSvg = $("organ-svg");
   els.organActivePoint = $("organ-active-point");
   els.organSummaryPills = $("organ-summary-pills");
+  els.organRiskBadge = $("organ-risk-badge");
+  els.btnOrganReset = $("btn-organ-reset");
+  els.rxBanner = $("rx-banner");
   els.tooltip = $("hover-tooltip");
   els.zoomReadout = $("zoom-readout");
+  els.btnBilateral = $("btn-toggle-bilateral");
+  els.footSideGroup = $("foot-side-group");
   els.meridianFilter = $("meridian-filter");
   els.btnClearHighlight = $("btn-clear-highlight");
   els.searchInput = $("search-input");
@@ -1042,8 +1344,14 @@ async function init() {
   els.tabDetail = $("tab-detail");
   els.tabSearch = $("tab-search");
   els.tabPrescriptions = $("tab-prescriptions");
+  els.tabFavorites = $("tab-favorites");
   els.searchCount = $("search-count");
   els.rxCount = $("rx-count");
+  els.favCount = $("fav-count");
+  els.toast = $("toast");
+
+  loadFavorites();
+  saveFavorites();
 
   const res = await fetch("data/atlas.json");
   if (!res.ok) throw new Error(`atlas.json load failed (${res.status})`);
@@ -1052,7 +1360,6 @@ async function init() {
   const st = state.data.stats;
   els.headerStats.textContent = `총 ${(st.acupoints || 0).toLocaleString()}혈 · ${st.body_views || 0}개 실사 도판 · ${(st.acupoint_indications || 0).toLocaleString()} 임상적응증 · ${(st.anatomical_relations || 0).toLocaleString()} 해부학 관계 · ${(st.pubmed_evidence || 0).toLocaleString()} PubMed 근거`;
 
-  // Quick symptom chips
   els.quickSymptoms.innerHTML = QUICK_SYMPTOMS.map(
     (s) => `<button class="sym-pill" type="button" data-sym="${s}">${s}</button>`
   ).join("");
@@ -1063,7 +1370,6 @@ async function init() {
     });
   });
 
-  // Control buttons
   $("btn-mode-key").addEventListener("click", () => {
     state.showAllPoints = false;
     $("btn-mode-key").classList.add("active");
@@ -1086,6 +1392,20 @@ async function init() {
     e.currentTarget.classList.toggle("active", state.showLabels);
     updateInverseScaledElements();
   });
+  els.btnBilateral.addEventListener("click", (e) => {
+    state.showBilateral = !state.showBilateral;
+    e.currentTarget.classList.toggle("active", state.showBilateral);
+    renderSvgLayer();
+  });
+  els.footSideGroup.querySelectorAll("[data-foot-side]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.footSideFilter = btn.dataset.footSide;
+      els.footSideGroup.querySelectorAll("[data-foot-side]").forEach((b) => {
+        b.classList.toggle("active", b.dataset.footSide === state.footSideFilter);
+      });
+      renderSvgLayer();
+    });
+  });
   els.meridianFilter.addEventListener("change", (e) => {
     state.meridianFilter = e.target.value;
     if (state.meridianFilter) {
@@ -1095,12 +1415,12 @@ async function init() {
     }
     renderSvgLayer();
   });
-  els.btnClearHighlight.addEventListener("click", () => {
-    state.highlightedCodes.clear();
-    els.searchInput.value = "";
-    els.btnSearchClear.classList.add("hidden");
-    els.btnClearHighlight.classList.add("hidden");
-    renderSvgLayer();
+  els.btnClearHighlight.addEventListener("click", clearHighlightsAndRx);
+  els.btnOrganReset.addEventListener("click", clearHighlightsAndRx);
+
+  // Mobile pane tabs
+  document.querySelectorAll(".mobile-pane-btn").forEach((btn) => {
+    btn.addEventListener("click", () => setMobilePane(btn.dataset.pane));
   });
 
   // Search & Panel Tabs
@@ -1120,7 +1440,15 @@ async function init() {
 
   bindViewportInteractions();
   renderPrescriptionsTab();
-  switchView("body_front", "CV12", false);
+
+  // Deep-link restoration from URL hash (#view=...&point=...)
+  const hashState = parseUrlHash();
+  const initPoint = hashState.point && state.data.points[hashState.point] ? hashState.point : "CV12";
+  const initView =
+    hashState.view && getViewMeta(hashState.view)
+      ? hashState.view
+      : state.data.points[initPoint].coordinates[0].view_code;
+  switchView(initView, initPoint, false);
 }
 
 init().catch((err) => {

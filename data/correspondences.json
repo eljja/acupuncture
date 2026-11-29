@@ -490,6 +490,510 @@
     "note": "전신 슬안혈 ↔ 이혈 무릎(AH4)"
   },
   {
+    "source_code": "EX-HN1",
+    "target_code": "GV20",
+    "relation_type": "synergistic_pair",
+    "target_organ_or_area": "정수리·수면·두통",
+    "note": "사신총(백회 사방 1촌) ↔ 백회 배합"
+  },
+  {
+    "source_code": "EX-HN1",
+    "target_code": "KHT-A33",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "정수리·대뇌",
+    "note": "전신 사신총 ↔ 수지침 A33"
+  },
+  {
+    "source_code": "EX-HN4",
+    "target_code": "BL2",
+    "relation_type": "synergistic_pair",
+    "target_organ_or_area": "눈·안구 피로",
+    "note": "어요 ↔ 찬죽 안구 주위 배합"
+  },
+  {
+    "source_code": "EX-HN4",
+    "target_code": "KHT-E2",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "눈",
+    "note": "전신 어요 ↔ 수지침 E2 (눈 상응점)"
+  },
+  {
+    "source_code": "EX-HN8",
+    "target_code": "LI20",
+    "relation_type": "synergistic_pair",
+    "target_organ_or_area": "코·비염",
+    "note": "상영향(비통) ↔ 영향 비염 특효 배합"
+  },
+  {
+    "source_code": "EX-HN8",
+    "target_code": "FR-NOSE",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "코",
+    "note": "전신 상영향 ↔ 발바닥 코 반사구"
+  },
+  {
+    "source_code": "EX-HN16",
+    "target_code": "HT7",
+    "relation_type": "synergistic_pair",
+    "target_organ_or_area": "불면증",
+    "note": "안면혈 ↔ 신문 숙면 배합"
+  },
+  {
+    "source_code": "EX-HN16",
+    "target_code": "EAR-SUBCORTEX",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "수면·대뇌피질",
+    "note": "전신 안면혈 ↔ 이혈 피질하(AT4)"
+  },
+  {
+    "source_code": "EX-CA1",
+    "target_code": "CV4",
+    "relation_type": "synergistic_pair",
+    "target_organ_or_area": "자궁·생리통",
+    "note": "자궁혈 ↔ 관원 부인과 배합"
+  },
+  {
+    "source_code": "EX-CA1",
+    "target_code": "EAR-UTERUS",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "자궁",
+    "note": "전신 자궁혈 ↔ 이혈 자궁(TF2)"
+  },
+  {
+    "source_code": "EX-B1",
+    "target_code": "BL13",
+    "relation_type": "synergistic_pair",
+    "target_organ_or_area": "기침·천식",
+    "note": "정천 ↔ 폐수 호흡기 배합"
+  },
+  {
+    "source_code": "EX-B1",
+    "target_code": "KHT-A20",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "기관지·천식",
+    "note": "전신 정천 ↔ 수지침 A20"
+  },
+  {
+    "source_code": "EX-B2",
+    "target_code": "BL23",
+    "relation_type": "synergistic_pair",
+    "target_organ_or_area": "척추·요통",
+    "note": "화타협척 ↔ 신수 척추 이완 배합"
+  },
+  {
+    "source_code": "EX-B2",
+    "target_code": "KHT-B14",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "척추",
+    "note": "전신 화타협척 ↔ 수지침 B14"
+  },
+  {
+    "source_code": "EX-B7",
+    "target_code": "BL23",
+    "relation_type": "synergistic_pair",
+    "target_organ_or_area": "허리·요통",
+    "note": "요안 ↔ 신수 허리 배합"
+  },
+  {
+    "source_code": "EX-B7",
+    "target_code": "KHT-I19",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "허리·요추",
+    "note": "전신 요안 ↔ 수지침 I19"
+  },
+  {
+    "source_code": "EX-UE7",
+    "target_code": "KHT-B7",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "급성 요통",
+    "note": "손등 요통점 ↔ 수지침 B7"
+  },
+  {
+    "source_code": "EX-UE8",
+    "target_code": "GB20",
+    "relation_type": "synergistic_pair",
+    "target_organ_or_area": "낙침·뒷목",
+    "note": "외노궁(낙침혈) ↔ 풍지 뒷목 배합"
+  },
+  {
+    "source_code": "EX-UE9",
+    "target_code": "EX-LE10",
+    "relation_type": "synergistic_pair",
+    "target_organ_or_area": "수족냉증·말초순환",
+    "note": "팔사(손가락 사이) ↔ 팔풍(발가락 사이) 말초순환 배합"
+  },
+  {
+    "source_code": "EX-UE10",
+    "target_code": "KHT-A12",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "소화불량",
+    "note": "사봉 ↔ 수지침 A12 소화 배합"
+  },
+  {
+    "source_code": "EX-UE11",
+    "target_code": "KHT-A33",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "두뇌 각성·말초순환",
+    "note": "십선 ↔ 수지침 A33"
+  },
+  {
+    "source_code": "EX-LE2",
+    "target_code": "EX-LE5",
+    "relation_type": "synergistic_pair",
+    "target_organ_or_area": "무릎 관절",
+    "note": "학정 ↔ 슬안 무릎 집중 배합"
+  },
+  {
+    "source_code": "EX-LE2",
+    "target_code": "FR-KNEE-JOINT",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "무릎",
+    "note": "전신 학정 ↔ 발 외측 무릎 반사구"
+  },
+  {
+    "source_code": "EX-LE5",
+    "target_code": "FR-KNEE-JOINT",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "무릎",
+    "note": "전신 슬안 ↔ 발 외측 무릎 반사구"
+  },
+  {
+    "source_code": "LU5",
+    "target_code": "KHT-C5",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "폐·팔꿈치",
+    "note": "전신 척택 ↔ 수지침 C5"
+  },
+  {
+    "source_code": "LU11",
+    "target_code": "KHT-C13",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "폐·인후",
+    "note": "전신 소상 ↔ 수지침 C13"
+  },
+  {
+    "source_code": "LI15",
+    "target_code": "KHT-D12",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "어깨",
+    "note": "전신 견우 ↔ 수지침 D12"
+  },
+  {
+    "source_code": "LI15",
+    "target_code": "FR-SHOULDER-JOINT",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "어깨관절",
+    "note": "전신 견우 ↔ 발 외측 어깨관절 반사구"
+  },
+  {
+    "source_code": "ST2",
+    "target_code": "KHT-E2",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "눈",
+    "note": "전신 사백 ↔ 수지침 E2"
+  },
+  {
+    "source_code": "ST40",
+    "target_code": "KHT-E40",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "담음·가래·어지럼",
+    "note": "전신 풍륭 ↔ 수지침 E40"
+  },
+  {
+    "source_code": "SP4",
+    "target_code": "KHT-F4",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "비위·소화",
+    "note": "전신 공손 ↔ 수지침 F4"
+  },
+  {
+    "source_code": "SP4",
+    "target_code": "PC6",
+    "relation_type": "synergistic_pair",
+    "target_organ_or_area": "위장·흉복부",
+    "note": "공손 + 내관 팔맥교회혈 소화·흉부 배합"
+  },
+  {
+    "source_code": "SP9",
+    "target_code": "FR-LYMPH-LOWER",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "하체 부종·림프",
+    "note": "전신 음릉천 ↔ 발등 하반신 림프 반사구"
+  },
+  {
+    "source_code": "SP10",
+    "target_code": "SP6",
+    "relation_type": "synergistic_pair",
+    "target_organ_or_area": "혈액순환·생리통",
+    "note": "혈해 + 삼음교 부인과 배합"
+  },
+  {
+    "source_code": "SI3",
+    "target_code": "KHT-H2",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "목·허리",
+    "note": "전신 후계 ↔ 수지침 H2"
+  },
+  {
+    "source_code": "SI11",
+    "target_code": "KHT-H7",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "견갑·어깨",
+    "note": "전신 천종 ↔ 수지침 H7"
+  },
+  {
+    "source_code": "BL2",
+    "target_code": "FR-EYE",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "눈·이마",
+    "note": "전신 찬죽 ↔ 발바닥 눈 반사구"
+  },
+  {
+    "source_code": "BL10",
+    "target_code": "KHT-I2",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "후두·뒷목",
+    "note": "전신 천주 ↔ 수지침 I2"
+  },
+  {
+    "source_code": "BL13",
+    "target_code": "KHT-C1",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "폐·호흡기",
+    "note": "전신 폐수 ↔ 수지침 C1"
+  },
+  {
+    "source_code": "BL13",
+    "target_code": "FR-LUNG",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "폐·기관지",
+    "note": "전신 폐수 ↔ 발볼 폐 반사구"
+  },
+  {
+    "source_code": "BL18",
+    "target_code": "KHT-I16",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "간·등",
+    "note": "전신 간수 ↔ 수지침 I16"
+  },
+  {
+    "source_code": "BL21",
+    "target_code": "KHT-A12",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "위장",
+    "note": "전신 위수 ↔ 수지침 A12"
+  },
+  {
+    "source_code": "BL25",
+    "target_code": "KHT-I21",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "하부 요통·대장",
+    "note": "전신 대장수 ↔ 수지침 I21"
+  },
+  {
+    "source_code": "BL57",
+    "target_code": "BL40",
+    "relation_type": "synergistic_pair",
+    "target_organ_or_area": "종아리·요통",
+    "note": "승산 + 위중 하지·허리 배합"
+  },
+  {
+    "source_code": "KI6",
+    "target_code": "HT7",
+    "relation_type": "synergistic_pair",
+    "target_organ_or_area": "불면증",
+    "note": "조해 + 신문 불면 배합"
+  },
+  {
+    "source_code": "PC8",
+    "target_code": "KHT-A16",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "심포·피로회복",
+    "note": "전신 노궁 ↔ 수지침 A16"
+  },
+  {
+    "source_code": "GB41",
+    "target_code": "KHT-M31",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "편두통·이명",
+    "note": "전신 족임읍 ↔ 수지침 M31"
+  },
+  {
+    "source_code": "GB41",
+    "target_code": "TE5",
+    "relation_type": "synergistic_pair",
+    "target_organ_or_area": "편두통",
+    "note": "족임읍 + 외관 편두통 대표 배합"
+  },
+  {
+    "source_code": "GV26",
+    "target_code": "KHT-A28",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "인중·각성",
+    "note": "전신 인중 ↔ 수지침 A28"
+  },
+  {
+    "source_code": "FR-BLADDER",
+    "target_code": "KHT-A3",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "방광·배뇨",
+    "note": "발바닥 방광 반사구 ↔ 수지침 A3 (방광모혈)"
+  },
+  {
+    "source_code": "FR-SMALL-INTESTINE",
+    "target_code": "KHT-A4",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "소장",
+    "note": "발바닥 소장 반사구 ↔ 수지침 A4 (소장모혈)"
+  },
+  {
+    "source_code": "FR-NOSE",
+    "target_code": "KHT-A28",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "코·비염",
+    "note": "발바닥 코 반사구 ↔ 수지침 A28"
+  },
+  {
+    "source_code": "FR-PITUITARY",
+    "target_code": "EAR-ENDOCRINE",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "호르몬·내분비",
+    "note": "발바닥 뇌하수체 반사구 ↔ 이혈 내분비(CO18)"
+  },
+  {
+    "source_code": "FR-THYROID",
+    "target_code": "EAR-ENDOCRINE",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "갑상선·대사",
+    "note": "발바닥 갑상선 반사구 ↔ 이혈 내분비(CO18)"
+  },
+  {
+    "source_code": "FR-ADRENAL",
+    "target_code": "EAR-ADRENAL",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "부신·피로·알레르기",
+    "note": "발바닥 부신 반사구 ↔ 이혈 부신점"
+  },
+  {
+    "source_code": "FR-LYMPH-UPPER",
+    "target_code": "EAR-WIND-STREAM",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "면역·알레르기",
+    "note": "발등 상반신 림프 ↔ 이혈 풍계(알레르기점)"
+  },
+  {
+    "source_code": "EAR-SYMPATHETIC",
+    "target_code": "PC6",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "자율신경",
+    "note": "이혈 교감 ↔ 전신 내관(PC6)"
+  },
+  {
+    "source_code": "EAR-HUNGER",
+    "target_code": "ST36",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "식욕·위장 대사",
+    "note": "이혈 기점(식욕억제) ↔ 전신 족삼리"
+  },
+  {
+    "source_code": "EAR-HYPERTENSION-POINT",
+    "target_code": "LI11",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "혈압 관리",
+    "note": "이혈 강압점 ↔ 전신 곡지"
+  },
+  {
+    "source_code": "EAR-HYPERTENSION-GROOVE",
+    "target_code": "GB20",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "혈압·상열감",
+    "note": "이혈 강압구 ↔ 전신 풍지"
+  },
+  {
+    "source_code": "EAR-OCCIPUT",
+    "target_code": "KHT-B24",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "후두·멀미",
+    "note": "이혈 침(AT3) ↔ 수지침 B24"
+  },
+  {
+    "source_code": "KHT-A1",
+    "target_code": "CV4",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "하초·원기",
+    "note": "수지침 A1 ↔ 전신 관원"
+  },
+  {
+    "source_code": "KHT-A8",
+    "target_code": "ST25",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "배꼽·복부",
+    "note": "수지침 A8 ↔ 전신 천추"
+  },
+  {
+    "source_code": "KHT-A14",
+    "target_code": "CV12",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "명치·심위",
+    "note": "수지침 A14 ↔ 전신 중완"
+  },
+  {
+    "source_code": "KHT-A16",
+    "target_code": "HT7",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "심장",
+    "note": "수지침 A16 ↔ 전신 신문"
+  },
+  {
+    "source_code": "KHT-A20",
+    "target_code": "LU1",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "기관지·폐",
+    "note": "수지침 A20 ↔ 전신 중부"
+  },
+  {
+    "source_code": "KHT-D1",
+    "target_code": "LI4",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "대장·치통",
+    "note": "수지침 D1 ↔ 전신 합곡"
+  },
+  {
+    "source_code": "KHT-E8",
+    "target_code": "GB20",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "뇌혈류·두통",
+    "note": "수지침 E8 ↔ 전신 풍지"
+  },
+  {
+    "source_code": "KHT-E45",
+    "target_code": "ST36",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "위장·급체",
+    "note": "수지침 E45 ↔ 전신 족삼리"
+  },
+  {
+    "source_code": "KHT-F19",
+    "target_code": "SP4",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "비장·췌장",
+    "note": "수지침 F19 ↔ 전신 공손"
+  },
+  {
+    "source_code": "KHT-G15",
+    "target_code": "HT7",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "심장·순환",
+    "note": "수지침 G15 ↔ 전신 신문"
+  },
+  {
+    "source_code": "KHT-J23",
+    "target_code": "BL23",
+    "relation_type": "organ_reflex",
+    "target_organ_or_area": "신장",
+    "note": "수지침 J23 (신모혈) ↔ 전신 신수"
+  },
+  {
     "source_code": "BL6",
     "target_code": "BL8",
     "relation_type": "near_acupoint",
