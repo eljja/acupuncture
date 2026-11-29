@@ -518,8 +518,8 @@
     "coordinates": [
       {
         "view_code": "body_back",
-        "x": 0.44,
-        "y": 0.14,
+        "x": 0.444,
+        "y": 0.1358,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "안면"
@@ -1057,8 +1057,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.6,
-        "y": 0.85,
+        "x": 0.595,
+        "y": 0.835,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "중천"
@@ -1098,8 +1098,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.5,
-        "y": 0.29,
+        "x": 0.488,
+        "y": 0.335,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "중괴"
@@ -1134,8 +1134,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.84,
-        "y": 0.54,
+        "x": 0.785,
+        "y": 0.485,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "대골공"
@@ -1170,8 +1170,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.19,
-        "y": 0.34,
+        "x": 0.238,
+        "y": 0.411,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "소골공"
@@ -1211,8 +1211,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.58,
-        "y": 0.65,
+        "x": 0.575,
+        "y": 0.665,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "요통점"
@@ -1247,8 +1247,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.59,
-        "y": 0.54,
+        "x": 0.575,
+        "y": 0.555,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "외노궁(낙침혈)"
@@ -1288,8 +1288,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.5,
-        "y": 0.29,
+        "x": 0.494,
+        "y": 0.305,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "사봉"

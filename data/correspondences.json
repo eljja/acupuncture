@@ -770,25 +770,11 @@
     "note": "전신 폐수 ↔ 발볼 폐 반사구"
   },
   {
-    "source_code": "BL18",
-    "target_code": "KHT-I16",
-    "relation_type": "kht_equivalent",
-    "target_organ_or_area": "간·등",
-    "note": "전신 간수 ↔ 수지침 I16"
-  },
-  {
     "source_code": "BL21",
     "target_code": "KHT-A12",
     "relation_type": "organ_reflex",
     "target_organ_or_area": "위장",
     "note": "전신 위수 ↔ 수지침 A12"
-  },
-  {
-    "source_code": "BL25",
-    "target_code": "KHT-I21",
-    "relation_type": "kht_equivalent",
-    "target_organ_or_area": "하부 요통·대장",
-    "note": "전신 대장수 ↔ 수지침 I21"
   },
   {
     "source_code": "BL57",
@@ -992,6 +978,41 @@
     "relation_type": "organ_reflex",
     "target_organ_or_area": "신장",
     "note": "수지침 J23 (신모혈) ↔ 전신 신수"
+  },
+  {
+    "source_code": "BL13",
+    "target_code": "KHT-I10",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "폐·등",
+    "note": "전신 폐수 ↔ 수지침 I10 (폐 기유혈)"
+  },
+  {
+    "source_code": "BL18",
+    "target_code": "KHT-I14",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "간·등",
+    "note": "전신 간수 ↔ 수지침 I14 (간 기유혈)"
+  },
+  {
+    "source_code": "BL21",
+    "target_code": "KHT-I17",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "위장·등",
+    "note": "전신 위수 ↔ 수지침 I17 (위 기유혈)"
+  },
+  {
+    "source_code": "BL25",
+    "target_code": "KHT-I20",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "하부 요통·대장",
+    "note": "전신 대장수 ↔ 수지침 I20 (대장 기유혈)"
+  },
+  {
+    "source_code": "BL27",
+    "target_code": "KHT-I21",
+    "relation_type": "kht_equivalent",
+    "target_organ_or_area": "소장·천골·하부 요통",
+    "note": "전신 소장수 ↔ 수지침 I21 (소장 기유혈)"
   },
   {
     "source_code": "BL6",

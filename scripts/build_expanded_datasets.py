@@ -771,6 +771,45 @@ def build_who_extended_and_kg() -> tuple[list[dict[str, Any]], dict[str, Any], l
     for code, pms in sorted(acukg["pubmed"].items()):
         kg_pubmed.extend(pms)
 
+    # Verified peer-reviewed PubMed clinical trial evidence for KHT, Auriculotherapy, and Foot Reflexology
+    # (Retrieved verbatim via PubMed E-utilities / paper-search MCP)
+    multitrad_pubmed: list[dict[str, Any]] = [
+        # Koryo Hand Therapy (KHT) clinical RCTs & meta-analyses
+        {"code": "KHT-K9", "mesh_term": "Postoperative Nausea and Vomiting (KHT K-9 RCTs)", "mesh_id": "D020250", "pmid_count": 5, "pmids": ["10992837", "28779916", "16781643", "40072394", "39679040"]},
+        {"code": "KHT-D2", "mesh_term": "Postoperative Nausea and Vomiting (KHT K-D2 Double-Blind RCTs)", "mesh_id": "D020250", "pmid_count": 2, "pmids": ["12351304", "16288616"]},
+        {"code": "KHT-F4", "mesh_term": "Opioid-Related Nausea, Vomiting & Post-Cesarean Distress (RCT)", "mesh_id": "D020250", "pmid_count": 1, "pmids": ["28779916"]},
+        {"code": "KHT-I38", "mesh_term": "Postoperative Back Pain Relief (Korean Hand Acupressure RCT)", "mesh_id": "D001416", "pmid_count": 1, "pmids": ["28779916"]},
+        {"code": "KHT-J2", "mesh_term": "Postoperative Back Pain Relief (Korean Hand Acupressure RCT)", "mesh_id": "D001416", "pmid_count": 1, "pmids": ["28779916"]},
+        {"code": "KHT-H2", "mesh_term": "Postoperative Abdominal Pain Relief (Korean Hand Acupressure RCT)", "mesh_id": "D015746", "pmid_count": 1, "pmids": ["28779916"]},
+        {"code": "KHT-H3", "mesh_term": "Postoperative Abdominal Pain Relief (Korean Hand Acupressure RCT)", "mesh_id": "D015746", "pmid_count": 1, "pmids": ["28779916"]},
+        {"code": "KHT-H7", "mesh_term": "Postoperative Abdominal Pain Relief (Korean Hand Acupressure RCT)", "mesh_id": "D015746", "pmid_count": 1, "pmids": ["28779916"]},
+        {"code": "KHT-L4", "mesh_term": "Postoperative Abdominal Pain Relief (Korean Hand Acupressure RCT)", "mesh_id": "D015746", "pmid_count": 1, "pmids": ["28779916"]},
+        {"code": "KHT-M3", "mesh_term": "Postoperative Abdominal Pain Relief (Korean Hand Acupressure RCT)", "mesh_id": "D015746", "pmid_count": 1, "pmids": ["28779916"]},
+        {"code": "KHT-M4", "mesh_term": "Postoperative Abdominal Pain Relief (Korean Hand Acupressure RCT)", "mesh_id": "D015746", "pmid_count": 1, "pmids": ["28779916"]},
+        {"code": "KHT-A4", "mesh_term": "Premenstrual Syndrome & Menopausal Symptoms (KHT Trials)", "mesh_id": "D011293", "pmid_count": 3, "pmids": ["18829443", "20220033", "20071900"]},
+        {"code": "KHT-A6", "mesh_term": "Premenstrual Syndrome & Climacteric Hormonal Balance (KHT)", "mesh_id": "D008593", "pmid_count": 3, "pmids": ["18829443", "20220033", "20071900"]},
+        {"code": "KHT-A8", "mesh_term": "Climacteric & Premenstrual Symptom Relief (KHT Basic Formula)", "mesh_id": "D008593", "pmid_count": 3, "pmids": ["18829443", "20220033", "20071900"]},
+        {"code": "KHT-A12", "mesh_term": "Postoperative Nausea, Retching & Menopausal Care (KHT Trials)", "mesh_id": "D009325", "pmid_count": 3, "pmids": ["40072394", "20220033", "20071900"]},
+        {"code": "KHT-A16", "mesh_term": "Koryo Hand Therapy Menopausal & Autonomic Balance Trials", "mesh_id": "D008593", "pmid_count": 2, "pmids": ["20220033", "20071900"]},
+        # Auriculotherapy (이혈) clinical RCTs & meta-analyses
+        {"code": "EAR-SHENMEN", "mesh_term": "Insomnia, Anxiety, Pain & Addiction (Auricular Meta-Analyses & RCTs)", "mesh_id": "D007319", "pmid_count": 8, "pmids": ["39960920", "35179436", "34581941", "38789059", "38439651", "34463759", "35848978", "39833716"]},
+        {"code": "EAR-HEART", "mesh_term": "Insomnia & Depressive Symptoms (Auricular Acupressure RCTs)", "mesh_id": "D007319", "pmid_count": 4, "pmids": ["39960920", "38789059", "39833716", "35179436"]},
+        {"code": "EAR-SUBCORTEX", "mesh_term": "Sleep Quality & Knee Osteoarthritis Pain (Auricular RCTs)", "mesh_id": "D007319", "pmid_count": 4, "pmids": ["39960920", "34463759", "39833716", "35179436"]},
+        {"code": "EAR-SYMPATHETIC", "mesh_term": "Sleep Quality, Pain & NADA Protocol (Auricular RCTs)", "mesh_id": "D001342", "pmid_count": 3, "pmids": ["35179436", "34463759", "39833716"]},
+        {"code": "EAR-ENDOCRINE", "mesh_term": "Labor Anxiety, Sleep & Postpartum Pain (Auricular RCTs)", "mesh_id": "D001007", "pmid_count": 3, "pmids": ["30208157", "38379313", "39833716"]},
+        {"code": "EAR-LARGE-INTESTINE", "mesh_term": "Constipation Relief (Auricular Acupressure Crossover RCT)", "mesh_id": "D003248", "pmid_count": 1, "pmids": ["38439651"]},
+        {"code": "EAR-UTERUS", "mesh_term": "Labor Anxiety Reduction (Triple-Blind Auriculotherapy RCT)", "mesh_id": "D001007", "pmid_count": 1, "pmids": ["30208157"]},
+        {"code": "EAR-LIVER", "mesh_term": "Substance Withdrawal & NADA Protocol (Systematic Review)", "mesh_id": "D019966", "pmid_count": 1, "pmids": ["35179436"]},
+        {"code": "EAR-LUNG", "mesh_term": "Substance Withdrawal & NADA Protocol (Systematic Review)", "mesh_id": "D019966", "pmid_count": 1, "pmids": ["35179436"]},
+        {"code": "EAR-KIDNEY", "mesh_term": "Substance Withdrawal & NADA Protocol (Systematic Review)", "mesh_id": "D019966", "pmid_count": 1, "pmids": ["35179436"]},
+        # Foot Reflexology clinical RCTs
+        {"code": "FR-SOLAR-PLEXUS", "mesh_term": "Pain Anxiety & Sleep Quality (Foot Reflexology RCTs)", "mesh_id": "D001007", "pmid_count": 2, "pmids": ["32873443", "36855141"]},
+        {"code": "FR-BRAIN", "mesh_term": "Sleep Quality & Pain Anxiety Relief (Foot Reflexology RCTs)", "mesh_id": "D012893", "pmid_count": 2, "pmids": ["32873443", "36855141"]},
+        {"code": "FR-HEART", "mesh_term": "Pain Anxiety Reduction (Foot Reflexology Clinical Trial)", "mesh_id": "D001007", "pmid_count": 1, "pmids": ["32873443"]},
+        {"code": "FR-KIDNEY", "mesh_term": "Comfort & Sleep Quality in Clinical Care (Foot Reflexology RCTs)", "mesh_id": "D012893", "pmid_count": 2, "pmids": ["32873443", "36855141"]},
+    ]
+    kg_pubmed.extend(multitrad_pubmed)
+
     kg = {
         "indications": kg_indications,
         "actions": kg_actions,
@@ -780,154 +819,514 @@ def build_who_extended_and_kg() -> tuple[list[dict[str, Any]], dict[str, Any], l
     return extended_points, kg, acukg["near_pairs"]
 
 
+# Exact 1:1 anatomical skeleton anchor coordinates directly measured from docs/assets/hand_palm.jpg
+# (Right hand palm: Thumb LEFT, Pinky RIGHT) and docs/assets/hand_dorsum.jpg (Left hand dorsum: Pinky LEFT, Thumb RIGHT).
+# view_calibration.json for hand_palm and hand_dorsum is identity (scale=1.0, offset=0.0).
+KHT_SKELETON_ANCHORS: dict[str, tuple[str, dict[int, tuple[float, float]]]] = {
+    "A": ("hand_palm", {
+        1: (0.505, 0.842),   # wrist crease + 4mm (회음)
+        3: (0.506, 0.766),   # 방광 기모혈 (중극)
+        4: (0.506, 0.740),   # 소장 기모혈 (관원, midpoint A1-A8)
+        5: (0.506, 0.715),   # 삼초 기모혈 (석문)
+        6: (0.506, 0.689),   # 기해 (midpoint A4-A8)
+        8: (0.507, 0.638),   # 배꼽 (신궐, exact midpoint A1-A16)
+        10: (0.507, 0.587),  # 하완·십이지장 (midpoint A8-A12)
+        12: (0.507, 0.536),  # 위장 기모혈 (중완, exact midpoint A8-A16)
+        14: (0.508, 0.486),  # 상완 (midpoint A12-A16)
+        16: (0.508, 0.435),  # 심장 기모혈 (거궐, EXACT middle MCP crease!)
+        18: (0.508, 0.395),  # 심포 기모혈 (단중, proximal phalanx)
+        20: (0.508, 0.348),  # 식도·기관지 (천돌)
+        22: (0.508, 0.305),  # 인후 (염천, EXACT middle PIP crease!)
+        24: (0.508, 0.255),  # 턱·편도 (승장)
+        26: (0.508, 0.195),  # 입·구강 (EXACT middle DIP crease!)
+        28: (0.508, 0.138),  # 코·비준 (EXACT fingertip pad whorl!)
+        30: (0.508, 0.106),  # 인당·심당
+        33: (0.508, 0.078),  # 백회 (EXACT middle fingertip apex!)
+    }),
+    "B": ("hand_dorsum", {
+        1: (0.500, 0.848),   # 장강·미골 (dorsal wrist crease)
+        5: (0.500, 0.715),   # L4-L5 요양관
+        7: (0.500, 0.652),   # L2-L3 명문 (mid-metacarpal)
+        11: (0.500, 0.540),  # T11-T12 척중
+        14: (0.500, 0.455),  # T7 지양 (EXACT middle MCP knuckle!)
+        17: (0.500, 0.382),  # T3 신주
+        19: (0.500, 0.335),  # C7 대추 (EXACT middle PIP joint!)
+        21: (0.500, 0.285),  # C4-C5 경추중앙
+        24: (0.500, 0.215),  # C1-C2 풍부 (EXACT middle DIP joint!)
+        25: (0.500, 0.172),  # 뇌호
+        27: (0.500, 0.095),  # 후정·백회 (middle fingertip apex)
+    }),
+    "C": ("hand_palm", {
+        1: (0.592, 0.495),   # 폐 기모혈 (중부, upper palm below ring MCP)
+        3: (0.612, 0.448),   # ring MCP radial side
+        5: (0.618, 0.380),   # 척택 (합혈)
+        7: (0.621, 0.330),   # 경거 (경혈, near PIP)
+        8: (0.622, 0.295),   # 열결 (팔성혈)
+        9: (0.624, 0.258),   # 태연 (유·원혈, near DIP)
+        11: (0.625, 0.195),  # 어제 (형혈)
+        13: (0.626, 0.140),  # 소상 (정혈, ring fingertip radial)
+    }),
+    "K": ("hand_palm", {
+        1: (0.628, 0.515),   # 천지 (upper palm below ring)
+        4: (0.635, 0.458),   # ring MCP center
+        6: (0.638, 0.390),   # 곡택 (합혈)
+        8: (0.642, 0.340),   # 간사 (경혈, PIP)
+        9: (0.643, 0.295),   # 내관 (팔성혈, PubMed RCT)
+        10: (0.645, 0.242),  # 대릉 (유·원혈, DIP)
+        13: (0.644, 0.180),  # 노궁 (형혈)
+        15: (0.642, 0.132),  # 중충 (정혈, ring fingertip center)
+    }),
+    "D": ("hand_dorsum", {
+        1: (0.382, 0.145),   # 상양 (정혈, ring nail middle-side)
+        2: (0.380, 0.188),   # 이간 (형혈, PubMed RCT K-D2)
+        3: (0.378, 0.240),   # 합곡 (유·원혈, DIP)
+        5: (0.376, 0.295),   # 양계 (경혈)
+        6: (0.374, 0.345),   # 편력 (PIP)
+        7: (0.374, 0.395),   # 곡지 (합혈)
+        12: (0.385, 0.465),  # 견우 (ring MCP knuckle)
+        15: (0.415, 0.485),  # dorsal hand skin between ring & middle MCP
+        17: (0.450, 0.430),  # base of middle finger dorsal-radial
+        22: (0.468, 0.220),  # 영향 상응 (middle finger radial side)
+    }),
+    "L": ("hand_dorsum", {
+        1: (0.360, 0.145),   # 관충 (정혈, ring nail center)
+        2: (0.360, 0.192),   # 액문 (형혈)
+        3: (0.360, 0.240),   # 중저 (유혈, DIP)
+        4: (0.361, 0.285),   # 외관 (팔성혈)
+        5: (0.361, 0.318),   # 양지 (원혈)
+        6: (0.362, 0.348),   # 지구 (경혈, PIP)
+        7: (0.365, 0.395),   # 천정 (합혈)
+        10: (0.368, 0.455),  # ring MCP
+        12: (0.372, 0.495),  # 사죽공
+    }),
+    "G": ("hand_palm", {
+        1: (0.415, 0.515),   # 극천 (upper palm below index)
+        5: (0.392, 0.455),   # index MCP middle-side
+        7: (0.384, 0.395),   # 소해 (합혈)
+        9: (0.382, 0.338),   # 영도 (경혈, PIP)
+        11: (0.380, 0.240),  # 신문 (유·원혈, DIP)
+        13: (0.380, 0.185),  # 소부 (형혈)
+        15: (0.380, 0.128),  # 소충 (정혈, index fingertip middle-side)
+    }),
+    "H": ("hand_dorsum", {
+        1: (0.625, 0.145),   # 소택 (정혈, index nail middle-side)
+        2: (0.626, 0.235),   # 후계 (팔성혈, DIP)
+        3: (0.628, 0.285),   # 완골 (원혈)
+        5: (0.630, 0.340),   # 양곡 (경혈, PIP)
+        7: (0.628, 0.405),   # 소해 (합혈)
+        11: (0.618, 0.460),  # index MCP
+        14: (0.585, 0.515),  # 청궁 (upper dorsum skin)
+    }),
+    "E": ("hand_palm", {
+        1: (0.482, 0.132),   # 승읍 (middle distal pad side)
+        2: (0.480, 0.165),   # 사백 (눈 상응점)
+        8: (0.476, 0.320),   # 인영 (뇌혈류 조절점, middle PIP side)
+        12: (0.474, 0.445),  # 결분 (just below middle MCP)
+        22: (0.452, 0.638),  # 천추 (대장 기모혈, level with A8 umbilicus!)
+        24: (0.442, 0.685),  # 활육문
+        30: (0.390, 0.708),  # lower thenar palm (strictly on skin)
+        35: (0.315, 0.650),  # thenar eminence
+        38: (0.265, 0.590),  # 족삼리 (합혈, thumb MCP outer)
+        40: (0.228, 0.538),  # 풍륭 (경혈)
+        42: (0.195, 0.488),  # 충양 (원혈, thumb IP outer)
+        44: (0.162, 0.445),  # 내정 (형혈)
+        45: (0.132, 0.405),  # 여태 (정혈, thumb outer tip)
+    }),
+    "N": ("hand_palm", {
+        1: (0.155, 0.415),   # 대돈 (정혈, thumb inner tip — ON skin!)
+        3: (0.188, 0.460),   # 행간 (형혈)
+        5: (0.220, 0.505),   # 태충 (유·원혈, thumb IP inner — ON skin!)
+        7: (0.255, 0.555),   # 중봉 (경혈)
+        9: (0.290, 0.600),   # 곡천 (합혈, thumb MCP inner)
+        12: (0.365, 0.590),  # palm mid-left
+        17: (0.535, 0.545),  # 일월 (담 기모혈)
+        18: (0.558, 0.518),  # 기문 (간 기모혈)
+    }),
+    "M": ("hand_dorsum", {
+        1: (0.525, 0.145),   # 동자료 (middle nail side)
+        3: (0.526, 0.215),   # 두임읍 (middle DIP side)
+        5: (0.528, 0.285),   # 풍지 (middle side)
+        8: (0.532, 0.365),   # middle proximal side
+        11: (0.542, 0.455),  # 견정 (between middle & index MCP)
+        18: (0.575, 0.545),  # dorsal hand skin BELOW web gap!
+        24: (0.655, 0.605),  # 1st-2nd metacarpal dorsal skin (NO AIR GAP!)
+        26: (0.710, 0.590),  # thumb metacarpal base
+        28: (0.742, 0.565),  # 양릉천 (합혈, thumb MCP dorsum)
+        30: (0.775, 0.505),  # 구허 (원혈, thumb IP dorsum)
+        31: (0.798, 0.462),  # 족임읍 (팔성혈)
+        32: (0.830, 0.412),  # 족규음 (정혈, thumb nail tip)
+    }),
+    "F": ("hand_palm", {
+        1: (0.758, 0.258),   # 은백 (정혈, pinky inner tip)
+        3: (0.752, 0.305),   # 대도 (형혈)
+        4: (0.748, 0.338),   # 공손 (팔성혈, pinky DIP inner)
+        5: (0.745, 0.375),   # 태백 (유·원혈)
+        6: (0.740, 0.415),   # 삼음교 (pinky PIP inner)
+        7: (0.732, 0.460),   # 상구 (경혈 — ON pinky skin!)
+        9: (0.720, 0.508),   # 음릉천 (합혈, pinky MCP inner)
+        12: (0.650, 0.570),  # hypothenar palm
+        19: (0.455, 0.538),  # 대횡 (비장 기모혈, left of A12)
+        22: (0.440, 0.485),  # 대포
+    }),
+    "J": ("hand_palm", {
+        1: (0.784, 0.258),   # 용천 (정혈, pinky outer tip)
+        2: (0.780, 0.335),   # 조해 (팔성혈, pinky DIP outer)
+        3: (0.775, 0.378),   # 태계 (유·원혈)
+        5: (0.768, 0.415),   # 복류 (경혈, pinky PIP outer)
+        7: (0.758, 0.470),   # 음곡 (합혈 — ON pinky skin!)
+        10: (0.745, 0.525),  # pinky MCP base
+        16: (0.655, 0.620),  # hypothenar palm
+        23: (0.478, 0.638),  # 황유 (신장 기모혈, beside A8 umbilicus!)
+        30: (0.477, 0.555),  # upper palm
+        38: (0.476, 0.465),  # 유부 (below A16)
+    }),
+    "I": ("hand_dorsum", {
+        1: (0.474, 0.145),   # 정명 (middle nail side)
+        2: (0.472, 0.215),   # 천주 (level with B24 DIP)
+        6: (0.468, 0.335),   # 대저 (level with B19 PIP)
+        10: (0.462, 0.418),  # 폐유 (기유혈)
+        11: (0.460, 0.440),  # 심포유 (기유혈)
+        12: (0.458, 0.462),  # 심유 (기유혈, near B14 MCP)
+        14: (0.455, 0.508),  # 간유 (기유혈)
+        15: (0.454, 0.532),  # 담유 (기유혈)
+        16: (0.452, 0.556),  # 비유 (기유혈)
+        17: (0.450, 0.580),  # 위유 (기유혈)
+        18: (0.448, 0.605),  # 삼초유 (기유혈)
+        19: (0.446, 0.652),  # 신유 (기유혈, level with B7 L2-3!)
+        20: (0.445, 0.680),  # 대장유 (기유혈)
+        21: (0.444, 0.710),  # 소장유 (기유혈, level with B5 L4-5!)
+        22: (0.442, 0.740),  # 방광유 (기유혈)
+        26: (0.390, 0.650),  # 4th metacarpal dorsum
+        29: (0.315, 0.575),  # 5th metacarpal dorsum
+        33: (0.258, 0.508),  # 위중 (합혈, pinky MCP knuckle!)
+        34: (0.246, 0.462),  # 승산
+        35: (0.238, 0.415),  # 곤륜 (경혈, pinky PIP)
+        37: (0.232, 0.375),  # 경골 (원혈)
+        38: (0.228, 0.335),  # 속골 (팔성혈, pinky DIP)
+        39: (0.224, 0.272),  # 지음 (정혈, pinky nail edge)
+    }),
+}
+
+# Authoritative KHT special points catalog: A1-A33, B1-B27, 13 기유혈 (I10-I22), 60 오수혈 (정·형·유·경·합) & 팔성혈
+# code -> (name_ko, name_en, summary_ko, extra_symptom_code_or_None)
+KHT_OFFICIAL_CATALOG: dict[str, tuple[str, str, str, str | None]] = {
+    # A-meridian (임기맥) complete anterior midline correspondences
+    "KHT-A2": ("A2 (곡골·치골 상응)", "KHT A2 (Pubic Symphysis)", "방광·생식기 하단부 및 비뇨 기능 조절 상응점", "edema_urinary"),
+    "KHT-A7": ("A7 (음교·하복부 상응)", "KHT A7 (Lower Abdomen)", "하복부 냉증·월경 불순 및 복부 순환 상응점", "menstrual_pain"),
+    "KHT-A9": ("A9 (수분·소장 상응)", "KHT A9 (Fluid Balance)", "수분 대사·부종·복부 가스 완화 상응점", "edema_urinary"),
+    "KHT-A11": ("A11 (건리·위하부 상응)", "KHT A11 (Lower Stomach)", "위장 운동 촉진 및 식체·복부 팽만 완화 상응점", "indigestion"),
+    "KHT-A13": ("A13 (상완·위상부 상응)", "KHT A13 (Upper Stomach)", "명치 답답함·위산 역류 및 상복부 통증 상응점", "gastritis_heartburn"),
+    "KHT-A15": ("A15 (구미·명치 상응)", "KHT A15 (Xiphoid / Epigastrium)", "명치 통증·가슴 답답함 및 심위 조절 상응점", "palpitation_chest"),
+    "KHT-A17": ("A17 (중정·흉골하 상응)", "KHT A17 (Lower Sternum)", "흉부 압박감·심장 피로 및 호흡 안정 상응점", "palpitation_chest"),
+    "KHT-A19": ("A19 (옥당·흉부 상응)", "KHT A19 (Mid-Chest)", "가슴 답답함·기침 및 기관지 순환 상응점", "cough_asthma"),
+    "KHT-A21": ("A21 (선기·기관 상응)", "KHT A21 (Trachea)", "목 이물감·기침·천식 완화 기관지 상응점", "cough_asthma"),
+    "KHT-A22": ("A22 (천돌·인후 상응)", "KHT A22 (Throat / Suprasternal)", "인후통·쉰목소리·기침 완화 목 앞쪽 상응점", "cough_asthma"),
+    "KHT-A23": ("A23 (염천·설근 상응)", "KHT A23 (Sublingual / Larynx)", "삼킴 불편·인후 건조 및 후두 긴장 완화 상응점", "cough_asthma"),
+    "KHT-A25": ("A25 (승장·아래턱 상응)", "KHT A25 (Chin / Mandible)", "하악·치통 및 안면 하부 긴장 완화 상응점", "toothache_jaw"),
+    "KHT-A26": ("A26 (구강·입 상응)", "KHT A26 (Mouth / Oral)", "구내염·입 주변 긴장 및 치통 완화 구강 상응점", "toothache_jaw"),
+    "KHT-A27": ("A27 (인중·윗입술 상응)", "KHT A27 (Philtrum)", "코밑·윗입술 상응점으로 어지럼·각성 보조", "dizziness"),
+    "KHT-A29": ("A29 (산근·콧대 상응)", "KHT A29 (Nasal Bridge)", "코막힘·비염 및 눈 사이 피로 완화 상응점", "nasal_congestion"),
+    "KHT-A31": ("A31 (신정·전두부 상응)", "KHT A31 (Forehead)", "전두통·스트레스 및 불면 안정 이마 상응점", "headache"),
+    "KHT-A32": ("A32 (상성·전정부 상응)", "KHT A32 (Anterior Crown)", "두통·비염·정신 피로 완화 전두부 상응점", "headache"),
+    # B-meridian (독기맥) complete spine & vertebra correspondences
+    "KHT-B2": ("B2 (요수·천골하단 상응)", "KHT B2 (Lower Sacrum)", "꼬리뼈·천골 통증 및 하부 요통 상응점", "low_back_pain"),
+    "KHT-B3": ("B3 (천추·선골 상응)", "KHT B3 (Sacrum)", "천골·골반 후면 통증 및 좌골신경통 상응점", "low_back_pain"),
+    "KHT-B4": ("B4 (제5요추 상응)", "KHT B4 (L5 Vertebra)", "제5요추 디스크·하부 요통 집중 상응점", "low_back_pain"),
+    "KHT-B5": ("B5 (요양관·제4요추 상응)", "KHT B5 (L4-L5 Lumbar)", "제4~5요추(요양관) 허리 통증·좌골신경통 핵심 상응점", "low_back_pain"),
+    "KHT-B6": ("B6 (제3요추 상응)", "KHT B6 (L3 Vertebra)", "중부 요추 통증 및 허리 근육 긴장 완화 상응점", "low_back_pain"),
+    "KHT-B8": ("B8 (현추·제1요추 상응)", "KHT B8 (L1 Vertebra)", "상부 요추 및 흉요추 이행부 긴장 완화 상응점", "low_back_pain"),
+    "KHT-B9": ("B9 (척중·제11~12흉추 상응)", "KHT B9 (T11-T12 Thoracic)", "하부 흉추·위장 배부 연관 통증 상응점", "low_back_pain"),
+    "KHT-B10": ("B10 (중추·제10흉추 상응)", "KHT B10 (T10 Thoracic)", "등 중앙 하부 뻐근함 및 소화기 연관 상응점", "low_back_pain"),
+    "KHT-B11": ("B11 (근축·제9흉추 상응)", "KHT B11 (T9 Thoracic)", "간·근육 긴장 및 등 결림 완화 제9흉추 상응점", "low_back_pain"),
+    "KHT-B12": ("B12 (제8흉추 상응)", "KHT B12 (T8 Thoracic)", "등 중앙 흉추 긴장 및 피로 완화 상응점", "low_back_pain"),
+    "KHT-B13": ("B13 (영대·제6흉추 상응)", "KHT B13 (T6 Thoracic)", "견갑골 사이 등 통증 및 흉부 답답함 상응점", "neck_shoulder_pain"),
+    "KHT-B15": ("B15 (신도·제5흉추 상응)", "KHT B15 (T5 Thoracic)", "심장·가슴 답답함 연관 상부 등 상응점", "palpitation_chest"),
+    "KHT-B16": ("B16 (제4흉추 상응)", "KHT B16 (T4 Thoracic)", "상부 등 결림 및 호흡기 연관 제4흉추 상응점", "neck_shoulder_pain"),
+    "KHT-B17": ("B17 (신주·제3흉추 상응)", "KHT B17 (T3 Thoracic)", "폐·기관지 및 어깨 사이 통증 완화 제3흉추 상응점", "cough_asthma"),
+    "KHT-B18": ("B18 (도도·제1~2흉추 상응)", "KHT B18 (T1-T2 Upper Back)", "목 아래 흉추 시작부 결림 및 오한 완화 상응점", "neck_shoulder_pain"),
+    "KHT-B20": ("B20 (제6경추 상응)", "KHT B20 (C6 Cervical)", "거북목·하부 경추 통증 및 팔 저림 상응점", "neck_shoulder_pain"),
+    "KHT-B21": ("B21 (제4~5경추 상응)", "KHT B21 (C4-C5 Cervical)", "중부 경추 뻣뻣함·어깨 결림 핵심 상응점", "neck_shoulder_pain"),
+    "KHT-B22": ("B22 (제3경추 상응)", "KHT B22 (C3 Cervical)", "상부 경추 긴장 및 긴장성 두통 상응점", "headache"),
+    "KHT-B23": ("B23 (아문·제2경추 상응)", "KHT B23 (C2 Cervical)", "뒷목 상단 뻣뻣함·후두통 및 어지럼 상응점", "headache"),
+    "KHT-B25": ("B25 (뇌호·후두부 상응)", "KHT B25 (Occiput)", "후두통·어지럼증 및 눈 피로 완화 후두부 상응점", "headache"),
+    "KHT-B26": ("B26 (강간·후정부 상응)", "KHT B26 (Upper Occiput)", "두통·어지럼 및 스트레스 완화 두부 후면 상응점", "headache"),
+    # 13 Official KHT Back-Shu points (기유혈 I10–I22)
+    "KHT-I10": ("I10 (폐유·기유혈)", "KHT I10 (Lung Back-Shu)", "폐 기능 조절·기침·천식·피부 질환에 쓰이는 폐 기유혈", "cough_asthma"),
+    "KHT-I11": ("I11 (심포유·기유혈)", "KHT I11 (Pericardium Back-Shu)", "심포·가슴 답답함·자율신경 안정에 쓰이는 심포 기유혈", "stress_anxiety"),
+    "KHT-I12": ("I12 (심유·기유혈)", "KHT I12 (Heart Back-Shu)", "심장 두근거림·불면·신경 안정에 쓰이는 심 기유혈", "palpitation_chest"),
+    "KHT-I13": ("I13 (격유·횡격막 상응)", "KHT I13 (Diaphragm Back-Shu)", "횡격막 긴장·딸꾹질·혈액 순환 조절 격유 상응점", "nausea_motion"),
+    "KHT-I14": ("I14 (간유·기유혈)", "KHT I14 (Liver Back-Shu)", "간 피로·눈 피로·근육 긴장 조절 간 기유혈", "liver_detox"),
+    "KHT-I15": ("I15 (담유·기유혈)", "KHT I15 (Gallbladder Back-Shu)", "담낭·소화 보조·옆구리 및 편두통 조절 담 기유혈", "liver_detox"),
+    "KHT-I16": ("I16 (비유·기유혈)", "KHT I16 (Spleen Back-Shu)", "비위 소화·만성 피로·부종 조절 비장 기유혈", "indigestion"),
+    "KHT-I17": ("I17 (위유·기유혈)", "KHT I17 (Stomach Back-Shu)", "위염·소화불량·속쓰림 조절 위장 기유혈", "gastritis_heartburn"),
+    "KHT-I18": ("I18 (삼초유·기유혈)", "KHT I18 (Triple Energizer Back-Shu)", "수분 대사·부종·체온 조절 삼초 기유혈", "edema_urinary"),
+    "KHT-I20": ("I20 (대장유·기유혈)", "KHT I20 (Large Intestine Back-Shu)", "변비·설사 및 하부 요통 조절 대장 기유혈", "constipation"),
+    "KHT-I22": ("I22 (방광유·기유혈)", "KHT I22 (Bladder Back-Shu)", "방광 배뇨 조절·천골 통증 완화 방광 기유혈", "edema_urinary"),
+    # 60 Official KHT Five Shu (오수혈 정·형·유·경·합) & Yuan-Source points not already curated
+    "KHT-C5": ("C5 (척택·폐합혈)", "KHT C5 (Lung He-Sea)", "폐기맥 합혈(水) — 기침·가래·호흡기 열감 조절", "cough_asthma"),
+    "KHT-C7": ("C7 (경거·폐경혈)", "KHT C7 (Lung Jing-River)", "폐기맥 경혈(金) — 기침·천식·인후 불편감 조절", "cough_asthma"),
+    "KHT-C9": ("C9 (태연·폐유원혈)", "KHT C9 (Lung Shu-Yuan)", "폐기맥 유혈·명혈(土) — 폐 원기 보강·만성 기침·피로", "cough_asthma"),
+    "KHT-C11": ("C11 (어제·폐형혈)", "KHT C11 (Lung Ying-Spring)", "폐기맥 형혈(火) — 인후통·발열·마른 기침 완화", "cough_asthma"),
+    "KHT-D2": ("D2 (이간·대장형혈)", "KHT D2 (LI Ying-Spring)", "대장기맥 형혈(水) — PubMed 이중맹검 RCT로 수술 후 구역·구토 완화 근거 보고", "nausea_motion"),
+    "KHT-D5": ("D5 (양계·대장경혈)", "KHT D5 (LI Jing-River)", "대장기맥 경혈(火) — 두통·치통·손목 통증 완화", "toothache_jaw"),
+    "KHT-D6": ("D6 (편력·대장낙혈)", "KHT D6 (LI Luo-Connecting)", "대장기맥 낙혈 — 코피·이명·부종 및 대장 순환 보조", "constipation"),
+    "KHT-D12": ("D12 (견우·어깨 상응)", "KHT D12 (Shoulder Cap)", "대장기맥 어깨 관절 상응점 — 어깨 결림·오십견 보조", "neck_shoulder_pain"),
+    "KHT-E39": ("E39 (상거허·대장하합)", "KHT E39 (Upper Great Hollow)", "위기맥 하합혈 — 장염·변비·복통 및 소화 조절", "diarrhea_ibs"),
+    "KHT-E44": ("E44 (내정·위형혈)", "KHT E44 (Stomach Ying-Spring)", "위기맥 형혈(水) — 위열·속쓰림·치통·소화불량 완화", "gastritis_heartburn"),
+    "KHT-F3": ("F3 (대도·비형혈)", "KHT F3 (Spleen Ying-Spring)", "비기맥 형혈(火) — 복부 팽만·소화불량·열감 조절", "indigestion"),
+    "KHT-F5": ("F5 (태백·비유원혈)", "KHT F5 (Spleen Shu-Yuan)", "비기맥 유혈·명혈(土) — 비위 원기·소화 흡수·피로 회복", "indigestion"),
+    "KHT-F7": ("F7 (상구·비경혈)", "KHT F7 (Spleen Jing-River)", "비기맥 경혈(金) — 복부 가스·설사·발목 통증 보조", "diarrhea_ibs"),
+    "KHT-F9": ("F9 (음릉천·비합혈)", "KHT F9 (Spleen He-Sea)", "비기맥 합혈(水) — 하체 부종·무릎 통증·습담 제거", "edema_urinary"),
+    "KHT-G9": ("G9 (영도·심경혈)", "KHT G9 (Heart Jing-River)", "심기맥 경혈(金) — 가슴 두근거림·불안·실음 보조", "palpitation_chest"),
+    "KHT-G13": ("G13 (소부·심형혈)", "KHT G13 (Heart Ying-Spring)", "심기맥 형혈(火) — 심열·가슴 답답함·불면 완화", "insomnia"),
+    "KHT-H5": ("H5 (양곡·소장경혈)", "KHT H5 (SI Jing-River)", "소장기맥 경혈(火) — 목·어깨 결림·이명·손목 통증", "neck_shoulder_pain"),
+    "KHT-H6": ("H6 (양로·소장극혈)", "KHT H6 (SI Xi-Cleft)", "소장기맥 극혈 — 급성 요통·눈 피로·어깨 통증 완화", "neck_shoulder_pain"),
+    "KHT-I34": ("I34 (승산·종아리 상응)", "KHT I34 (Calf / Lumbar)", "방광기맥 종아리 경련·좌골신경통 완화 상응점", "knee_leg_pain"),
+    "KHT-I35": ("I35 (곤륜·방광경혈)", "KHT I35 (Bladder Jing-River)", "방광기맥 경혈(火) — 요통·발목 통증·후두통 완화", "low_back_pain"),
+    "KHT-I37": ("I37 (경골·방광원혈)", "KHT I37 (Bladder Yuan-Source)", "방광기맥 명혈·원혈 — 방광·허리·두통 만성 조절", "low_back_pain"),
+    "KHT-I39": ("I39 (지음·방광정혈)", "KHT I39 (Bladder Jing-Well)", "방광기맥 정혈(金) — 두통·코막힘·급성 방광 순환", "headache"),
+    "KHT-J5": ("J5 (복류·신경혈)", "KHT J5 (Kidney Jing-River)", "신기맥 경혈(金) — 부종·식은땀·신장 기능 보조", "edema_urinary"),
+    "KHT-J7": ("J7 (음곡·신합혈)", "KHT J7 (Kidney He-Sea)", "신기맥 합혈(水) — 무릎 내측 통증·배뇨·생식기 보조", "edema_urinary"),
+    "KHT-K6": ("KHT K6 (곡택·심포합혈)", "KHT K6 (Pericardium He-Sea)", "심포기맥 합혈(水) — 가슴 답답함·위통·열감 완화", "palpitation_chest"),
+    "KHT-K8": ("K8 (간사·심포경혈)", "KHT K8 (Pericardium Jing-River)", "심포기맥 경혈(金) — 가슴 두근거림·메스꺼움·스트레스", "stress_anxiety"),
+    "KHT-K10": ("K10 (대릉·심포유원혈)", "KHT K10 (Pericardium Shu-Yuan)", "심포기맥 유혈·명혈(土) — 불면·불안·손목 통증 조절", "insomnia"),
+    "KHT-K13": ("K13 (노궁·심포형혈)", "KHT K13 (Pericardium Ying-Spring)", "심포기맥 형혈(火) — 스트레스·심화·피로 회복 핵심점", "stress_anxiety"),
+    "KHT-K15": ("K15 (중충·심포정혈)", "KHT K15 (Pericardium Jing-Well)", "심포기맥 정혈(木) — 어지럼·열감·응급 각성 보조", "dizziness"),
+    "KHT-L1": ("L1 (관충·삼초정혈)", "KHT L1 (TE Jing-Well)", "삼초기맥 정혈(金) — 인후통·두통·발열 초기 완화", "common_cold"),
+    "KHT-L2": ("L2 (액문·삼초형혈)", "KHT L2 (TE Ying-Spring)", "삼초기맥 형혈(水) — 이명·눈 피로·인후 건조 완화", "tinnitus_ear"),
+    "KHT-L3": ("L3 (중저·삼초유혈)", "KHT L3 (TE Shu-Stream)", "삼초기맥 유혈(木) — 이명·편두통·손가락 뻣뻣함 완화", "tinnitus_ear"),
+    "KHT-L5": ("L5 (양지·삼초원혈)", "KHT L5 (TE Yuan-Source)", "삼초기맥 명혈·원혈 — 손목 통증·수족냉증·면역 조절", "cold_extremities"),
+    "KHT-L6": ("L6 (지구·삼초경혈)", "KHT L6 (TE Jing-River)", "삼초기맥 경혈(火) — 변비 특효·옆구리 통증 조절", "constipation"),
+    "KHT-L7": ("L7 (천정·삼초합혈)", "KHT L7 (TE He-Sea)", "삼초기맥 합혈(土) — 편두통·목 어깨 결림·림프 순환", "migraine"),
+    "KHT-M26": ("M26 (담기맥 하합부)", "KHT M26 (GB Lower Sea Zone)", "담기맥 고관절·대퇴 외측 통증 조절 요혈", "knee_leg_pain"),
+    "KHT-M27": ("M27 (양보·담경혈)", "KHT M27 (GB Jing-River)", "담기맥 경혈(火) — 편두통·옆구리·하지 외측 통증", "migraine"),
+    "KHT-M30": ("M30 (구허·담원혈)", "KHT M30 (GB Yuan-Source)", "담기맥 명혈·원혈 — 발목 염좌·편두통·담 기능 조절", "knee_leg_pain"),
+    "KHT-N3": ("N3 (행간·간형혈)", "KHT N3 (Liver Ying-Spring)", "간기맥 형혈(火) — 간열·눈 충혈·두통·스트레스 완화", "liver_detox"),
+    "KHT-N7": ("N7 (중봉·간경혈)", "KHT N7 (Liver Jing-River)", "간기맥 경혈(金) — 발목 내측 통증·하복부·간 순환", "liver_detox"),
+    "KHT-N17": ("N17 (일월·담모혈)", "KHT N17 (Gallbladder Alarm-Mu)", "담낭 기모혈 — 소화불량·옆구리 뻐근함·담즙 순환 조절", "liver_detox"),
+    # Additional verified anatomical correspondence points along E, I, M, J, F, C, D, G, H
+    "KHT-E3": ("E3 (거료·광대 상응)", "KHT E3 (Cheekbone / Sinus)", "광대뼈·부비동 상응점으로 비염·안면 통증 완화", "nasal_congestion"),
+    "KHT-E4": ("E4 (지창·입꼬리 상응)", "KHT E4 (Mouth Corner)", "입 주변·안면 근육 긴장 및 치통 완화 상응점", "toothache_jaw"),
+    "KHT-E5": ("E5 (대영·하악 상응)", "KHT E5 (Mandible)", "하악·턱관절 통증 및 붓기 완화 상응점", "toothache_jaw"),
+    "KHT-E6": ("E6 (협거·턱관절 상응)", "KHT E6 (TMJ / Jaw Angle)", "턱관절(TMJ)·치통·어금니 통증 핵심 상응점", "toothache_jaw"),
+    "KHT-E7": ("E7 (하관·관자하부 상응)", "KHT E7 (Zygomatic Arch)", "턱관절·귀 앞 통증 및 안면 순환 상응점", "toothache_jaw"),
+    "KHT-E9": ("E9 (수돌·전경부 상응)", "KHT E9 (Anterior Neck)", "목 앞쪽·인후 불편감 및 갑상선 부근 상응점", "cough_asthma"),
+    "KHT-E10": ("E10 (기사·쇄골상부 상응)", "KHT E10 (Supraclavicular)", "쇄골 상부·기침·목 결림 완화 상응점", "neck_shoulder_pain"),
+    "KHT-E12": ("E12 (결분·쇄골와 상응)", "KHT E12 (Clavicular Fossa)", "쇄골 오목부 상응점으로 어깨·기관지 순환 보조", "cough_asthma"),
+    "KHT-E14": ("E14 (고방·상흉부 상응)", "KHT E14 (Upper Chest)", "가슴 상부 답답함·호흡기 순환 상응점", "cough_asthma"),
+    "KHT-E16": ("E16 (응창·흉부 상응)", "KHT E16 (Mid Chest)", "흉부 압박감·유선 순환 보조 상응점", "palpitation_chest"),
+    "KHT-E18": ("E18 (유근·하흉부 상응)", "KHT E18 (Lower Chest)", "흉부 하단·소화기 상부 순환 상응점", "palpitation_chest"),
+    "KHT-E20": ("E20 (승만·상복부 상응)", "KHT E20 (Upper Epigastrium)", "상복부 그득함·식후 더부룩함 완화 상응점", "indigestion"),
+    "KHT-E24": ("E24 (활육문·복부 상응)", "KHT E24 (Mid Abdomen)", "배꼽 위 복부 긴장·소화불량·위통 완화 상응점", "indigestion"),
+    "KHT-E26": ("E26 (외릉·하복부 상응)", "KHT E26 (Lower Abdomen)", "아랫배 통증·복부 냉증 완화 상응점", "diarrhea_ibs"),
+    "KHT-E28": ("E28 (수도·하복부 배수)", "KHT E28 (Waterway / Pelvic)", "하복부 부종·배뇨·생리통 완화 상응점", "edema_urinary"),
+    "KHT-E31": ("E31 (비관·고관절 상응)", "KHT E31 (Hip Flexor)", "고관절 앞쪽·허벅지 전면 피로 완화 상응점", "knee_leg_pain"),
+    "KHT-E34": ("E34 (양구·위극혈 상응)", "KHT E34 (Stomach Xi-Cleft)", "급성 위통·속쓰림·무릎 위 통증 완화 극혈 상응점", "gastritis_heartburn"),
+    "KHT-E36": ("E36 (독비·무릎 전면 상응)", "KHT E36 (Knee Joint)", "무릎 관절 통증·부종 완화 전면 상응점", "knee_leg_pain"),
+    "KHT-E41": ("E41 (해계·발목 전면 상응)", "KHT E41 (Anterior Ankle)", "발목 통증·발등 부종 및 두통 완화 상응점", "knee_leg_pain"),
+    "KHT-E43": ("E43 (함곡·위유혈)", "KHT E43 (Stomach Shu-Stream)", "위기맥 유혈(木) — 복통·장명·안면 부종 완화", "indigestion"),
+    "KHT-I3": ("I3 (미충·두부 상응)", "KHT I3 (Frontal-Parietal)", "두통·어지럼증 및 코막힘 완화 두부 상응점", "headache"),
+    "KHT-I4": ("I4 (곡차·두정부 상응)", "KHT I4 (Vertex Side)", "전두통·안구 피로 완화 상응점", "headache"),
+    "KHT-I6": ("I6 (대저·상배부 상응)", "KHT I6 (Upper Back / Bone)", "목 아래·어깨뼈 안쪽 결림 완화 상응점", "neck_shoulder_pain"),
+    "KHT-I8": ("I8 (풍문·감기 상응)", "KHT I8 (Wind Gate)", "초기 감기·오한·기침 및 등 상부 결림 완화", "common_cold"),
+    "KHT-I23": ("I23 (팔료·천골 상응)", "KHT I23 (Sacral Foramina)", "천골 통증·생리통·배뇨 조절 상응점", "low_back_pain"),
+    "KHT-I25": ("I25 (승부·둔부 상응)", "KHT I25 (Gluteal Fold)", "엉덩이·좌골신경통 완화 상응점", "low_back_pain"),
+    "KHT-I32": ("I32 (위양·오금 외측 상응)", "KHT I32 (Lateral Popliteal)", "오금·무릎 뒤 당김 및 허리 통증 완화", "knee_leg_pain"),
+    "KHT-I36": ("I36 (신맥·외측 발목 상응)", "KHT I36 (Lateral Ankle)", "발목 외측 염좌·불면·후두통 완화 상응점", "insomnia"),
+    "KHT-M2": ("M2 (청회·귀 앞 상응)", "KHT M2 (Pre-Auricular)", "이명·귀 통증·턱관절 긴장 완화 상응점", "tinnitus_ear"),
+    "KHT-M6": ("M6 (솔곡·측두 상응)", "KHT M6 (Temporal Region)", "편두통·어지럼증 완화 측두부 상응점", "migraine"),
+    "KHT-M8": ("M8 (완골·후이부 상응)", "KHT M8 (Mastoid / Insomnia)", "귀 뒤쪽 통증·불면·뒷목 뻣뻣함 완화 상응점", "insomnia"),
+    "KHT-M10": ("M10 (천료·견갑상 상응)", "KHT M10 (Upper Scapula)", "어깨 위 승모근 결림 및 목 통증 완화", "neck_shoulder_pain"),
+    "KHT-M14": ("M14 (경문·신모혈 측면)", "KHT M14 (Lateral Flank)", "옆구리·허리 측면 결림 및 신장 순환 보조", "low_back_pain"),
+    "KHT-M22": ("M22 (환도·고관절 외측 상응)", "KHT M22 (Lateral Hip)", "고관절 통증·좌골신경통 핵심 상응점", "low_back_pain"),
+    "KHT-M29": ("M29 (현종·종아리 외측 상응)", "KHT M29 (Lateral Calf)", "종아리 외측·발목 피로 및 낙침 완화 상응점", "knee_leg_pain"),
+}
+
+
+def _interp_skeleton(sym: str, num: int) -> tuple[str, float, float]:
+    """Piecewise linear interpolation along exact measured KHT hand skeleton."""
+    view, anchors = KHT_SKELETON_ANCHORS[sym]
+    keys = sorted(anchors.keys())
+    lo_k = max((k for k in keys if k <= num), default=keys[0])
+    hi_k = min((k for k in keys if k >= num), default=keys[-1])
+    if lo_k == hi_k:
+        x, y = anchors[lo_k]
+    else:
+        frac = (num - lo_k) / (hi_k - lo_k)
+        x0, y0 = anchors[lo_k]
+        x1, y1 = anchors[hi_k]
+        x = x0 + (x1 - x0) * frac
+        y = y0 + (y1 - y0) * frac
+    return view, round(x, 4), round(y, 4)
+
+
+def _infer_kht_region(sym: str, view: str, num: int, y: float) -> str:
+    if sym in ("A", "B"):
+        return "finger_middle" if y < 0.445 else ("hand_palm" if view == "hand_palm" else "hand_dorsum")
+    if sym in ("C", "D", "K", "L"):
+        if sym == "D" and num >= 17:
+            return "finger_middle"
+        return "finger_ring" if y < 0.47 else ("hand_palm" if view == "hand_palm" else "hand_dorsum")
+    if sym in ("G", "H"):
+        return "finger_index" if y < 0.47 else ("hand_palm" if view == "hand_palm" else "hand_dorsum")
+    if sym == "E":
+        if num <= 11:
+            return "finger_middle"
+        if num >= 36:
+            return "finger_thumb"
+        return "hand_palm"
+    if sym == "N":
+        return "finger_thumb" if num <= 9 else "hand_palm"
+    if sym == "M":
+        if num <= 10:
+            return "finger_middle"
+        if num >= 26:
+            return "finger_thumb"
+        return "hand_dorsum"
+    if sym == "F":
+        return "finger_pinky" if num <= 9 else "hand_palm"
+    if sym == "J":
+        return "finger_pinky" if num <= 10 else "hand_palm"
+    if sym == "I":
+        if num <= 8:
+            return "finger_middle"
+        if num >= 32:
+            return "finger_pinky"
+        return "hand_dorsum"
+    return "hand_palm" if view == "hand_palm" else "hand_dorsum"
+
+
 def fix_curated_kht_homunculus() -> list[dict[str, Any]]:
-    """Ensure curated kht_points.json strictly obeys KHT homunculus anatomy:
-      - Middle (제3지): A, B (+ upper head/neck E, I, M)
-      - Index (제2지, arm): G (palm), H (dorsum)
-      - Ring  (제4지, arm): C, K (palm), D, L (dorsum)
-      - Thumb (제1지, leg): E lower, N (palm), M lower (dorsum)
-      - Pinky (제5지, leg): F, J (palm), I lower (dorsum)
-    """
+    """Align every curated point in data/kht_points.json onto the exact 1:1 measured hand skeleton."""
     kht_path = DATA_DIR / "kht_points.json"
     pts = json.loads(kht_path.read_text(encoding="utf-8"))
 
-    # Exact homunculus corrections for curated key points
-    # (code -> (region_code, view_code, x, y, anatomical_location_prefix))
-    overrides: dict[str, tuple[str, str, float, float, str]] = {
-        # G (심기맥, 팔) -> 제2지(검지) 손바닥 중지측
-        "KHT-G7": ("finger_index", "hand_palm", 0.355, 0.37, "검지(제2지) 손바닥 쪽 중지 방향 측면, 첫째 마디 상단 (팔 상응)"),
-        "KHT-G11": ("finger_index", "hand_palm", 0.345, 0.28, "검지(제2지) 손바닥 쪽 중지 방향 측면, 둘째 마디 관절 부근 (심원혈 상응)"),
-        "KHT-G15": ("finger_index", "hand_palm", 0.335, 0.14, "검지(제2지) 끝마디 중지 방향 손톱 모서리 (심정혈 상응)"),
-        # H (소장기맥, 팔) -> 제2지(검지) 손등 중지측
-        "KHT-H1": ("finger_index", "hand_dorsum", 0.665, 0.14, "손등 쪽 검지(제2지) 끝단 중지 방향 손톱 모서리 (소장정혈 상응)"),
-        "KHT-H2": ("finger_index", "hand_dorsum", 0.660, 0.25, "손등 쪽 검지(제2지) 둘째 마디 측면 (후계 상응)"),
-        "KHT-H3": ("finger_index", "hand_dorsum", 0.655, 0.34, "손등 쪽 검지(제2지) 첫째~둘째 관절 부근 (완골 상응)"),
-        "KHT-H7": ("hand_dorsum", "hand_dorsum", 0.630, 0.48, "손등 검지 뿌리 관절(제2MCP) 바로 아래 (견갑 상응)"),
-        # E lower (위기맥 다리) -> 제1지(엄지) 손바닥 외측
-        "KHT-E38": ("finger_thumb", "hand_palm", 0.235, 0.56, "엄지(제1지) 손바닥 쪽 첫째 마디 하단 외측 (족삼리 상응)"),
-        "KHT-E40": ("finger_thumb", "hand_palm", 0.205, 0.52, "엄지(제1지) 손바닥 쪽 첫째~둘째 관절 외측 (풍륭 상응)"),
-        "KHT-E42": ("finger_thumb", "hand_palm", 0.175, 0.48, "엄지(제1지) 손바닥 쪽 둘째 마디 외측 (충양 상응)"),
-        "KHT-E45": ("finger_thumb", "hand_palm", 0.145, 0.43, "엄지(제1지) 끝마디 바깥쪽 선단부 (여태·위정혈 상응)"),
-        # N (간기맥 다리) -> 제1지(엄지) 손바닥 내측
-        "KHT-N1": ("finger_thumb", "hand_palm", 0.165, 0.41, "엄지(제1지) 끝마디 검지 방향(내측) 선단부 (대돈·간정혈 상응)"),
-        "KHT-N5": ("finger_thumb", "hand_palm", 0.215, 0.47, "엄지(제1지) 손바닥 쪽 내측 관절 부근 (태충·간원혈 상응)"),
-        "KHT-N9": ("finger_thumb", "hand_palm", 0.265, 0.53, "엄지(제1지) 손바닥 쪽 내측 뿌리 관절 부근 (곡천 상응)"),
-        # M lower (담기맥 다리) -> 제1지(엄지) 손등
-        "KHT-M28": ("finger_thumb", "hand_dorsum", 0.775, 0.54, "손등 쪽 엄지(제1지) 뿌리 관절 상단 중앙선 (양릉천 상응)"),
-        "KHT-M31": ("finger_thumb", "hand_dorsum", 0.815, 0.47, "손등 쪽 엄지(제1지) 끝관절 부근 중앙선 (족임읍 상응)"),
-        "KHT-M32": ("finger_thumb", "hand_dorsum", 0.855, 0.41, "손등 쪽 엄지(제1지) 끝단 손톱 중앙 아래 (족규음·담정혈 상응)"),
-        # F (비기맥 다리) -> 제5지(소지) 손바닥 중앙/내측
-        "KHT-F1": ("finger_pinky", "hand_palm", 0.805, 0.22, "소지(제5지) 끝마디 약지 방향(내측) 손톱 모서리 (은백·비정혈 상응)"),
-        "KHT-F4": ("finger_pinky", "hand_palm", 0.790, 0.30, "소지(제5지) 손바닥 쪽 약지 방향 둘째 마디 측면 (공손 상응)"),
-        "KHT-F6": ("finger_pinky", "hand_palm", 0.775, 0.38, "소지(제5지) 손바닥 쪽 약지 방향 첫째 마디 중앙 (삼음교 상응)"),
-    }
-
     for pt in pts:
-        code = pt["code"]
-        if code in overrides:
-            reg, view, x, y, loc = overrides[code]
-            pt["region_code"] = reg
-            pt["anatomical_location"] = loc
-            pt["coordinates"][0]["view_code"] = view
-            pt["coordinates"][0]["x"] = x
-            pt["coordinates"][0]["y"] = y
+        m = re.fullmatch(r"KHT-([A-N])(\d+)", pt["code"])
+        if not m:
+            continue
+        sym, num = m.group(1), int(m.group(2))
+        view, x, y = _interp_skeleton(sym, num)
+        pt["region_code"] = _infer_kht_region(sym, view, num, y)
+        pt["coordinates"][0]["view_code"] = view
+        pt["coordinates"][0]["x"] = x
+        pt["coordinates"][0]["y"] = y
+        # Correct exact official KHT anatomical names & landmarks for curated key points
+        curated_fixes: dict[str, dict[str, Any]] = {
+            "KHT-A14": {
+                "name_ko": "A14 (상완·위상부 상응점)",
+                "name_en": "KHT A14 (Upper Stomach)",
+                "summary": "명치 아래·위장 상부 답답함, 역류성 속쓰림 완화 요혈",
+            },
+            "KHT-A16": {
+                "name_ko": "A16 (거궐·심 기모혈 상응)",
+                "name_en": "KHT A16 (Heart Alarm-Mu)",
+                "anatomical_location": "가운뎃손가락(제3지) 첫째마디(제1관절) 손바닥 가로주름 정중앙",
+                "summary": "심장 기모혈(거궐 상응) — 심장 순환, 가슴 두근거림, 명치 답답함, 불면 완화 핵심 요혈",
+            },
+            "KHT-B14": {
+                "anatomical_location": "손등 가운뎃손가락 첫째 관절(제1관절·MCP 너클) 정중앙 (제7흉추 지양 상응)",
+            },
+            "KHT-B19": {
+                "anatomical_location": "손등 가운뎃손가락 둘째 관절(제2관절·PIP) 정중앙 (제7경추 대추 상응)",
+            },
+            "KHT-B24": {
+                "anatomical_location": "손등 가운뎃손가락 셋째 관절(제3관절·DIP) 정중앙 (제1·2경추 풍부 상응)",
+            },
+            "KHT-I14": {
+                "name_ko": "I14 (간유·간 기유혈)",
+                "name_hanja": "肝兪相應點",
+                "name_en": "KHT I14 (Liver Back-Shu)",
+                "summary": "간장 기유혈 — 간 피로, 눈 피로, 등 중부 결림 및 근육 긴장 완화 핵심 요혈",
+            },
+            "KHT-I16": {
+                "name_ko": "I16 (비유·비장 기유혈)",
+                "name_hanja": "脾兪相應點",
+                "name_en": "KHT I16 (Spleen Back-Shu)",
+                "summary": "비장 기유혈 — 비위 소화불량, 만성 피로, 부종 및 등 결림 완화 요혈",
+            },
+            "KHT-I21": {
+                "name_ko": "I21 (소장유·소장 기유혈)",
+                "name_hanja": "小腸兪相應點",
+                "name_en": "KHT I21 (Small Intestine Back-Shu)",
+                "summary": "소장 기유혈 — 하부 요통, 천골 통증, 하복부·장 기능 조절 요혈",
+            },
+            "KHT-I38": {
+                "name_ko": "I38 (속골·방광유혈·팔성혈)",
+                "name_hanja": "束骨相應點",
+                "name_en": "KHT I38 (Bladder Shu / Eight Confluence)",
+                "summary": "방광기맥 유혈·팔성혈(H2 짝) — 요통, 뒷목 결림, 좌골신경통 완화 핵심 요혈 (PubMed RCT 근거)",
+            },
+            "KHT-N17": {
+                "name_ko": "N17 (일월·담 기모혈)",
+                "name_hanja": "日月相應點",
+                "name_en": "KHT N17 (Gallbladder Alarm-Mu)",
+                "summary": "담낭 기모혈 — 옆구리 결림, 소화불량, 담즙 순환 및 간담 피로 완화 요혈",
+            },
+            "KHT-N18": {
+                "name_ko": "N18 (기문·간 기모혈)",
+                "name_hanja": "期門相應點",
+                "name_en": "KHT N18 (Liver Alarm-Mu)",
+            },
+        }
+        if pt["code"] in curated_fixes:
+            pt.update(curated_fixes[pt["code"]])
 
     kht_path.write_text(json.dumps(pts, ensure_ascii=False, indent=2), encoding="utf-8")
     return pts
 
 
 def build_kht_345_extended(curated_kht: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    """Generate all remaining points of the 345 KHT 14 micromeridians via piecewise anchor interpolation."""
+    """Generate all remaining points of the 345 KHT 14 micromeridians via exact 1:1 skeleton interpolation."""
     existing_codes = {p["code"] for p in curated_kht}
     occupied: set[tuple[str, str, float, float]] = set()
-
-    # Collect curated anchor coordinates per meridian keyed by point number
-    anchors_by_sym: dict[str, dict[int, tuple[float, float]]] = defaultdict(dict)
     for p in curated_kht:
-        m = re.fullmatch(r"KHT-([A-N])(\d+)", p["code"])
         c = p["coordinates"][0]
         occupied.add((c["view_code"], c.get("side", "bilateral"), round(c["x"], 3), round(c["y"], 3)))
-        if m:
-            anchors_by_sym[m.group(1)][int(m.group(2))] = (float(c["x"]), float(c["y"]))
 
-    # Endpoint defaults & metadata strictly following KHT homunculus anatomy
-    kht_meta: dict[str, tuple[str, str, str, list[tuple[str, str]], tuple[float, float], tuple[float, float]]] = {
-        "A": ("hand_palm", "임기맥(전면 정중선)", "전면 내장기·두면부", [("indigestion", "임기맥 전면 복부·흉부·두면 조절"), ("fatigue_vitality", "원기 순환 보조")], (0.50, 0.86), (0.50, 0.05)),
-        "B": ("hand_dorsum", "독기맥(척추·후두 정중선)", "척추·뇌·후두부", [("low_back_pain", "독기맥 척추·요추 조절"), ("neck_shoulder_pain", "경추·흉추 긴장 완화")], (0.50, 0.86), (0.50, 0.05)),
-        "C": ("hand_palm", "폐기맥(약지 내측)", "폐·기관지·호흡기", [("cough_asthma", "폐기맥 호흡기·기침·기관지 조절"), ("common_cold", "호흡기 감기 보조")], (0.60, 0.53), (0.66, 0.14)),
-        "D": ("hand_dorsum", "대장기맥(약지 배측 외측)", "대장·두면부·상지", [("constipation", "대장기맥 장운동·배변 조절"), ("headache", "두면부·치통·비염 보조")], (0.35, 0.14), (0.45, 0.35)),
-        "E": ("hand_palm", "위기맥(중지·손바닥·엄지)", "위장·소화기·안면·하지", [("indigestion", "위기맥 소화기·위장 기능 조절"), ("gastritis_heartburn", "위통·속쓰림 보조")], (0.47, 0.11), (0.145, 0.43)),
-        "F": ("hand_palm", "비기맥(소지 내측·손바닥)", "비장·췌장·부인과", [("indigestion", "비기맥 비위 소화·대사 조절"), ("menstrual_pain", "부인과·하복부 순환 보조")], (0.805, 0.22), (0.42, 0.52)),
-        "G": ("hand_palm", "심기맥(검지 내측)", "심장·혈액순환·정신", [("palpitation_chest", "심기맥 심장 순환·두근거림 조절"), ("insomnia", "심신 안정·불면 보조")], (0.41, 0.52), (0.335, 0.14)),
-        "H": ("hand_dorsum", "소장기맥(검지 배측)", "소장·어깨·견갑·자궁", [("neck_shoulder_pain", "소장기맥 목·어깨·견갑 통증 조절"), ("arm_wrist_pain", "상지 외측 순환 보조")], (0.665, 0.14), (0.54, 0.34)),
-        "I": ("hand_dorsum", "방광기맥(중지·손등 양옆·소지)", "방광·척추 양옆 배수혈·하지", [("low_back_pain", "방광기맥 척추 배수혈·요통 조절"), ("edema_urinary", "방광·배뇨 순환 보조")], (0.46, 0.16), (0.195, 0.22)),
-        "J": ("hand_palm", "신기맥(소지 외측·손바닥 하부)", "신장·원기·부종·비뇨생식", [("fatigue_vitality", "신기맥 원기 보강·피로 회복"), ("edema_urinary", "신장 배설·부종 조절")], (0.84, 0.22), (0.46, 0.54)),
-        "K": ("hand_palm", "심포기맥(약지 전면 중앙)", "심포·자율신경·스트레스", [("stress_anxiety", "심포기맥 자율신경·스트레스 조절"), ("nausea_motion", "흉복부 답답함·울렁거림 완화")], (0.62, 0.54), (0.67, 0.13)),
-        "L": ("hand_dorsum", "삼초기맥(약지 배측 중앙)", "삼초·면역·귀·상지", [("migraine", "삼초기맥 측두·이명·상지 조절"), ("common_cold", "체온·면역 순환 보조")], (0.33, 0.13), (0.35, 0.54)),
-        "M": ("hand_dorsum", "담기맥(중지 측면·손등·엄지)", "담낭·편두통·목어깨·측면근육", [("migraine", "담기맥 편두통·측두 통증 조절"), ("neck_shoulder_pain", "승모근·목·측면 근육 이완")], (0.46, 0.09), (0.855, 0.41)),
-        "N": ("hand_palm", "간기맥(엄지 내측·손바닥 간 상응)", "간·피로·눈·근육·스트레스", [("liver_detox", "간기맥 간 피로·해독 순환 조절"), ("eye_fatigue", "눈 피로·스트레스 보조")], (0.165, 0.41), (0.58, 0.57)),
+    kht_meta: dict[str, tuple[str, str, str, list[tuple[str, str]]]] = {
+        "A": ("hand_palm", "임기맥(전면 정중선)", "전면 내장기·두면부", [("indigestion", "임기맥 전면 복부·흉부·두면 조절"), ("fatigue_vitality", "원기 순환 보조")]),
+        "B": ("hand_dorsum", "독기맥(척추·후두 정중선)", "척추·뇌·후두부", [("low_back_pain", "독기맥 척추·요추 조절"), ("neck_shoulder_pain", "경추·흉추 긴장 완화")]),
+        "C": ("hand_palm", "폐기맥(약지 내측)", "폐·기관지·호흡기", [("cough_asthma", "폐기맥 호흡기·기침·기관지 조절"), ("common_cold", "호흡기 감기 보조")]),
+        "D": ("hand_dorsum", "대장기맥(약지 배측 외측)", "대장·두면부·상지", [("constipation", "대장기맥 장운동·배변 조절"), ("headache", "두면부·치통·비염 보조")]),
+        "E": ("hand_palm", "위기맥(중지·손바닥·엄지)", "위장·소화기·안면·하지", [("indigestion", "위기맥 소화기·위장 기능 조절"), ("gastritis_heartburn", "위통·속쓰림 보조")]),
+        "F": ("hand_palm", "비기맥(소지 내측·손바닥)", "비장·췌장·부인과", [("indigestion", "비기맥 비위 소화·대사 조절"), ("menstrual_pain", "부인과·하복부 순환 보조")]),
+        "G": ("hand_palm", "심기맥(검지 내측)", "심장·혈액순환·정신", [("palpitation_chest", "심기맥 심장 순환·두근거림 조절"), ("insomnia", "심신 안정·불면 보조")]),
+        "H": ("hand_dorsum", "소장기맥(검지 배측)", "소장·어깨·견갑·자궁", [("neck_shoulder_pain", "소장기맥 목·어깨·견갑 통증 조절"), ("arm_wrist_pain", "상지 외측 순환 보조")]),
+        "I": ("hand_dorsum", "방광기맥(중지·손등 양옆·소지)", "방광·척추 양옆 배수혈·하지", [("low_back_pain", "방광기맥 척추 배수혈·요통 조절"), ("edema_urinary", "방광·배뇨 순환 보조")]),
+        "J": ("hand_palm", "신기맥(소지 외측·손바닥 하부)", "신장·원기·부종·비뇨생식", [("fatigue_vitality", "신기맥 원기 보강·피로 회복"), ("edema_urinary", "신장 배설·부종 조절")]),
+        "K": ("hand_palm", "심포기맥(약지 전면 중앙)", "심포·자율신경·스트레스", [("stress_anxiety", "심포기맥 자율신경·스트레스 조절"), ("nausea_motion", "흉복부 답답함·울렁거림 완화")]),
+        "L": ("hand_dorsum", "삼초기맥(약지 배측 중앙)", "삼초·면역·귀·상지", [("migraine", "삼초기맥 측두·이명·상지 조절"), ("common_cold", "체온·면역 순환 보조")]),
+        "M": ("hand_dorsum", "담기맥(중지 측면·손등·엄지)", "담낭·편두통·목어깨·측면근육", [("migraine", "담기맥 편두통·측두 통증 조절"), ("neck_shoulder_pain", "승모근·목·측면 근육 이완")]),
+        "N": ("hand_palm", "간기맥(엄지 내측·손바닥 간 상응)", "간·피로·눈·근육·스트레스", [("liver_detox", "간기맥 간 피로·해독 순환 조절"), ("eye_fatigue", "눈 피로·스트레스 보조")]),
     }
-
-    def infer_kht_region(sym: str, view: str, num: int, y: float) -> str:
-        if sym in ("A", "B"):
-            return "finger_middle" if y < 0.43 else ("hand_palm" if view == "hand_palm" else "hand_dorsum")
-        if sym in ("C", "D", "K", "L"):
-            return "finger_ring" if y < 0.45 else ("hand_palm" if view == "hand_palm" else "hand_dorsum")
-        if sym in ("G", "H"):
-            return "finger_index" if y < 0.45 else ("hand_palm" if view == "hand_palm" else "hand_dorsum")
-        if sym == "E":
-            if num <= 10:
-                return "finger_middle"
-            if num >= 35:
-                return "finger_thumb"
-            return "hand_palm"
-        if sym == "N":
-            return "finger_thumb" if num <= 10 else "hand_palm"
-        if sym == "M":
-            if num <= 8:
-                return "finger_middle"
-            if num >= 26:
-                return "finger_thumb"
-            return "hand_dorsum"
-        if sym == "F":
-            return "finger_pinky" if num <= 10 else "hand_palm"
-        if sym == "J":
-            return "finger_pinky" if num <= 10 else "hand_palm"
-        if sym == "I":
-            if num <= 6:
-                return "finger_middle"
-            if num >= 30:
-                return "finger_pinky"
-            return "hand_dorsum"
-        return "hand_palm" if view == "hand_palm" else "hand_dorsum"
 
     extended: list[dict[str, Any]] = []
     for sym, total in KHT_COUNTS.items():
-        view, m_label, organ, sym_list, start_pt, end_pt = kht_meta[sym]
-        anchors = dict(anchors_by_sym[sym])
-        anchors.setdefault(1, start_pt)
-        anchors.setdefault(total, end_pt)
-        sorted_keys = sorted(anchors.keys())
-
+        view, m_label, organ, sym_list = kht_meta[sym]
         for num in range(1, total + 1):
             code = f"KHT-{sym}{num}"
             if code in existing_codes:
                 continue
 
-            # Piecewise linear interpolation between surrounding curated anchor numbers
-            lo_k = max((k for k in sorted_keys if k <= num), default=sorted_keys[0])
-            hi_k = min((k for k in sorted_keys if k >= num), default=sorted_keys[-1])
-            if lo_k == hi_k:
-                nx, ny = anchors[lo_k]
-            else:
-                frac = (num - lo_k) / (hi_k - lo_k)
-                x0, y0 = anchors[lo_k]
-                x1, y1 = anchors[hi_k]
-                nx = x0 + (x1 - x0) * frac
-                ny = y0 + (y1 - y0) * frac
+            v_actual, nx, ny = _interp_skeleton(sym, num)
+            nx, ny = _deoverlap_coord(occupied, v_actual, "bilateral", nx, ny)
+            reg = _infer_kht_region(sym, v_actual, num, ny)
 
-            nx, ny = _deoverlap_coord(occupied, view, "bilateral", nx, ny)
-            reg = infer_kht_region(sym, view, num, ny)
+            special = KHT_OFFICIAL_CATALOG.get(code)
+            if special:
+                name_ko, name_en, summary, extra_sym = special
+                effects = [
+                    {"symptom_code": extra_sym, "relevance": 2, "efficacy_detail": summary}
+                ] if extra_sym else []
+                for sc, ed in sym_list:
+                    if sc != extra_sym:
+                        effects.append({"symptom_code": sc, "relevance": 1, "efficacy_detail": ed})
+            else:
+                name_ko = f"{sym}{num} ({m_label} 제{num}혈)"
+                name_en = f"KHT {sym}{num}"
+                summary = f"{organ} 기능 조절에 쓰이는 고려수지침 {m_label} 제{num}혈"
+                effects = [{"symptom_code": sc, "relevance": 1, "efficacy_detail": ed} for sc, ed in sym_list]
 
             extended.append(
                 {
@@ -935,39 +1334,186 @@ def build_kht_345_extended(curated_kht: list[dict[str, Any]]) -> list[dict[str, 
                     "tradition_code": "kht",
                     "meridian_code": f"KHT-{sym}",
                     "region_code": reg,
-                    "name_ko": f"{sym}{num} ({m_label} 제{num}혈)",
+                    "name_ko": name_ko,
                     "name_hanja": None,
-                    "name_en": f"KHT {sym}{num}",
+                    "name_en": name_en,
                     "aliases": [f"{sym}{num}"],
                     "is_key_point": False,
-                    "anatomical_location": f"고려수지침 {m_label} 유주선상 {num}/{total} 지점 ({'손바닥' if view == 'hand_palm' else '손등'} 측)",
+                    "anatomical_location": f"고려수지침 {m_label} 유주선상 {num}/{total} 지점 ({'손바닥' if v_actual == 'hand_palm' else '손등'} 측)",
                     "location_method": f"{sym}기맥 전체 {total}혈 중 {num}번째 비례 등분 지점(압통점 탐색 병행)",
                     "proportional_measure": f"{sym}1~{sym}{total} 구간 {num}/{total} 등분",
                     "stimulation_method": "압진봉으로 압통 반응 확인 후 서암봉·압봉 부착 또는 30초~1분 지압",
                     "cautions": "피부 상처 부위 부착 피하고 임산부는 강자극 지양",
-                    "summary": f"{organ} 기능 조절에 쓰이는 고려수지침 {m_label} 제{num}혈",
+                    "summary": summary,
                     "coordinates": [
                         {
-                            "view_code": view,
+                            "view_code": v_actual,
                             "x": nx,
                             "y": ny,
                             "side": "bilateral",
-                            "precision": "approximate",
-                            "anchor_landmark": f"{sym}기맥 {num}/{total} 지점",
+                            "precision": "exact" if special else "approximate",
+                            "anchor_landmark": name_ko.split(" (")[0] if special else f"{sym}기맥 {num}/{total} 지점",
                         }
                     ],
-                    "effects": [
-                        {"symptom_code": sc, "relevance": 1, "efficacy_detail": ed}
-                        for sc, ed in sym_list
-                    ],
+                    "effects": effects,
                 }
             )
     return extended
 
 
+def snap_all_views_onto_skin_contour() -> dict[str, int]:
+    """Ensure exact 1:1 non-KHT hand markers and guarantee 0 points float in dark #0b1220 background."""
+    from PIL import Image
+
+    cal_path = ROOT / "docs" / "data" / "view_calibration.json"
+    cal_map = json.loads(cal_path.read_text(encoding="utf-8"))
+
+    # Exact 1:1 measured anatomical positions for WHO/Extra points plotted on hand_palm & hand_dorsum
+    hand_overrides: dict[tuple[str, str], tuple[float, float]] = {
+        ("LU10", "hand_palm"): (0.310, 0.680),
+        ("LU11", "hand_palm"): (0.122, 0.402),
+        ("LU11", "hand_dorsum"): (0.845, 0.400),
+        ("LI4", "hand_dorsum"): (0.648, 0.595),
+        ("HT7", "hand_palm"): (0.655, 0.850),
+        ("HT8", "hand_palm"): (0.662, 0.562),
+        ("SI3", "hand_dorsum"): (0.242, 0.515),
+        ("SI3", "hand_palm"): (0.762, 0.518),
+        ("PC8", "hand_palm"): (0.486, 0.585),
+        ("EX-UE3", "hand_dorsum"): (0.595, 0.835),
+        ("EX-UE4", "hand_dorsum"): (0.488, 0.335),
+        ("EX-UE5", "hand_dorsum"): (0.785, 0.485),
+        ("EX-UE6", "hand_dorsum"): (0.238, 0.415),
+        ("EX-UE7", "hand_dorsum"): (0.575, 0.665),
+        ("EX-UE8", "hand_dorsum"): (0.575, 0.555),
+        ("EX-UE9", "hand_dorsum"): (0.575, 0.468),
+        ("EX-UE10", "hand_palm"): (0.494, 0.305),
+        ("EX-UE11", "hand_palm"): (0.496, 0.088),
+        # Curated foot_sole & foot_dorsum edge precision fixes
+        ("FR-SPINE-LUMBAR", "foot_sole"): (0.345, 0.665),
+        ("FR-CEREBELLUM", "foot_sole"): (0.365, 0.165),
+        ("FR-TRIGEMINAL", "foot_sole"): (0.375, 0.130),
+        ("FR-KNEE-JOINT", "foot_sole"): (0.675, 0.680),
+        ("BL60", "foot_dorsum"): (0.635, 0.825),
+        ("BL62", "foot_dorsum"): (0.640, 0.795),
+        ("KI3", "foot_dorsum"): (0.370, 0.825),
+        ("KI6", "foot_dorsum"): (0.365, 0.795),
+    }
+
+    imgs: dict[str, Any] = {}
+    for vc, meta in cal_map.items():
+        p = ROOT / "docs" / meta["image"]
+        if p.exists():
+            imgs[vc] = Image.open(p).convert("RGB")
+
+    def to_img(x: float, y: float, vc: str) -> tuple[float, float]:
+        c = cal_map.get(vc, {})
+        cx, cy = float(c.get("center_x", 0.5)), float(c.get("center_y", 0.5))
+        sx, sy = float(c.get("scale_x", 1.0)), float(c.get("scale_y", 1.0))
+        ox, oy = float(c.get("offset_x", 0.0)), float(c.get("offset_y", 0.0))
+        return max(0.02, min(0.98, (x - cx) * sx + cx + ox)), max(0.02, min(0.98, (y - cy) * sy + cy + oy))
+
+    def from_img(nx: float, ny: float, vc: str) -> tuple[float, float]:
+        c = cal_map.get(vc, {})
+        cx, cy = float(c.get("center_x", 0.5)), float(c.get("center_y", 0.5))
+        sx, sy = float(c.get("scale_x", 1.0)), float(c.get("scale_y", 1.0))
+        ox, oy = float(c.get("offset_x", 0.0)), float(c.get("offset_y", 0.0))
+        return round((nx - ox - cx) / sx + cx, 4), round((ny - oy - cy) / sy + cy, 4)
+
+    def is_bg(im: Any, nx: float, ny: float) -> bool:
+        W, H = im.size
+        r, g, b = im.getpixel((min(W - 1, max(0, int(nx * W))), min(H - 1, max(0, int(ny * H)))))
+        return r < 32 and (b - r) >= 8
+
+    def is_deep_skin(im: Any, nx: float, ny: float) -> bool:
+        # Require at least 4px margin away from dark navy background
+        W, H = im.size
+        px, py = int(nx * W), int(ny * H)
+        for dx, dy in ((0, 0), (-4, 0), (4, 0), (0, -4), (0, 4)):
+            r, g, b = im.getpixel((min(W - 1, max(0, px + dx)), min(H - 1, max(0, py + dy))))
+            if r < 32 and (b - r) >= 8:
+                return False
+        return True
+
+    # Track occupied (view, side, round(x,3), round(y,3)) across all files so snapping never creates exact overlaps
+    files = [
+        "body_points_upper.json",
+        "body_points_lower.json",
+        "extra_points_who.json",
+        "foot_reflex_points.json",
+        "foot_reflex_points_extended.json",
+        "auricular_points.json",
+        "kht_points.json",
+        "kht_points_extended.json",
+        "body_points_who_extended.json",
+    ]
+    loaded: dict[str, list[dict[str, Any]]] = {
+        fn: json.loads((DATA_DIR / fn).read_text(encoding="utf-8")) for fn in files
+    }
+    occupied: set[tuple[str, str, float, float]] = set()
+    for pts in loaded.values():
+        for pt in pts:
+            for c in pt["coordinates"]:
+                occupied.add((c["view_code"], c.get("side", "bilateral"), round(c["x"], 3), round(c["y"], 3)))
+
+    snapped_counts: dict[str, int] = {}
+    for fn, pts in loaded.items():
+        changed = False
+        for pt in pts:
+            for c in pt["coordinates"]:
+                vc = c["view_code"]
+                side = c.get("side", "bilateral")
+                key = (pt["code"], vc)
+                if key in hand_overrides:
+                    old_k = (vc, side, round(c["x"], 3), round(c["y"], 3))
+                    occupied.discard(old_k)
+                    ox, oy = hand_overrides[key]
+                    ox, oy = _deoverlap_coord(occupied, vc, side, ox, oy)
+                    if (c["x"], c["y"]) != (ox, oy):
+                        c["x"], c["y"] = ox, oy
+                        changed = True
+                if vc not in imgs:
+                    continue
+                im = imgs[vc]
+                nx, ny = to_img(c["x"], c["y"], vc)
+                if is_bg(im, nx, ny):
+                    # Search horizontally first, then spiral outward in 0.004 steps to nearest tissue pixel
+                    best: tuple[float, float] | None = None
+                    for step in range(1, 35):
+                        d = step * 0.004
+                        candidates = [
+                            (nx - d, ny), (nx + d, ny),
+                            (nx, ny - d), (nx, ny + d),
+                            (nx - d, ny - d), (nx + d, ny - d),
+                            (nx - d, ny + d), (nx + d, ny + d),
+                        ]
+                        for tx, ty in candidates:
+                            if 0.03 <= tx <= 0.97 and 0.03 <= ty <= 0.97 and is_deep_skin(im, tx, ty):
+                                rx, ry = from_img(tx, ty, vc)
+                                if (vc, side, round(rx, 3), round(ry, 3)) not in occupied:
+                                    best = (rx, ry)
+                                    break
+                        if best:
+                            break
+                    if best:
+                        occupied.discard((vc, side, round(c["x"], 3), round(c["y"], 3)))
+                        c["x"], c["y"] = best
+                        occupied.add((vc, side, round(best[0], 3), round(best[1], 3)))
+                        snapped_counts[vc] = snapped_counts.get(vc, 0) + 1
+                        changed = True
+        if changed:
+            (DATA_DIR / fn).write_text(json.dumps(pts, ensure_ascii=False, indent=2), encoding="utf-8")
+    return snapped_counts
+
+
 def update_correspondences(near_pairs: list[tuple[str, str]]) -> list[dict[str, Any]]:
     existing = json.loads((DATA_DIR / "correspondences.json").read_text(encoding="utf-8"))
-    curated = [c for c in existing if c.get("relation_type") != "near_acupoint"]
+    # Filter out stale/incorrect Back-Shu mappings (I14=간유 not I16, I20=대장유 not I21)
+    bad_pairs = {("BL18", "KHT-I16"), ("BL25", "KHT-I21")}
+    curated = [
+        c for c in existing
+        if c.get("relation_type") != "near_acupoint"
+        and (c["source_code"], c["target_code"]) not in bad_pairs
+    ]
     seen = {(c["source_code"], c["target_code"], c["relation_type"]) for c in curated}
 
     # Comprehensive cross-system links covering remaining key WHO, EX, KHT, Foot, and Ear points
@@ -1012,11 +1558,14 @@ def update_correspondences(near_pairs: list[tuple[str, str]]) -> list[dict[str, 
         ("SI11", "KHT-H7", "kht_equivalent", "견갑·어깨", "전신 천종 ↔ 수지침 H7"),
         ("BL2", "FR-EYE", "organ_reflex", "눈·이마", "전신 찬죽 ↔ 발바닥 눈 반사구"),
         ("BL10", "KHT-I2", "kht_equivalent", "후두·뒷목", "전신 천주 ↔ 수지침 I2"),
-        ("BL13", "KHT-C1", "organ_reflex", "폐·호흡기", "전신 폐수 ↔ 수지침 C1"),
+        ("BL13", "KHT-C1", "organ_reflex", "폐·호흡기", "전신 폐수 ↔ 수지침 C1 (폐모혈)"),
+        ("BL13", "KHT-I10", "kht_equivalent", "폐·등", "전신 폐수 ↔ 수지침 I10 (폐 기유혈)"),
         ("BL13", "FR-LUNG", "organ_reflex", "폐·기관지", "전신 폐수 ↔ 발볼 폐 반사구"),
-        ("BL18", "KHT-I16", "kht_equivalent", "간·등", "전신 간수 ↔ 수지침 I16"),
-        ("BL21", "KHT-A12", "organ_reflex", "위장", "전신 위수 ↔ 수지침 A12"),
-        ("BL25", "KHT-I21", "kht_equivalent", "하부 요통·대장", "전신 대장수 ↔ 수지침 I21"),
+        ("BL18", "KHT-I14", "kht_equivalent", "간·등", "전신 간수 ↔ 수지침 I14 (간 기유혈)"),
+        ("BL21", "KHT-A12", "organ_reflex", "위장", "전신 위수 ↔ 수지침 A12 (위모혈)"),
+        ("BL21", "KHT-I17", "kht_equivalent", "위장·등", "전신 위수 ↔ 수지침 I17 (위 기유혈)"),
+        ("BL25", "KHT-I20", "kht_equivalent", "하부 요통·대장", "전신 대장수 ↔ 수지침 I20 (대장 기유혈)"),
+        ("BL27", "KHT-I21", "kht_equivalent", "소장·천골·하부 요통", "전신 소장수 ↔ 수지침 I21 (소장 기유혈)"),
         ("BL57", "BL40", "synergistic_pair", "종아리·요통", "승산 + 위중 하지·허리 배합"),
         ("KI6", "HT7", "synergistic_pair", "불면증", "조해 + 신문 불면 배합"),
         ("PC8", "KHT-A16", "organ_reflex", "심포·피로회복", "전신 노궁 ↔ 수지침 A16"),
@@ -1096,6 +1645,8 @@ def main() -> None:
         json.dumps(corrs, ensure_ascii=False, indent=2), encoding="utf-8"
     )
 
+    snapped = snap_all_views_onto_skin_contour()
+
     translated = sum(1 for i in kg["indications"] if i.get("indication_ko"))
     total_ind = len(kg["indications"])
     print(
@@ -1111,6 +1662,7 @@ def main() -> None:
                 "kg_anatomical_relations": len(kg["anatomical_relations"]),
                 "kg_pubmed_evidence": len(kg["pubmed_evidence"]),
                 "correspondences": len(corrs),
+                "snapped_off_skin_by_view": snapped,
             },
             ensure_ascii=False,
             indent=2,

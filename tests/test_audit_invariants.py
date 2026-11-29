@@ -120,3 +120,77 @@ def test_prescriptions_and_key_point_correspondences(tmp_path: Path) -> None:
             """
         ).fetchall()
         assert len(unlinked_key) <= 15, f"Too many unlinked key points ({len(unlinked_key)}): {[r[0] for r in unlinked_key[:20]]}"
+
+
+def test_kht_exact_hand_proportions_and_zero_off_skin_points(tmp_path: Path) -> None:
+    from PIL import Image
+
+    _, atlas_path = _build_temp(tmp_path)
+    atlas = json.loads(atlas_path.read_text(encoding="utf-8"))
+    pts = atlas["points"]
+
+    # 1. KHT A-meridian exact proportions on hand_palm.jpg (MCP crease y=0.435, wrist y=0.842, tip y=0.078)
+    a1 = pts["KHT-A1"]["coordinates"][0]
+    a8 = pts["KHT-A8"]["coordinates"][0]
+    a12 = pts["KHT-A12"]["coordinates"][0]
+    a16 = pts["KHT-A16"]["coordinates"][0]
+    a28 = pts["KHT-A28"]["coordinates"][0]
+    a33 = pts["KHT-A33"]["coordinates"][0]
+    assert abs(a16["y"] - 0.435) <= 0.02, f"A16 must sit on middle-finger MCP crease (~0.435), got {a16['y']}"
+    assert abs(a8["y"] - (a1["y"] + a16["y"]) / 2) <= 0.015, f"A8 must be midpoint of A1-A16, got {a8['y']}"
+    assert abs(a12["y"] - (a8["y"] + a16["y"]) / 2) <= 0.015, f"A12 must be midpoint of A8-A16, got {a12['y']}"
+    assert abs(a28["y"] - 0.138) <= 0.025, f"A28 (nose) must sit on middle-finger pad whorl (~0.138), got {a28['y']}"
+    assert abs(a33["y"] - 0.078) <= 0.02, f"A33 must sit near middle fingertip (~0.078), got {a33['y']}"
+
+    # 2. KHT B-meridian exact joint alignment on hand_dorsum.jpg (MCP y=0.455, PIP y=0.335, DIP y=0.215)
+    b14 = pts["KHT-B14"]["coordinates"][0]
+    b19 = pts["KHT-B19"]["coordinates"][0]
+    b24 = pts["KHT-B24"]["coordinates"][0]
+    assert abs(b14["y"] - 0.455) <= 0.02, f"B14 must sit on middle MCP knuckle (~0.455), got {b14['y']}"
+    assert abs(b19["y"] - 0.335) <= 0.02, f"B19 (C7) must sit on middle PIP joint (~0.335), got {b19['y']}"
+    assert abs(b24["y"] - 0.215) <= 0.02, f"B24 (C1-2) must sit on middle DIP joint (~0.215), got {b24['y']}"
+
+    # 3. ZERO points across ALL 8 views may float in dark navy #0b1220 background (r < 32 and b - r >= 8)
+    off_skin: list[str] = []
+    for vmeta in atlas["views"]:
+        vcode = vmeta["code"]
+        img = Image.open(ROOT / "docs" / vmeta["image"]).convert("RGB")
+        W, H = img.size
+        for code, pt in pts.items():
+            for c in pt["coordinates"]:
+                if c["view_code"] != vcode:
+                    continue
+                px = min(W - 1, max(0, int(c["x"] * W)))
+                py = min(H - 1, max(0, int(c["y"] * H)))
+                r, g, b = img.getpixel((px, py))
+                if r < 32 and (b - r) >= 8:
+                    off_skin.append(f"{vcode}:{code}@({c['x']:.3f},{c['y']:.3f}) rgb={(r,g,b)}")
+    assert off_skin == [], f"{len(off_skin)} points floating in dark background: {off_skin[:15]}"
+
+
+def test_kht_special_points_and_multitradition_pubmed_evidence(tmp_path: Path) -> None:
+    db_path, _ = _build_temp(tmp_path)
+    with sqlite3.connect(db_path) as conn:
+        # KHT generic placeholder names should be significantly reduced (A1-A33, B1-B27, I10-I22, 60 오수혈 enriched)
+        generic_kht = conn.execute(
+            "SELECT COUNT(*) FROM acupoints WHERE tradition_code='kht' AND name_ko LIKE '%제%혈%'"
+        ).fetchone()[0]
+        assert generic_kht <= 160, f"Too many generic KHT names left: {generic_kht}"
+
+        # Key KHT Back-Shu (기유혈 I10..I22) must have authentic Korean names
+        i10_name = conn.execute("SELECT name_ko FROM acupoints WHERE code='KHT-I10'").fetchone()[0]
+        i14_name = conn.execute("SELECT name_ko FROM acupoints WHERE code='KHT-I14'").fetchone()[0]
+        assert "폐유" in i10_name, f"KHT-I10 should be 폐유, got {i10_name}"
+        assert "간유" in i14_name, f"KHT-I14 should be 간유, got {i14_name}"
+
+        # Verified PubMed clinical evidence must now cover ALL 4 traditions (not just TCM!)
+        trads_with_pm = {
+            r[0]
+            for r in conn.execute(
+                "SELECT DISTINCT a.tradition_code FROM pubmed_evidence pe JOIN acupoints a ON a.id = pe.acupoint_id"
+            ).fetchall()
+        }
+        assert trads_with_pm == {"tcm_acupressure", "kht", "foot_reflexology", "auricular"}, (
+            f"PubMed evidence missing traditions: {trads_with_pm}"
+        )
+

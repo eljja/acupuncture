@@ -1245,7 +1245,7 @@
     "coordinates": [
       {
         "view_code": "body_front",
-        "x": 0.44,
+        "x": 0.448,
         "y": 0.151,
         "side": "bilateral",
         "precision": "approximate",
@@ -2673,8 +2673,8 @@
     "coordinates": [
       {
         "view_code": "body_front",
-        "x": 0.44,
-        "y": 0.95,
+        "x": 0.424,
+        "y": 0.9332,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "great toe"
@@ -2724,7 +2724,7 @@
     "coordinates": [
       {
         "view_code": "body_front",
-        "x": 0.44,
+        "x": 0.424,
         "y": 0.93,
         "side": "bilateral",
         "precision": "approximate",
@@ -2775,8 +2775,8 @@
     "coordinates": [
       {
         "view_code": "body_front",
-        "x": 0.444,
-        "y": 0.915,
+        "x": 0.424,
+        "y": 0.9361,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "발",
@@ -2832,7 +2832,7 @@
     "coordinates": [
       {
         "view_code": "body_front",
-        "x": 0.439,
+        "x": 0.423,
         "y": 0.878,
         "side": "bilateral",
         "precision": "approximate",
@@ -3748,8 +3748,8 @@
     "coordinates": [
       {
         "view_code": "body_front",
-        "x": 0.216,
-        "y": 0.482,
+        "x": 0.208,
+        "y": 0.4736,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "ulna"
@@ -4586,8 +4586,8 @@
     "coordinates": [
       {
         "view_code": "body_back",
-        "x": 0.433,
-        "y": 0.158,
+        "x": 0.441,
+        "y": 0.1663,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "안면부"
@@ -4627,8 +4627,8 @@
     "coordinates": [
       {
         "view_code": "body_front",
-        "x": 0.435,
-        "y": 0.138,
+        "x": 0.447,
+        "y": 0.1254,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "안면부",
@@ -7285,7 +7285,7 @@
     "coordinates": [
       {
         "view_code": "body_front",
-        "x": 0.448,
+        "x": 0.42,
         "y": 0.911,
         "side": "bilateral",
         "precision": "approximate",
@@ -7342,7 +7342,7 @@
     "coordinates": [
       {
         "view_code": "body_front",
-        "x": 0.436,
+        "x": 0.42,
         "y": 0.91,
         "side": "bilateral",
         "precision": "approximate",
@@ -7398,8 +7398,8 @@
     "coordinates": [
       {
         "view_code": "body_front",
-        "x": 0.438,
-        "y": 0.896,
+        "x": 0.422,
+        "y": 0.8792,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "발"
@@ -7444,7 +7444,7 @@
     "coordinates": [
       {
         "view_code": "body_front",
-        "x": 0.439,
+        "x": 0.431,
         "y": 0.839,
         "side": "bilateral",
         "precision": "approximate",
@@ -7501,8 +7501,8 @@
     "coordinates": [
       {
         "view_code": "body_front",
-        "x": 0.443,
-        "y": 0.828,
+        "x": 0.439,
+        "y": 0.8238,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "종아리·정강이"
@@ -7655,7 +7655,7 @@
     "coordinates": [
       {
         "view_code": "body_front",
-        "x": 0.449,
+        "x": 0.441,
         "y": 0.742,
         "side": "bilateral",
         "precision": "approximate",
@@ -8486,8 +8486,8 @@
     "coordinates": [
       {
         "view_code": "body_front",
-        "x": 0.34,
-        "y": 0.315,
+        "x": 0.336,
+        "y": 0.3108,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "상완(윗팔)"
@@ -8939,7 +8939,7 @@
     "coordinates": [
       {
         "view_code": "body_back",
-        "x": 0.199,
+        "x": 0.211,
         "y": 0.451,
         "side": "bilateral",
         "precision": "approximate",
@@ -9535,8 +9535,8 @@
     "coordinates": [
       {
         "view_code": "body_back",
-        "x": 0.418,
-        "y": 0.151,
+        "x": 0.438,
+        "y": 0.1718,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "머리(두부)"
@@ -9581,8 +9581,8 @@
     "coordinates": [
       {
         "view_code": "body_back",
-        "x": 0.432,
-        "y": 0.136,
+        "x": 0.444,
+        "y": 0.1235,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "머리(두부)"
@@ -9673,8 +9673,8 @@
     "coordinates": [
       {
         "view_code": "body_front",
-        "x": 0.435,
-        "y": 0.126,
+        "x": 0.443,
+        "y": 0.1176,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "안면부",
@@ -9803,7 +9803,7 @@
     "coordinates": [
       {
         "view_code": "body_front",
-        "x": 0.437,
+        "x": 0.449,
         "y": 0.145,
         "side": "bilateral",
         "precision": "approximate",
@@ -10152,8 +10152,8 @@
     "coordinates": [
       {
         "view_code": "body_front",
-        "x": 0.418,
-        "y": 0.12,
+        "x": 0.43,
+        "y": 0.1074,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "머리(두부)"
@@ -10198,8 +10198,8 @@
     "coordinates": [
       {
         "view_code": "body_front",
-        "x": 0.411,
-        "y": 0.137,
+        "x": 0.435,
+        "y": 0.1117,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "머리(두부)"
@@ -10239,8 +10239,8 @@
     "coordinates": [
       {
         "view_code": "body_front",
-        "x": 0.405,
-        "y": 0.153,
+        "x": 0.425,
+        "y": 0.1741,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "머리(두부)"
@@ -10286,7 +10286,7 @@
       {
         "view_code": "body_front",
         "x": 0.398,
-        "y": 0.169,
+        "y": 0.1816,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "목(경부)"
@@ -11618,7 +11618,7 @@
     "coordinates": [
       {
         "view_code": "body_front",
-        "x": 0.43,
+        "x": 0.422,
         "y": 0.95,
         "side": "bilateral",
         "precision": "approximate",
@@ -11669,8 +11669,8 @@
     "coordinates": [
       {
         "view_code": "body_front",
-        "x": 0.439,
-        "y": 0.848,
+        "x": 0.431,
+        "y": 0.8396,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "발목"
@@ -11777,7 +11777,7 @@
     "coordinates": [
       {
         "view_code": "body_front",
-        "x": 0.445,
+        "x": 0.437,
         "y": 0.754,
         "side": "bilateral",
         "precision": "approximate",
@@ -12142,7 +12142,7 @@
     "coordinates": [
       {
         "view_code": "body_front",
-        "x": 0.5,
+        "x": 0.488,
         "y": 0.57,
         "side": "midline",
         "precision": "approximate",
@@ -12198,8 +12198,8 @@
     "coordinates": [
       {
         "view_code": "body_front",
-        "x": 0.5,
-        "y": 0.551,
+        "x": 0.488,
+        "y": 0.5384,
         "side": "midline",
         "precision": "approximate",
         "anchor_landmark": "lower abdomen"

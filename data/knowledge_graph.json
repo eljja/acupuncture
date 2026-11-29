@@ -49198,6 +49198,310 @@
       "pmids": [
         "25496446"
       ]
+    },
+    {
+      "code": "KHT-K9",
+      "mesh_term": "Postoperative Nausea and Vomiting (KHT K-9 RCTs)",
+      "mesh_id": "D020250",
+      "pmid_count": 5,
+      "pmids": [
+        "10992837",
+        "28779916",
+        "16781643",
+        "40072394",
+        "39679040"
+      ]
+    },
+    {
+      "code": "KHT-D2",
+      "mesh_term": "Postoperative Nausea and Vomiting (KHT K-D2 Double-Blind RCTs)",
+      "mesh_id": "D020250",
+      "pmid_count": 2,
+      "pmids": [
+        "12351304",
+        "16288616"
+      ]
+    },
+    {
+      "code": "KHT-F4",
+      "mesh_term": "Opioid-Related Nausea, Vomiting & Post-Cesarean Distress (RCT)",
+      "mesh_id": "D020250",
+      "pmid_count": 1,
+      "pmids": [
+        "28779916"
+      ]
+    },
+    {
+      "code": "KHT-I38",
+      "mesh_term": "Postoperative Back Pain Relief (Korean Hand Acupressure RCT)",
+      "mesh_id": "D001416",
+      "pmid_count": 1,
+      "pmids": [
+        "28779916"
+      ]
+    },
+    {
+      "code": "KHT-J2",
+      "mesh_term": "Postoperative Back Pain Relief (Korean Hand Acupressure RCT)",
+      "mesh_id": "D001416",
+      "pmid_count": 1,
+      "pmids": [
+        "28779916"
+      ]
+    },
+    {
+      "code": "KHT-H2",
+      "mesh_term": "Postoperative Abdominal Pain Relief (Korean Hand Acupressure RCT)",
+      "mesh_id": "D015746",
+      "pmid_count": 1,
+      "pmids": [
+        "28779916"
+      ]
+    },
+    {
+      "code": "KHT-H3",
+      "mesh_term": "Postoperative Abdominal Pain Relief (Korean Hand Acupressure RCT)",
+      "mesh_id": "D015746",
+      "pmid_count": 1,
+      "pmids": [
+        "28779916"
+      ]
+    },
+    {
+      "code": "KHT-H7",
+      "mesh_term": "Postoperative Abdominal Pain Relief (Korean Hand Acupressure RCT)",
+      "mesh_id": "D015746",
+      "pmid_count": 1,
+      "pmids": [
+        "28779916"
+      ]
+    },
+    {
+      "code": "KHT-L4",
+      "mesh_term": "Postoperative Abdominal Pain Relief (Korean Hand Acupressure RCT)",
+      "mesh_id": "D015746",
+      "pmid_count": 1,
+      "pmids": [
+        "28779916"
+      ]
+    },
+    {
+      "code": "KHT-M3",
+      "mesh_term": "Postoperative Abdominal Pain Relief (Korean Hand Acupressure RCT)",
+      "mesh_id": "D015746",
+      "pmid_count": 1,
+      "pmids": [
+        "28779916"
+      ]
+    },
+    {
+      "code": "KHT-M4",
+      "mesh_term": "Postoperative Abdominal Pain Relief (Korean Hand Acupressure RCT)",
+      "mesh_id": "D015746",
+      "pmid_count": 1,
+      "pmids": [
+        "28779916"
+      ]
+    },
+    {
+      "code": "KHT-A4",
+      "mesh_term": "Premenstrual Syndrome & Menopausal Symptoms (KHT Trials)",
+      "mesh_id": "D011293",
+      "pmid_count": 3,
+      "pmids": [
+        "18829443",
+        "20220033",
+        "20071900"
+      ]
+    },
+    {
+      "code": "KHT-A6",
+      "mesh_term": "Premenstrual Syndrome & Climacteric Hormonal Balance (KHT)",
+      "mesh_id": "D008593",
+      "pmid_count": 3,
+      "pmids": [
+        "18829443",
+        "20220033",
+        "20071900"
+      ]
+    },
+    {
+      "code": "KHT-A8",
+      "mesh_term": "Climacteric & Premenstrual Symptom Relief (KHT Basic Formula)",
+      "mesh_id": "D008593",
+      "pmid_count": 3,
+      "pmids": [
+        "18829443",
+        "20220033",
+        "20071900"
+      ]
+    },
+    {
+      "code": "KHT-A12",
+      "mesh_term": "Postoperative Nausea, Retching & Menopausal Care (KHT Trials)",
+      "mesh_id": "D009325",
+      "pmid_count": 3,
+      "pmids": [
+        "40072394",
+        "20220033",
+        "20071900"
+      ]
+    },
+    {
+      "code": "KHT-A16",
+      "mesh_term": "Koryo Hand Therapy Menopausal & Autonomic Balance Trials",
+      "mesh_id": "D008593",
+      "pmid_count": 2,
+      "pmids": [
+        "20220033",
+        "20071900"
+      ]
+    },
+    {
+      "code": "EAR-SHENMEN",
+      "mesh_term": "Insomnia, Anxiety, Pain & Addiction (Auricular Meta-Analyses & RCTs)",
+      "mesh_id": "D007319",
+      "pmid_count": 8,
+      "pmids": [
+        "39960920",
+        "35179436",
+        "34581941",
+        "38789059",
+        "38439651",
+        "34463759",
+        "35848978",
+        "39833716"
+      ]
+    },
+    {
+      "code": "EAR-HEART",
+      "mesh_term": "Insomnia & Depressive Symptoms (Auricular Acupressure RCTs)",
+      "mesh_id": "D007319",
+      "pmid_count": 4,
+      "pmids": [
+        "39960920",
+        "38789059",
+        "39833716",
+        "35179436"
+      ]
+    },
+    {
+      "code": "EAR-SUBCORTEX",
+      "mesh_term": "Sleep Quality & Knee Osteoarthritis Pain (Auricular RCTs)",
+      "mesh_id": "D007319",
+      "pmid_count": 4,
+      "pmids": [
+        "39960920",
+        "34463759",
+        "39833716",
+        "35179436"
+      ]
+    },
+    {
+      "code": "EAR-SYMPATHETIC",
+      "mesh_term": "Sleep Quality, Pain & NADA Protocol (Auricular RCTs)",
+      "mesh_id": "D001342",
+      "pmid_count": 3,
+      "pmids": [
+        "35179436",
+        "34463759",
+        "39833716"
+      ]
+    },
+    {
+      "code": "EAR-ENDOCRINE",
+      "mesh_term": "Labor Anxiety, Sleep & Postpartum Pain (Auricular RCTs)",
+      "mesh_id": "D001007",
+      "pmid_count": 3,
+      "pmids": [
+        "30208157",
+        "38379313",
+        "39833716"
+      ]
+    },
+    {
+      "code": "EAR-LARGE-INTESTINE",
+      "mesh_term": "Constipation Relief (Auricular Acupressure Crossover RCT)",
+      "mesh_id": "D003248",
+      "pmid_count": 1,
+      "pmids": [
+        "38439651"
+      ]
+    },
+    {
+      "code": "EAR-UTERUS",
+      "mesh_term": "Labor Anxiety Reduction (Triple-Blind Auriculotherapy RCT)",
+      "mesh_id": "D001007",
+      "pmid_count": 1,
+      "pmids": [
+        "30208157"
+      ]
+    },
+    {
+      "code": "EAR-LIVER",
+      "mesh_term": "Substance Withdrawal & NADA Protocol (Systematic Review)",
+      "mesh_id": "D019966",
+      "pmid_count": 1,
+      "pmids": [
+        "35179436"
+      ]
+    },
+    {
+      "code": "EAR-LUNG",
+      "mesh_term": "Substance Withdrawal & NADA Protocol (Systematic Review)",
+      "mesh_id": "D019966",
+      "pmid_count": 1,
+      "pmids": [
+        "35179436"
+      ]
+    },
+    {
+      "code": "EAR-KIDNEY",
+      "mesh_term": "Substance Withdrawal & NADA Protocol (Systematic Review)",
+      "mesh_id": "D019966",
+      "pmid_count": 1,
+      "pmids": [
+        "35179436"
+      ]
+    },
+    {
+      "code": "FR-SOLAR-PLEXUS",
+      "mesh_term": "Pain Anxiety & Sleep Quality (Foot Reflexology RCTs)",
+      "mesh_id": "D001007",
+      "pmid_count": 2,
+      "pmids": [
+        "32873443",
+        "36855141"
+      ]
+    },
+    {
+      "code": "FR-BRAIN",
+      "mesh_term": "Sleep Quality & Pain Anxiety Relief (Foot Reflexology RCTs)",
+      "mesh_id": "D012893",
+      "pmid_count": 2,
+      "pmids": [
+        "32873443",
+        "36855141"
+      ]
+    },
+    {
+      "code": "FR-HEART",
+      "mesh_term": "Pain Anxiety Reduction (Foot Reflexology Clinical Trial)",
+      "mesh_id": "D001007",
+      "pmid_count": 1,
+      "pmids": [
+        "32873443"
+      ]
+    },
+    {
+      "code": "FR-KIDNEY",
+      "mesh_term": "Comfort & Sleep Quality in Clinical Care (Foot Reflexology RCTs)",
+      "mesh_id": "D012893",
+      "pmid_count": 2,
+      "pmids": [
+        "32873443",
+        "36855141"
+      ]
     }
   ]
 }

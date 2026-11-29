@@ -20,8 +20,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.5,
-        "y": 0.86,
+        "x": 0.505,
+        "y": 0.842,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "손목 가로주름 정중앙"
@@ -62,8 +62,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.5,
-        "y": 0.81,
+        "x": 0.506,
+        "y": 0.766,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "A1 위 3등분점"
@@ -104,8 +104,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.5,
-        "y": 0.79,
+        "x": 0.506,
+        "y": 0.74,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "A1-A8 중점"
@@ -151,8 +151,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.5,
-        "y": 0.77,
+        "x": 0.506,
+        "y": 0.715,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "A4 바로 위"
@@ -192,8 +192,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.5,
-        "y": 0.75,
+        "x": 0.506,
+        "y": 0.689,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "A4-A8 중점"
@@ -239,8 +239,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.5,
-        "y": 0.7,
+        "x": 0.507,
+        "y": 0.638,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "A1-A16 정중앙"
@@ -285,8 +285,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.5,
-        "y": 0.66,
+        "x": 0.507,
+        "y": 0.587,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "A8-A12 중점"
@@ -322,8 +322,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.5,
-        "y": 0.62,
+        "x": 0.507,
+        "y": 0.536,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "손바닥 정중앙"
@@ -352,9 +352,9 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-A",
     "region_code": "hand_palm",
-    "name_ko": "A14 (거궐·심모혈 상응)",
+    "name_ko": "A14 (상완·위상부 상응점)",
     "name_hanja": "巨闕相應點",
-    "name_en": "KHT A14",
+    "name_en": "KHT A14 (Upper Stomach)",
     "aliases": [
       "수지 거궐",
       "심모혈"
@@ -365,12 +365,12 @@
     "proportional_measure": "A12~A16의 1/2 지점",
     "stimulation_method": "부드러운 지압 또는 압봉 부착",
     "cautions": "급성 흉통 시 즉시 응급 진료",
-    "summary": "명치 답답함, 역류성 속쓰림, 가슴 두근거림 완화 요혈",
+    "summary": "명치 아래·위장 상부 답답함, 역류성 속쓰림 완화 요혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.5,
-        "y": 0.58,
+        "x": 0.508,
+        "y": 0.486,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "A12-A16 중점"
@@ -393,25 +393,25 @@
     "code": "KHT-A16",
     "tradition_code": "kht",
     "meridian_code": "KHT-A",
-    "region_code": "hand_palm",
-    "name_ko": "A16 (심장·구미 상응점)",
+    "region_code": "finger_middle",
+    "name_ko": "A16 (거궐·심 기모혈 상응)",
     "name_hanja": "心臟相應點",
-    "name_en": "KHT A16",
+    "name_en": "KHT A16 (Heart Alarm-Mu)",
     "aliases": [
       "수지 심장점"
     ],
     "is_key_point": true,
-    "anatomical_location": "손바닥 상부 정중선, 제3중수골두 바로 아래 손금 부근",
+    "anatomical_location": "가운뎃손가락(제3지) 첫째마디(제1관절) 손바닥 가로주름 정중앙",
     "location_method": "중지 뿌리 관절(A20)에서 손바닥 쪽으로 내려온 심장 상응 위치",
     "proportional_measure": "A1~A20 구간에서 손바닥 상부 4/5 지점",
     "stimulation_method": "압봉 부착 또는 천천히 호흡하며 지압",
     "cautions": "과도한 강자극 지양",
-    "summary": "심장 순환, 가슴 두근거림, 스트레스 및 불면 완화 핵심 혈",
+    "summary": "심장 기모혈(거궐 상응) — 심장 순환, 가슴 두근거림, 명치 답답함, 불면 완화 핵심 요혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.5,
-        "y": 0.53,
+        "x": 0.508,
+        "y": 0.435,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "제3중수골두 하단 손금 중앙"
@@ -439,7 +439,7 @@
     "code": "KHT-A18",
     "tradition_code": "kht",
     "meridian_code": "KHT-A",
-    "region_code": "hand_palm",
+    "region_code": "finger_middle",
     "name_ko": "A18 (단중·심포모혈 상응)",
     "name_hanja": "膻中相應點",
     "name_en": "KHT A18",
@@ -457,8 +457,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.5,
-        "y": 0.47,
+        "x": 0.508,
+        "y": 0.395,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "A16-A20 중점"
@@ -499,8 +499,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.5,
-        "y": 0.42,
+        "x": 0.508,
+        "y": 0.348,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "중지 기저 가로주름 중앙"
@@ -540,8 +540,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.5,
-        "y": 0.35,
+        "x": 0.508,
+        "y": 0.305,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "중지 근위지절 정중앙"
@@ -576,8 +576,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.5,
-        "y": 0.28,
+        "x": 0.508,
+        "y": 0.255,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "중지 중간 관절 주름 중앙"
@@ -617,8 +617,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.5,
-        "y": 0.22,
+        "x": 0.508,
+        "y": 0.195,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "중지 둘째 마디 중앙"
@@ -653,8 +653,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.5,
-        "y": 0.16,
+        "x": 0.508,
+        "y": 0.138,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "중지 끝관절 주름 중앙"
@@ -695,8 +695,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.5,
-        "y": 0.1,
+        "x": 0.508,
+        "y": 0.106,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "중지 지문 정중앙"
@@ -742,8 +742,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.5,
-        "y": 0.05,
+        "x": 0.508,
+        "y": 0.078,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "중지 최선단"
@@ -789,7 +789,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.86,
+        "y": 0.848,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "손등 손목 정중앙"
@@ -826,7 +826,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.71,
+        "y": 0.652,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "손등 제3중수골 하부"
@@ -857,7 +857,7 @@
       "수지 등중앙점"
     ],
     "is_key_point": false,
-    "anatomical_location": "손등 정중선, 제3중수골 중상부",
+    "anatomical_location": "손등 가운뎃손가락 첫째 관절(제1관절·MCP 너클) 정중앙 (제7흉추 지양 상응)",
     "location_method": "손등 정중앙보다 약간 위(B7과 B19 사이)",
     "proportional_measure": "B1~B19의 14/19 지점",
     "stimulation_method": "압봉 또는 지압봉 자극",
@@ -867,7 +867,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.56,
+        "y": 0.455,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "손등 제3중수골 중상부"
@@ -890,7 +890,7 @@
     "code": "KHT-B19",
     "tradition_code": "kht",
     "meridian_code": "KHT-B",
-    "region_code": "hand_dorsum",
+    "region_code": "finger_middle",
     "name_ko": "B19 (대추·경추 하부 상응점)",
     "name_hanja": "大椎相應點",
     "name_en": "KHT B19",
@@ -898,7 +898,7 @@
       "수지 대추"
     ],
     "is_key_point": true,
-    "anatomical_location": "손등 중지 뿌리 관절(제3중수지절관절) 정중앙 바로 아래",
+    "anatomical_location": "손등 가운뎃손가락 둘째 관절(제2관절·PIP) 정중앙 (제7경추 대추 상응)",
     "location_method": "주먹을 쥐었을 때 튀어나오는 중지 너클(관절) 중앙",
     "proportional_measure": "제3중수지절관절(MCP) 배측 정중앙",
     "stimulation_method": "압봉 부착 또는 따뜻한 손으로 1~2분 마사지",
@@ -908,7 +908,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.43,
+        "y": 0.335,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "중지 등쪽 뿌리 너클 중앙"
@@ -940,7 +940,7 @@
       "뒷목 상응점"
     ],
     "is_key_point": true,
-    "anatomical_location": "중지 손등 쪽 끝마디 관절(DIP) 정중앙",
+    "anatomical_location": "손등 가운뎃손가락 셋째 관절(제3관절·DIP) 정중앙 (제1·2경추 풍부 상응)",
     "location_method": "가운데손가락 손등 첫 번째 마디 관절 중앙",
     "proportional_measure": "중지 DIP 관절 배측 중앙",
     "stimulation_method": "압봉 또는 지압봉으로 1분간 지그시 지압",
@@ -950,7 +950,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.21,
+        "y": 0.215,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "중지 등쪽 끝관절 중앙"
@@ -996,7 +996,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.16,
+        "y": 0.172,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "중지 손톱 뿌리 아래"
@@ -1037,7 +1037,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.05,
+        "y": 0.095,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "중지 손톱 최선단"
@@ -1078,8 +1078,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.6,
-        "y": 0.53,
+        "x": 0.592,
+        "y": 0.495,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "A16 약지쪽 외측"
@@ -1119,8 +1119,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.64,
-        "y": 0.34,
+        "x": 0.622,
+        "y": 0.295,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "약지 중지측 중간 관절 부근"
@@ -1160,8 +1160,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.65,
-        "y": 0.28,
+        "x": 0.624,
+        "y": 0.258,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "약지 둘째 마디 중지측"
@@ -1196,7 +1196,7 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.66,
+        "x": 0.626,
         "y": 0.14,
         "side": "bilateral",
         "precision": "exact",
@@ -1237,8 +1237,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.35,
-        "y": 0.14,
+        "x": 0.382,
+        "y": 0.145,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "약지 등쪽 손톱 중지측 모서리"
@@ -1278,8 +1278,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.35,
-        "y": 0.27,
+        "x": 0.378,
+        "y": 0.24,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "약지 등쪽 둘째마디 중지측"
@@ -1312,7 +1312,7 @@
     "code": "KHT-D7",
     "tradition_code": "kht",
     "meridian_code": "KHT-D",
-    "region_code": "hand_dorsum",
+    "region_code": "finger_ring",
     "name_ko": "D7 (곡지 상응점)",
     "name_hanja": "曲池相應點",
     "name_en": "KHT D7",
@@ -1329,8 +1329,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.37,
-        "y": 0.44,
+        "x": 0.374,
+        "y": 0.395,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "약지 뿌리 관절 중지측"
@@ -1358,7 +1358,7 @@
     "code": "KHT-D12",
     "tradition_code": "kht",
     "meridian_code": "KHT-D",
-    "region_code": "hand_dorsum",
+    "region_code": "finger_ring",
     "name_ko": "D12 (견우·어깨 상응점)",
     "name_hanja": "肩髃相應點",
     "name_en": "KHT D12",
@@ -1375,8 +1375,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.4,
-        "y": 0.56,
+        "x": 0.385,
+        "y": 0.465,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "손등 3·4중수골 사이 상부"
@@ -1416,8 +1416,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.47,
-        "y": 0.13,
+        "x": 0.48,
+        "y": 0.165,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "중지 지문부 A29 양옆"
@@ -1453,8 +1453,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.46,
-        "y": 0.35,
+        "x": 0.476,
+        "y": 0.32,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "중지 첫째마디 A22 양옆"
@@ -1500,8 +1500,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.43,
-        "y": 0.7,
+        "x": 0.452,
+        "y": 0.638,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "A8 양옆 외측"
@@ -1541,8 +1541,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.235,
-        "y": 0.56,
+        "x": 0.265,
+        "y": 0.59,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "검지 첫째마디 상단"
@@ -1587,8 +1587,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.175,
-        "y": 0.48,
+        "x": 0.195,
+        "y": 0.488,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "검지 둘째마디 측면"
@@ -1623,8 +1623,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.145,
-        "y": 0.43,
+        "x": 0.132,
+        "y": 0.405,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "검지 끝 선단"
@@ -1664,8 +1664,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.79,
-        "y": 0.3,
+        "x": 0.748,
+        "y": 0.338,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "검지 둘째마디 중지측"
@@ -1705,8 +1705,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.775,
-        "y": 0.38,
+        "x": 0.74,
+        "y": 0.415,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "검지 첫째마디 중지측"
@@ -1752,8 +1752,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.41,
-        "y": 0.62,
+        "x": 0.455,
+        "y": 0.538,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "A12 좌측 비장 상응부"
@@ -1793,8 +1793,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.355,
-        "y": 0.37,
+        "x": 0.384,
+        "y": 0.395,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "소지 첫째마디 약지측"
@@ -1834,8 +1834,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.345,
-        "y": 0.28,
+        "x": 0.38,
+        "y": 0.24,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "소지 중간관절 약지측"
@@ -1880,8 +1880,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.335,
-        "y": 0.14,
+        "x": 0.38,
+        "y": 0.128,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "소지 끝 약지측"
@@ -1921,8 +1921,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.66,
-        "y": 0.25,
+        "x": 0.626,
+        "y": 0.235,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "소지 등쪽 둘째마디"
@@ -1962,8 +1962,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.655,
-        "y": 0.34,
+        "x": 0.628,
+        "y": 0.285,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "소지 등쪽 첫째마디 상단"
@@ -1986,7 +1986,7 @@
     "code": "KHT-H7",
     "tradition_code": "kht",
     "meridian_code": "KHT-H",
-    "region_code": "hand_dorsum",
+    "region_code": "finger_index",
     "name_ko": "H7 (소해·견갑 상응점)",
     "name_hanja": "肩胛相應點",
     "name_en": "KHT H7",
@@ -2003,8 +2003,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.63,
-        "y": 0.48,
+        "x": 0.628,
+        "y": 0.405,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "소지 뿌리 관절 아래"
@@ -2039,8 +2039,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.46,
-        "y": 0.21,
+        "x": 0.472,
+        "y": 0.215,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "중지 등쪽 B24 양옆"
@@ -2069,9 +2069,9 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-I",
     "region_code": "hand_dorsum",
-    "name_ko": "I14 (심수 상응점)",
-    "name_hanja": "心兪相應點",
-    "name_en": "KHT I14",
+    "name_ko": "I14 (간유·간 기유혈)",
+    "name_hanja": "肝兪相應點",
+    "name_en": "KHT I14 (Liver Back-Shu)",
     "aliases": [
       "수지 심수"
     ],
@@ -2081,12 +2081,12 @@
     "proportional_measure": "B14 수평선 양측",
     "stimulation_method": "압봉 또는 부드러운 지압",
     "cautions": "과압박 지양",
-    "summary": "가슴 두근거림, 불면증, 등 상부 결림 완화 요혈",
+    "summary": "간장 기유혈 — 간 피로, 눈 피로, 등 중부 결림 및 근육 긴장 완화 핵심 요혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.44,
-        "y": 0.55,
+        "x": 0.455,
+        "y": 0.508,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "손등 B14 양옆"
@@ -2127,8 +2127,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.44,
-        "y": 0.71,
+        "x": 0.446,
+        "y": 0.652,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "손등 B7 양옆"
@@ -2157,9 +2157,9 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-I",
     "region_code": "hand_dorsum",
-    "name_ko": "I21 (대장수 상응점)",
-    "name_hanja": "大腸兪相應點",
-    "name_en": "KHT I21",
+    "name_ko": "I21 (소장유·소장 기유혈)",
+    "name_hanja": "小腸兪相應點",
+    "name_en": "KHT I21 (Small Intestine Back-Shu)",
     "aliases": [
       "수지 대장수"
     ],
@@ -2169,12 +2169,12 @@
     "proportional_measure": "I19 하단 요추 4번 상응",
     "stimulation_method": "압봉 부착 또는 지압",
     "cautions": "무리한 강자극 지양",
-    "summary": "하부 요통, 좌골신경통, 변비 동반 허리 통증 완화 요혈",
+    "summary": "소장 기유혈 — 하부 요통, 천골 통증, 하복부·장 기능 조절 요혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.45,
-        "y": 0.76,
+        "x": 0.444,
+        "y": 0.71,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "손등 I19 바로 아래"
@@ -2198,9 +2198,9 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-I",
     "region_code": "finger_pinky",
-    "name_ko": "I38 (곤륜·아킬레스 상응점)",
-    "name_hanja": "崑崙相應點",
-    "name_en": "KHT I38",
+    "name_ko": "I38 (속골·방광유혈·팔성혈)",
+    "name_hanja": "束骨相應點",
+    "name_en": "KHT I38 (Bladder Shu / Eight Confluence)",
     "aliases": [
       "수지 곤륜"
     ],
@@ -2210,12 +2210,12 @@
     "proportional_measure": "방광기맥 경혈 상응 (소지 끝관절)",
     "stimulation_method": "압봉 또는 지압봉 자극",
     "cautions": "임산부는 강한 곤륜 상응 자극 주의",
-    "summary": "요통, 뒷목 결림, 좌골신경통 및 발목 통증 완화 핵심 요혈",
+    "summary": "방광기맥 유혈·팔성혈(H2 짝) — 요통, 뒷목 결림, 좌골신경통 완화 핵심 요혈 (PubMed RCT 근거)",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.21,
-        "y": 0.27,
+        "x": 0.228,
+        "y": 0.335,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "소지 등쪽 끝관절 부근"
@@ -2255,8 +2255,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.84,
-        "y": 0.22,
+        "x": 0.784,
+        "y": 0.258,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "소지 끝 외측 모서리"
@@ -2296,8 +2296,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.83,
-        "y": 0.26,
+        "x": 0.78,
+        "y": 0.335,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "소지 외측 끝관절"
@@ -2332,8 +2332,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.82,
-        "y": 0.31,
+        "x": 0.775,
+        "y": 0.378,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "소지 중간관절 외측"
@@ -2379,8 +2379,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.44,
-        "y": 0.74,
+        "x": 0.478,
+        "y": 0.638,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "A6 외측 하부"
@@ -2420,8 +2420,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.67,
-        "y": 0.3,
+        "x": 0.643,
+        "y": 0.295,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "약지 전면 중간관절 정중앙"
@@ -2471,8 +2471,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.67,
-        "y": 0.25,
+        "x": 0.645,
+        "y": 0.242,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "약지 전면 둘째마디 중앙"
@@ -2512,8 +2512,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.67,
-        "y": 0.13,
+        "x": 0.642,
+        "y": 0.132,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "약지 최선단 정중앙"
@@ -2553,8 +2553,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.33,
-        "y": 0.3,
+        "x": 0.361,
+        "y": 0.285,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "약지 등쪽 중간관절 정중앙"
@@ -2599,8 +2599,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.33,
-        "y": 0.5,
+        "x": 0.372,
+        "y": 0.495,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "손등 제4중수골 상부"
@@ -2641,8 +2641,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.46,
-        "y": 0.12,
+        "x": 0.526,
+        "y": 0.215,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "중지 끝마디 측면"
@@ -2682,8 +2682,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.45,
-        "y": 0.21,
+        "x": 0.528,
+        "y": 0.285,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "중지 끝관절 외측면"
@@ -2734,8 +2734,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.56,
-        "y": 0.43,
+        "x": 0.542,
+        "y": 0.455,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "중지 너클 B19 옆"
@@ -2770,8 +2770,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.775,
-        "y": 0.54,
+        "x": 0.742,
+        "y": 0.565,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "검지 등쪽 첫째마디 상단"
@@ -2811,8 +2811,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.815,
-        "y": 0.47,
+        "x": 0.798,
+        "y": 0.462,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "검지 등쪽 끝관절"
@@ -2852,8 +2852,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.855,
-        "y": 0.41,
+        "x": 0.83,
+        "y": 0.412,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "검지 등쪽 선단"
@@ -2893,8 +2893,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.215,
-        "y": 0.47,
+        "x": 0.22,
+        "y": 0.505,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "검지 둘째마디 엄지측"
@@ -2928,9 +2928,9 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-N",
     "region_code": "hand_palm",
-    "name_ko": "N17 (기문·담낭 상응점)",
-    "name_hanja": "期門相應點",
-    "name_en": "KHT N17",
+    "name_ko": "N17 (일월·담 기모혈)",
+    "name_hanja": "日月相應點",
+    "name_en": "KHT N17 (Gallbladder Alarm-Mu)",
     "aliases": [
       "수지 기문"
     ],
@@ -2940,12 +2940,12 @@
     "proportional_measure": "N18 바로 아래 간·담 경계",
     "stimulation_method": "압봉 또는 부드러운 지압",
     "cautions": "우상복부 급성 통증 시 병원 진료",
-    "summary": "옆구리 결림, 소화불량, 간 피로 완화 요혈",
+    "summary": "담낭 기모혈 — 옆구리 결림, 소화불량, 담즙 순환 및 간담 피로 완화 요혈",
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.57,
-        "y": 0.6,
+        "x": 0.535,
+        "y": 0.545,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "A12 우상방 외측"
@@ -2969,9 +2969,9 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-N",
     "region_code": "hand_palm",
-    "name_ko": "N18 (간모혈 상응점)",
-    "name_hanja": "肝募穴相應點",
-    "name_en": "KHT N18",
+    "name_ko": "N18 (기문·간 기모혈)",
+    "name_hanja": "期門相應點",
+    "name_en": "KHT N18 (Liver Alarm-Mu)",
     "aliases": [
       "수지 간모혈",
       "간장 상응점"
@@ -2986,8 +2986,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.58,
-        "y": 0.57,
+        "x": 0.558,
+        "y": 0.518,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "A14 약지쪽 외측 간 상응부"
@@ -3032,8 +3032,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.43,
-        "y": 0.75,
+        "x": 0.442,
+        "y": 0.685,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "E22 바로 아래"
@@ -3073,8 +3073,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.43,
-        "y": 0.66,
+        "x": 0.4542,
+        "y": 0.6187,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "A10 양옆"
@@ -3115,7 +3115,7 @@
       {
         "view_code": "hand_dorsum",
         "x": 0.5,
-        "y": 0.63,
+        "y": 0.54,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "손등 정중앙"
@@ -3139,9 +3139,9 @@
     "tradition_code": "kht",
     "meridian_code": "KHT-I",
     "region_code": "hand_dorsum",
-    "name_ko": "I16 (간수·비수 상응부)",
-    "name_hanja": "肝兪相應點",
-    "name_en": "KHT I16",
+    "name_ko": "I16 (비유·비장 기유혈)",
+    "name_hanja": "脾兪相應點",
+    "name_en": "KHT I16 (Spleen Back-Shu)",
     "aliases": [
       "수지 간수"
     ],
@@ -3151,12 +3151,12 @@
     "proportional_measure": "I14와 I19 사이 중간 상부",
     "stimulation_method": "압봉 또는 지압봉 자극",
     "cautions": "힘줄 사이 부드럽게 자극",
-    "summary": "등 결림, 간 피로, 눈 피로 및 소화불량 배후 요혈",
+    "summary": "비장 기유혈 — 비위 소화불량, 만성 피로, 부종 및 등 결림 완화 요혈",
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.44,
-        "y": 0.62,
+        "x": 0.452,
+        "y": 0.556,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "손등 중앙 양옆"
@@ -3196,8 +3196,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.45,
-        "y": 0.16,
+        "x": 0.527,
+        "y": 0.25,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "중지 끝마디 측면 중앙"
@@ -3237,8 +3237,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.63,
-        "y": 0.43,
+        "x": 0.618,
+        "y": 0.38,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "약지 뿌리 관절 중지측"
@@ -3278,8 +3278,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.205,
-        "y": 0.52,
+        "x": 0.228,
+        "y": 0.538,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "검지 중간관절 외측"
@@ -3319,8 +3319,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.165,
-        "y": 0.41,
+        "x": 0.155,
+        "y": 0.415,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "검지 끝 엄지측 모서리"
@@ -3360,8 +3360,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.2,
-        "y": 0.36,
+        "x": 0.258,
+        "y": 0.508,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "소지 등쪽 중간관절"
@@ -3401,8 +3401,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.35,
-        "y": 0.21,
+        "x": 0.38,
+        "y": 0.188,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "약지 등쪽 끝관절 중지측"
@@ -3442,8 +3442,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.805,
-        "y": 0.22,
+        "x": 0.758,
+        "y": 0.258,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "검지 끝 중지측 모서리"
@@ -3483,8 +3483,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.665,
-        "y": 0.14,
+        "x": 0.625,
+        "y": 0.145,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "소지 등쪽 선단 외측"
@@ -3524,8 +3524,8 @@
     "coordinates": [
       {
         "view_code": "hand_dorsum",
-        "x": 0.33,
-        "y": 0.13,
+        "x": 0.36,
+        "y": 0.145,
         "side": "bilateral",
         "precision": "exact",
         "anchor_landmark": "약지 등쪽 최선단"
@@ -3565,8 +3565,8 @@
     "coordinates": [
       {
         "view_code": "hand_palm",
-        "x": 0.265,
-        "y": 0.53,
+        "x": 0.29,
+        "y": 0.6,
         "side": "bilateral",
         "precision": "approximate",
         "anchor_landmark": "검지 첫째마디 엄지측"

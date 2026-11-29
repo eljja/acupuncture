@@ -7,7 +7,10 @@
     "name_ko": "양구",
     "name_hanja": "梁丘",
     "name_en": "Liangqiu",
-    "aliases": ["위극혈", "무릎 위 2촌"],
+    "aliases": [
+      "위극혈",
+      "무릎 위 2촌"
+    ],
     "is_key_point": true,
     "anatomical_location": "무릎뼈(슬개골) 바깥쪽 위 모서리에서 허벅지 방향으로 2촌 위",
     "location_method": "무릎을 굽혔을 때 슬개골 외상연에서 손가락 세 마디 위 근육 사이 오목부",
@@ -15,10 +18,27 @@
     "stimulation_method": "엄지로 3~5초씩 10회 지그시 압박",
     "cautions": "과압박 지양",
     "summary": "급성 위통, 위경련, 속쓰림 및 무릎 통증 완화 위경 극혈",
-    "coordinates": [{"view_code": "body_front", "x": 0.40, "y": 0.67, "side": "bilateral", "precision": "exact", "anchor_landmark": "슬개골 외상연 위 2촌"}],
+    "coordinates": [
+      {
+        "view_code": "body_front",
+        "x": 0.4,
+        "y": 0.67,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "슬개골 외상연 위 2촌"
+      }
+    ],
     "effects": [
-      {"symptom_code": "gastritis_heartburn", "relevance": 3, "efficacy_detail": "위경 극혈로 급성 위통·위경련 진정에 핵심 활용"},
-      {"symptom_code": "knee_leg_pain", "relevance": 2, "efficacy_detail": "무릎 앞·외측 통증 완화"}
+      {
+        "symptom_code": "gastritis_heartburn",
+        "relevance": 3,
+        "efficacy_detail": "위경 극혈로 급성 위통·위경련 진정에 핵심 활용"
+      },
+      {
+        "symptom_code": "knee_leg_pain",
+        "relevance": 2,
+        "efficacy_detail": "무릎 앞·외측 통증 완화"
+      }
     ]
   },
   {
@@ -29,7 +49,11 @@
     "name_ko": "족삼리",
     "name_hanja": "足三里",
     "name_en": "Zusanli",
-    "aliases": ["장수혈", "두복삼리류", "무릎 아래 3촌"],
+    "aliases": [
+      "장수혈",
+      "두복삼리류",
+      "무릎 아래 3촌"
+    ],
     "is_key_point": true,
     "anatomical_location": "무릎 바깥쪽 오목한 곳(외슬안)에서 아래로 3촌(손가락 네 마디), 정강이뼈 바깥쪽 한 마디 옆",
     "location_method": "무릎뼈 아래 바깥 오목한 곳에서 손가락 네 마디 내려온 정강이 외측 근육 융기부",
@@ -37,12 +61,37 @@
     "stimulation_method": "엄지나 지압봉으로 1~2분간 뻐근한 느낌이 들도록 지그시 압박",
     "cautions": "정맥류·혈전 부위 직접 강압 피함",
     "summary": "소화불량, 위장 강화, 만성피로 회복, 면역력 및 무릎·다리 통증의 최대표 만능 요혈",
-    "coordinates": [{"view_code": "body_front", "x": 0.39, "y": 0.77, "side": "bilateral", "precision": "exact", "anchor_landmark": "무릎 외측 아래 3촌"}],
+    "coordinates": [
+      {
+        "view_code": "body_front",
+        "x": 0.39,
+        "y": 0.77,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "무릎 외측 아래 3촌"
+      }
+    ],
     "effects": [
-      {"symptom_code": "indigestion", "relevance": 3, "efficacy_detail": "두복삼리류(복부·소화기 대표 사총혈)로 소화불량·위장 허약 개선"},
-      {"symptom_code": "fatigue_vitality", "relevance": 3, "efficacy_detail": "면역력과 원기를 보강하는 대표 장수·피로회복 경혈"},
-      {"symptom_code": "gastritis_heartburn", "relevance": 2, "efficacy_detail": "만성 위염과 복부 팽만 완화"},
-      {"symptom_code": "knee_leg_pain", "relevance": 2, "efficacy_detail": "무릎과 다리 피로·통증 완화"}
+      {
+        "symptom_code": "indigestion",
+        "relevance": 3,
+        "efficacy_detail": "두복삼리류(복부·소화기 대표 사총혈)로 소화불량·위장 허약 개선"
+      },
+      {
+        "symptom_code": "fatigue_vitality",
+        "relevance": 3,
+        "efficacy_detail": "면역력과 원기를 보강하는 대표 장수·피로회복 경혈"
+      },
+      {
+        "symptom_code": "gastritis_heartburn",
+        "relevance": 2,
+        "efficacy_detail": "만성 위염과 복부 팽만 완화"
+      },
+      {
+        "symptom_code": "knee_leg_pain",
+        "relevance": 2,
+        "efficacy_detail": "무릎과 다리 피로·통증 완화"
+      }
     ]
   },
   {
@@ -53,7 +102,10 @@
     "name_ko": "풍륭",
     "name_hanja": "豐隆",
     "name_en": "Fenglong",
-    "aliases": ["거담혈", "정강이 중앙 외측"],
+    "aliases": [
+      "거담혈",
+      "정강이 중앙 외측"
+    ],
     "is_key_point": true,
     "anatomical_location": "무릎 외측(외슬안)과 바깥쪽 복사뼈의 정중앙 높이, 정강이뼈에서 바깥쪽으로 2횡지",
     "location_method": "정강이 앞 바깥쪽 근육의 가장 두툼한 한가운데 지점",
@@ -61,11 +113,32 @@
     "stimulation_method": "엄지나 마사지볼로 1~2분간 깊게 지압",
     "cautions": "근육 멍 주의",
     "summary": "가래·담음 해소, 어지럼증, 소화불량, 부종 및 다리 무거움 완화 요혈",
-    "coordinates": [{"view_code": "body_front", "x": 0.39, "y": 0.82, "side": "bilateral", "precision": "exact", "anchor_landmark": "정강이 외측 정중앙"}],
+    "coordinates": [
+      {
+        "view_code": "body_front",
+        "x": 0.39,
+        "y": 0.82,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "정강이 외측 정중앙"
+      }
+    ],
     "effects": [
-      {"symptom_code": "cough_asthma", "relevance": 3, "efficacy_detail": "가래를 삭이고 기관지 답답함을 줄이는 대표 거담혈"},
-      {"symptom_code": "dizziness", "relevance": 3, "efficacy_detail": "머리 무거움과 어지럼증 완화"},
-      {"symptom_code": "edema_urinary", "relevance": 2, "efficacy_detail": "다리 붓기 및 습담 제거 보조"}
+      {
+        "symptom_code": "cough_asthma",
+        "relevance": 3,
+        "efficacy_detail": "가래를 삭이고 기관지 답답함을 줄이는 대표 거담혈"
+      },
+      {
+        "symptom_code": "dizziness",
+        "relevance": 3,
+        "efficacy_detail": "머리 무거움과 어지럼증 완화"
+      },
+      {
+        "symptom_code": "edema_urinary",
+        "relevance": 2,
+        "efficacy_detail": "다리 붓기 및 습담 제거 보조"
+      }
     ]
   },
   {
@@ -76,7 +149,9 @@
     "name_ko": "내정",
     "name_hanja": "內庭",
     "name_en": "Neiting",
-    "aliases": ["둘째·셋째 발가락 사이"],
+    "aliases": [
+      "둘째·셋째 발가락 사이"
+    ],
     "is_key_point": false,
     "anatomical_location": "발등 둘째·셋째 발가락 사이 갈라진 물갈퀴 끝 오목한 곳",
     "location_method": "2·3번째 발가락 사이 오목한 경계 지점",
@@ -84,10 +159,27 @@
     "stimulation_method": "엄지·검지로 발등과 발바닥을 함께 잡아 1분간 지압",
     "cautions": "과압박 지양",
     "summary": "위열성 속쓰림, 치통, 식욕 과다 및 소화불량 완화 요혈",
-    "coordinates": [{"view_code": "foot_dorsum", "x": 0.50, "y": 0.25, "side": "bilateral", "precision": "exact", "anchor_landmark": "2·3발가락 사이 물갈퀴"}],
+    "coordinates": [
+      {
+        "view_code": "foot_dorsum",
+        "x": 0.5,
+        "y": 0.25,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "2·3발가락 사이 물갈퀴"
+      }
+    ],
     "effects": [
-      {"symptom_code": "gastritis_heartburn", "relevance": 3, "efficacy_detail": "위열로 인한 속쓰림·구취·위통 완화"},
-      {"symptom_code": "toothache_jaw", "relevance": 2, "efficacy_detail": "윗니 치통 및 잇몸 열감 완화"}
+      {
+        "symptom_code": "gastritis_heartburn",
+        "relevance": 3,
+        "efficacy_detail": "위열로 인한 속쓰림·구취·위통 완화"
+      },
+      {
+        "symptom_code": "toothache_jaw",
+        "relevance": 2,
+        "efficacy_detail": "윗니 치통 및 잇몸 열감 완화"
+      }
     ]
   },
   {
@@ -98,7 +190,9 @@
     "name_ko": "공손",
     "name_hanja": "公孫",
     "name_en": "Gongsun",
-    "aliases": ["발 안쪽 아치 상단"],
+    "aliases": [
+      "발 안쪽 아치 상단"
+    ],
     "is_key_point": true,
     "anatomical_location": "발 안쪽 제1중족골 기저부 앞아래 오목한 곳(적백육제)",
     "location_method": "엄지발가락 뿌리 관절에서 발뒤꿈치 쪽으로 1촌 내려와 뼈 아래 오목하게 패인 곳",
@@ -106,11 +200,32 @@
     "stimulation_method": "엄지로 발 안쪽 뼈 아래를 1~2분간 지그시 지압",
     "cautions": "임산부 강자극 주의",
     "summary": "위통, 소화불량, 메스꺼움(내관과 배합) 및 생리통 완화 핵심 요혈",
-    "coordinates": [{"view_code": "foot_dorsum", "x": 0.28, "y": 0.48, "side": "bilateral", "precision": "exact", "anchor_landmark": "발 내측 제1중족골 기저부"}],
+    "coordinates": [
+      {
+        "view_code": "foot_dorsum",
+        "x": 0.28,
+        "y": 0.48,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "발 내측 제1중족골 기저부"
+      }
+    ],
     "effects": [
-      {"symptom_code": "gastritis_heartburn", "relevance": 3, "efficacy_detail": "내관(PC6)과 배합해 위통·위경련 완화에 탁월"},
-      {"symptom_code": "indigestion", "relevance": 3, "efficacy_detail": "복부 팽만과 만성 소화불량 개선"},
-      {"symptom_code": "menstrual_pain", "relevance": 2, "efficacy_detail": "생리통 및 하복부 통증 완화"}
+      {
+        "symptom_code": "gastritis_heartburn",
+        "relevance": 3,
+        "efficacy_detail": "내관(PC6)과 배합해 위통·위경련 완화에 탁월"
+      },
+      {
+        "symptom_code": "indigestion",
+        "relevance": 3,
+        "efficacy_detail": "복부 팽만과 만성 소화불량 개선"
+      },
+      {
+        "symptom_code": "menstrual_pain",
+        "relevance": 2,
+        "efficacy_detail": "생리통 및 하복부 통증 완화"
+      }
     ]
   },
   {
@@ -121,7 +236,10 @@
     "name_ko": "삼음교",
     "name_hanja": "三陰交",
     "name_en": "Sanyinjiao",
-    "aliases": ["안쪽 복사뼈 위 3촌", "부인과 대표혈"],
+    "aliases": [
+      "안쪽 복사뼈 위 3촌",
+      "부인과 대표혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "안쪽 복사뼈 가장 높은 곳(내과첨)에서 위로 3촌(손가락 네 마디), 정강이뼈(경골) 바로 뒤쪽 오목한 곳",
     "location_method": "안쪽 복사뼈 위에 손가락 네 개를 올려 닿는 높이, 뼈 뒤쪽 가장자리",
@@ -129,12 +247,37 @@
     "stimulation_method": "엄지로 정강이뼈 뒤쪽을 3~5초씩 1~2분간 지그시 지압",
     "cautions": "임산부는 자궁 수축 유발 우려가 있어 지압·침 모두 금기",
     "summary": "생리통, 생리불순, 불면증, 부종, 수족냉증 및 소화불량의 최대표 요혈",
-    "coordinates": [{"view_code": "body_front", "x": 0.44, "y": 0.87, "side": "bilateral", "precision": "exact", "anchor_landmark": "안쪽 복사뼈 위 3촌"}],
+    "coordinates": [
+      {
+        "view_code": "body_front",
+        "x": 0.424,
+        "y": 0.87,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "안쪽 복사뼈 위 3촌"
+      }
+    ],
     "effects": [
-      {"symptom_code": "menstrual_pain", "relevance": 3, "efficacy_detail": "간·비·신 3음경이 교차하는 생리통·부인과 최대표 경혈"},
-      {"symptom_code": "insomnia", "relevance": 3, "efficacy_detail": "하체 순환 안정과 수면 질 개선"},
-      {"symptom_code": "edema_urinary", "relevance": 3, "efficacy_detail": "하체 부종 및 배뇨 기능 개선"},
-      {"symptom_code": "cold_extremities", "relevance": 2, "efficacy_detail": "손발·하복부 냉증 완화"}
+      {
+        "symptom_code": "menstrual_pain",
+        "relevance": 3,
+        "efficacy_detail": "간·비·신 3음경이 교차하는 생리통·부인과 최대표 경혈"
+      },
+      {
+        "symptom_code": "insomnia",
+        "relevance": 3,
+        "efficacy_detail": "하체 순환 안정과 수면 질 개선"
+      },
+      {
+        "symptom_code": "edema_urinary",
+        "relevance": 3,
+        "efficacy_detail": "하체 부종 및 배뇨 기능 개선"
+      },
+      {
+        "symptom_code": "cold_extremities",
+        "relevance": 2,
+        "efficacy_detail": "손발·하복부 냉증 완화"
+      }
     ]
   },
   {
@@ -145,7 +288,9 @@
     "name_ko": "음릉천",
     "name_hanja": "陰陵泉",
     "name_en": "Yinlingquan",
-    "aliases": ["무릎 안쪽 부종혈"],
+    "aliases": [
+      "무릎 안쪽 부종혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "무릎 안쪽 아래, 정강이뼈 안쪽을 따라 위로 쓸어올릴 때 뼈가 넓어지며 멈추는 오목한 곳",
     "location_method": "정강이 안쪽 뼈 가장자리를 무릎 쪽으로 밀어 올리다 턱 걸리는 함몰부",
@@ -153,10 +298,27 @@
     "stimulation_method": "엄지로 1~2분간 부드럽게 지압",
     "cautions": "압통이 강한 부위이므로 서서히 강도 조절",
     "summary": "다리 부종, 수분 정체, 배뇨 불편감 및 무릎 안쪽 통증 핵심 요혈",
-    "coordinates": [{"view_code": "body_front", "x": 0.44, "y": 0.76, "side": "bilateral", "precision": "exact", "anchor_landmark": "무릎 안쪽 경골 하연 오목부"}],
+    "coordinates": [
+      {
+        "view_code": "body_front",
+        "x": 0.44,
+        "y": 0.76,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "무릎 안쪽 경골 하연 오목부"
+      }
+    ],
     "effects": [
-      {"symptom_code": "edema_urinary", "relevance": 3, "efficacy_detail": "체내 습기와 부종 배출의 최대표 경혈"},
-      {"symptom_code": "knee_leg_pain", "relevance": 3, "efficacy_detail": "무릎 내측 통증과 다리 무거움 완화"}
+      {
+        "symptom_code": "edema_urinary",
+        "relevance": 3,
+        "efficacy_detail": "체내 습기와 부종 배출의 최대표 경혈"
+      },
+      {
+        "symptom_code": "knee_leg_pain",
+        "relevance": 3,
+        "efficacy_detail": "무릎 내측 통증과 다리 무거움 완화"
+      }
     ]
   },
   {
@@ -167,7 +329,9 @@
     "name_ko": "혈해",
     "name_hanja": "血海",
     "name_en": "Xuehai",
-    "aliases": ["무릎 안쪽 위 2촌"],
+    "aliases": [
+      "무릎 안쪽 위 2촌"
+    ],
     "is_key_point": true,
     "anatomical_location": "무릎뼈(슬개골) 안쪽 위 모서리에서 허벅지 방향으로 2촌 위, 내측광근 융기부",
     "location_method": "무릎을 굽히고 반대편 손바닥으로 무릎을 감쌌을 때 엄지 끝이 닿는 허벅지 안쪽",
@@ -175,11 +339,32 @@
     "stimulation_method": "엄지로 1~2분간 지그시 지압",
     "cautions": "혈전·정맥염 부위 직접 압박 금지",
     "summary": "혈액순환, 생리통, 수족냉증 및 무릎 관절 통증 완화 요혈",
-    "coordinates": [{"view_code": "body_front", "x": 0.44, "y": 0.67, "side": "bilateral", "precision": "exact", "anchor_landmark": "슬개골 내상연 위 2촌"}],
+    "coordinates": [
+      {
+        "view_code": "body_front",
+        "x": 0.44,
+        "y": 0.67,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "슬개골 내상연 위 2촌"
+      }
+    ],
     "effects": [
-      {"symptom_code": "menstrual_pain", "relevance": 3, "efficacy_detail": "어혈을 풀고 골반 혈류를 돕는 부인과 핵심 혈"},
-      {"symptom_code": "cold_extremities", "relevance": 2, "efficacy_detail": "말초 혈액순환 개선"},
-      {"symptom_code": "knee_leg_pain", "relevance": 2, "efficacy_detail": "무릎 내측 통증 완화"}
+      {
+        "symptom_code": "menstrual_pain",
+        "relevance": 3,
+        "efficacy_detail": "어혈을 풀고 골반 혈류를 돕는 부인과 핵심 혈"
+      },
+      {
+        "symptom_code": "cold_extremities",
+        "relevance": 2,
+        "efficacy_detail": "말초 혈액순환 개선"
+      },
+      {
+        "symptom_code": "knee_leg_pain",
+        "relevance": 2,
+        "efficacy_detail": "무릎 내측 통증 완화"
+      }
     ]
   },
   {
@@ -190,7 +375,9 @@
     "name_ko": "정명",
     "name_hanja": "睛明",
     "name_en": "Jingming",
-    "aliases": ["눈 안쪽 구석 혈"],
+    "aliases": [
+      "눈 안쪽 구석 혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "눈 안쪽 구석(내안각)에서 코뼈 쪽으로 살짝 위 오목한 곳",
     "location_method": "눈을 감고 눈 앞머리 바로 안쪽 콧대 옆 오목한 지점",
@@ -198,9 +385,22 @@
     "stimulation_method": "엄지와 검지로 양쪽 콧대 안쪽을 매우 부드럽게 30초간 지압",
     "cautions": "안구를 절대 누르지 말고 코뼈 쪽 방향으로만 가볍게 압박",
     "summary": "눈의 피로, 안구건조, 시야 침침함 및 앞머리 두통 완화 대표 요혈",
-    "coordinates": [{"view_code": "head_face", "x": 0.43, "y": 0.47, "side": "bilateral", "precision": "exact", "anchor_landmark": "눈 안쪽 구석 콧대 옆"}],
+    "coordinates": [
+      {
+        "view_code": "head_face",
+        "x": 0.43,
+        "y": 0.47,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "눈 안쪽 구석 콧대 옆"
+      }
+    ],
     "effects": [
-      {"symptom_code": "eye_fatigue", "relevance": 3, "efficacy_detail": "눈을 맑게 하는 안구 피로·건조감 최대표 경혈"}
+      {
+        "symptom_code": "eye_fatigue",
+        "relevance": 3,
+        "efficacy_detail": "눈을 맑게 하는 안구 피로·건조감 최대표 경혈"
+      }
     ]
   },
   {
@@ -211,7 +411,9 @@
     "name_ko": "찬죽",
     "name_hanja": "攢竹",
     "name_en": "Cuanzhu",
-    "aliases": ["눈썹 안쪽 끝"],
+    "aliases": [
+      "눈썹 안쪽 끝"
+    ],
     "is_key_point": true,
     "anatomical_location": "양쪽 눈썹 안쪽 끝부분의 뼈 가장자리 오목한 곳",
     "location_method": "눈썹이 시작되는 안쪽 끝을 아래에서 위로 살짝 밀어 올리면 만져지는 오목부",
@@ -219,11 +421,32 @@
     "stimulation_method": "엄지 끝으로 위로 살짝 받치듯 1분간 부드럽게 지압",
     "cautions": "안구 직접 압박 금지",
     "summary": "눈의 피로, 앞머리 두통, 코막힘 및 딸꾹질 완화 대표 요혈",
-    "coordinates": [{"view_code": "head_face", "x": 0.42, "y": 0.41, "side": "bilateral", "precision": "exact", "anchor_landmark": "눈썹 안쪽 끝"}],
+    "coordinates": [
+      {
+        "view_code": "head_face",
+        "x": 0.42,
+        "y": 0.41,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "눈썹 안쪽 끝"
+      }
+    ],
     "effects": [
-      {"symptom_code": "eye_fatigue", "relevance": 3, "efficacy_detail": "눈 피로와 눈 주변 뻐근함 즉각 완화"},
-      {"symptom_code": "headache", "relevance": 3, "efficacy_detail": "이마·미간 두통 완화"},
-      {"symptom_code": "nasal_congestion", "relevance": 2, "efficacy_detail": "전두동 울혈 및 코막힘 완화"}
+      {
+        "symptom_code": "eye_fatigue",
+        "relevance": 3,
+        "efficacy_detail": "눈 피로와 눈 주변 뻐근함 즉각 완화"
+      },
+      {
+        "symptom_code": "headache",
+        "relevance": 3,
+        "efficacy_detail": "이마·미간 두통 완화"
+      },
+      {
+        "symptom_code": "nasal_congestion",
+        "relevance": 2,
+        "efficacy_detail": "전두동 울혈 및 코막힘 완화"
+      }
     ]
   },
   {
@@ -234,7 +457,9 @@
     "name_ko": "천주",
     "name_hanja": "天柱",
     "name_en": "Tianzhu",
-    "aliases": ["뒷목 두 기둥 근육"],
+    "aliases": [
+      "뒷목 두 기둥 근육"
+    ],
     "is_key_point": true,
     "anatomical_location": "뒷목 머리카락 경계선(후발제), 정중선에서 양옆 1.3촌 굵은 승모근 바깥 가장자리",
     "location_method": "풍지혈보다 약간 안쪽, 뒷목의 굵은 두 기둥 근육 바깥쪽 오목한 곳",
@@ -242,11 +467,32 @@
     "stimulation_method": "양손 엄지로 뒷목 위쪽을 1~2분간 지그시 압박",
     "cautions": "과도한 강압 피함",
     "summary": "뒷목 뻣뻣함, 거북목, 후두부 두통, 눈의 피로 및 어깨결림 핵심 요혈",
-    "coordinates": [{"view_code": "body_back", "x": 0.47, "y": 0.14, "side": "bilateral", "precision": "exact", "anchor_landmark": "뒷목 굵은 근육 외측 상단"}],
+    "coordinates": [
+      {
+        "view_code": "body_back",
+        "x": 0.47,
+        "y": 0.14,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "뒷목 굵은 근육 외측 상단"
+      }
+    ],
     "effects": [
-      {"symptom_code": "neck_shoulder_pain", "relevance": 3, "efficacy_detail": "거북목과 뒷목 근육 뭉침 완화의 대표 경혈"},
-      {"symptom_code": "headache", "relevance": 3, "efficacy_detail": "후두부 두통 및 뒷골 당김 완화"},
-      {"symptom_code": "eye_fatigue", "relevance": 2, "efficacy_detail": "안구 피로 완화"}
+      {
+        "symptom_code": "neck_shoulder_pain",
+        "relevance": 3,
+        "efficacy_detail": "거북목과 뒷목 근육 뭉침 완화의 대표 경혈"
+      },
+      {
+        "symptom_code": "headache",
+        "relevance": 3,
+        "efficacy_detail": "후두부 두통 및 뒷골 당김 완화"
+      },
+      {
+        "symptom_code": "eye_fatigue",
+        "relevance": 2,
+        "efficacy_detail": "안구 피로 완화"
+      }
     ]
   },
   {
@@ -257,7 +503,9 @@
     "name_ko": "폐수",
     "name_hanja": "肺兪",
     "name_en": "Feishu",
-    "aliases": ["폐 배수혈"],
+    "aliases": [
+      "폐 배수혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "등 제3흉추 극돌기 아래에서 양옆으로 1.5촌(손가락 두 마디)",
     "location_method": "목 뒤 대추뼈(C7)에서 아래로 척추 마디 3개 내려간 높이의 양옆 1.5촌",
@@ -265,10 +513,27 @@
     "stimulation_method": "마사지볼을 벽에 대고 등 상부를 부드럽게 압박하거나 온찜질",
     "cautions": "척추 뼈 직접 압박 지양",
     "summary": "기침, 천식, 감기, 비염 및 등 상부 결림 완화 폐 배수혈",
-    "coordinates": [{"view_code": "body_back", "x": 0.46, "y": 0.24, "side": "bilateral", "precision": "exact", "anchor_landmark": "제3흉추 양옆 1.5촌"}],
+    "coordinates": [
+      {
+        "view_code": "body_back",
+        "x": 0.46,
+        "y": 0.24,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "제3흉추 양옆 1.5촌"
+      }
+    ],
     "effects": [
-      {"symptom_code": "cough_asthma", "relevance": 3, "efficacy_detail": "폐 배수혈로 기침·가래·기관지 기능 강화"},
-      {"symptom_code": "common_cold", "relevance": 2, "efficacy_detail": "호흡기 감기 회복 보조"}
+      {
+        "symptom_code": "cough_asthma",
+        "relevance": 3,
+        "efficacy_detail": "폐 배수혈로 기침·가래·기관지 기능 강화"
+      },
+      {
+        "symptom_code": "common_cold",
+        "relevance": 2,
+        "efficacy_detail": "호흡기 감기 회복 보조"
+      }
     ]
   },
   {
@@ -279,7 +544,9 @@
     "name_ko": "심수",
     "name_hanja": "心兪",
     "name_en": "Xinshu",
-    "aliases": ["심장 배수혈"],
+    "aliases": [
+      "심장 배수혈"
+    ],
     "is_key_point": false,
     "anatomical_location": "등 제5흉추 극돌기 아래에서 양옆으로 1.5촌",
     "location_method": "양쪽 견갑골 안쪽 중앙 높이, 척추 양옆 1.5촌",
@@ -287,10 +554,27 @@
     "stimulation_method": "마사지볼이나 파트너의 엄지로 부드럽게 1분간 압박",
     "cautions": "과압박 지양",
     "summary": "불면증, 가슴 두근거림, 스트레스 및 등 결림 완화 심장 배수혈",
-    "coordinates": [{"view_code": "body_back", "x": 0.46, "y": 0.27, "side": "bilateral", "precision": "exact", "anchor_landmark": "제5흉추 양옆 1.5촌"}],
+    "coordinates": [
+      {
+        "view_code": "body_back",
+        "x": 0.46,
+        "y": 0.27,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "제5흉추 양옆 1.5촌"
+      }
+    ],
     "effects": [
-      {"symptom_code": "insomnia", "relevance": 3, "efficacy_detail": "심신 안정으로 불면증 개선"},
-      {"symptom_code": "palpitation_chest", "relevance": 2, "efficacy_detail": "가슴 두근거림과 답답함 완화"}
+      {
+        "symptom_code": "insomnia",
+        "relevance": 3,
+        "efficacy_detail": "심신 안정으로 불면증 개선"
+      },
+      {
+        "symptom_code": "palpitation_chest",
+        "relevance": 2,
+        "efficacy_detail": "가슴 두근거림과 답답함 완화"
+      }
     ]
   },
   {
@@ -301,7 +585,9 @@
     "name_ko": "간수",
     "name_hanja": "肝兪",
     "name_en": "Ganshu",
-    "aliases": ["간 배수혈"],
+    "aliases": [
+      "간 배수혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "등 제9흉추 극돌기 아래에서 양옆으로 1.5촌",
     "location_method": "견갑골 아래 끝(T7)에서 척추 두 마디 아래 높이의 양옆 1.5촌",
@@ -309,11 +595,32 @@
     "stimulation_method": "마사지볼 또는 따뜻한 손으로 등 중하부 지압",
     "cautions": "척추 직접 강압 지양",
     "summary": "간 피로, 만성피로, 눈의 피로, 스트레스 및 등 결림 완화 간 배수혈",
-    "coordinates": [{"view_code": "body_back", "x": 0.46, "y": 0.33, "side": "bilateral", "precision": "exact", "anchor_landmark": "제9흉추 양옆 1.5촌"}],
+    "coordinates": [
+      {
+        "view_code": "body_back",
+        "x": 0.46,
+        "y": 0.33,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "제9흉추 양옆 1.5촌"
+      }
+    ],
     "effects": [
-      {"symptom_code": "liver_detox", "relevance": 3, "efficacy_detail": "간 배수혈로 간 피로와 숙취 회복 보조"},
-      {"symptom_code": "eye_fatigue", "relevance": 2, "efficacy_detail": "눈의 피로와 건조감 완화"},
-      {"symptom_code": "fatigue_vitality", "relevance": 2, "efficacy_detail": "만성 피로 회복"}
+      {
+        "symptom_code": "liver_detox",
+        "relevance": 3,
+        "efficacy_detail": "간 배수혈로 간 피로와 숙취 회복 보조"
+      },
+      {
+        "symptom_code": "eye_fatigue",
+        "relevance": 2,
+        "efficacy_detail": "눈의 피로와 건조감 완화"
+      },
+      {
+        "symptom_code": "fatigue_vitality",
+        "relevance": 2,
+        "efficacy_detail": "만성 피로 회복"
+      }
     ]
   },
   {
@@ -324,7 +631,9 @@
     "name_ko": "비수",
     "name_hanja": "脾兪",
     "name_en": "Pishu",
-    "aliases": ["비장 배수혈"],
+    "aliases": [
+      "비장 배수혈"
+    ],
     "is_key_point": false,
     "anatomical_location": "등 제11흉추 극돌기 아래에서 양옆으로 1.5촌",
     "location_method": "간수에서 척추 두 마디 아래 높이의 양옆 1.5촌",
@@ -332,10 +641,27 @@
     "stimulation_method": "온찜질 또는 부드러운 지압",
     "cautions": "과압박 지양",
     "summary": "만성 소화불량, 식욕부진, 복부 팽만 및 피로 완화 비장 배수혈",
-    "coordinates": [{"view_code": "body_back", "x": 0.46, "y": 0.36, "side": "bilateral", "precision": "exact", "anchor_landmark": "제11흉추 양옆 1.5촌"}],
+    "coordinates": [
+      {
+        "view_code": "body_back",
+        "x": 0.46,
+        "y": 0.36,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "제11흉추 양옆 1.5촌"
+      }
+    ],
     "effects": [
-      {"symptom_code": "indigestion", "relevance": 3, "efficacy_detail": "만성 소화불량과 위장 허약 개선"},
-      {"symptom_code": "fatigue_vitality", "relevance": 2, "efficacy_detail": "식곤증 및 기력 저하 보조"}
+      {
+        "symptom_code": "indigestion",
+        "relevance": 3,
+        "efficacy_detail": "만성 소화불량과 위장 허약 개선"
+      },
+      {
+        "symptom_code": "fatigue_vitality",
+        "relevance": 2,
+        "efficacy_detail": "식곤증 및 기력 저하 보조"
+      }
     ]
   },
   {
@@ -346,7 +672,9 @@
     "name_ko": "위수",
     "name_hanja": "胃兪",
     "name_en": "Weishu",
-    "aliases": ["위장 배수혈"],
+    "aliases": [
+      "위장 배수혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "등 제12흉추 극돌기 아래에서 양옆으로 1.5촌",
     "location_method": "비수 바로 한 마디 아래, 갈비뼈가 끝나는 높이 척추 양옆 1.5촌",
@@ -354,10 +682,27 @@
     "stimulation_method": "등 뒤 위장 높이 양옆을 따뜻하게 지압",
     "cautions": "과도한 강압 피함",
     "summary": "소화불량, 위염, 속쓰림 및 위장 연동 등 통증 완화 위장 배수혈",
-    "coordinates": [{"view_code": "body_back", "x": 0.46, "y": 0.38, "side": "bilateral", "precision": "exact", "anchor_landmark": "제12흉추 양옆 1.5촌"}],
+    "coordinates": [
+      {
+        "view_code": "body_back",
+        "x": 0.46,
+        "y": 0.38,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "제12흉추 양옆 1.5촌"
+      }
+    ],
     "effects": [
-      {"symptom_code": "indigestion", "relevance": 3, "efficacy_detail": "위 배수혈로 중완(CV12)과 함께 소화불량 해소"},
-      {"symptom_code": "gastritis_heartburn", "relevance": 3, "efficacy_detail": "위염·속쓰림 및 명치 배후 통증 완화"}
+      {
+        "symptom_code": "indigestion",
+        "relevance": 3,
+        "efficacy_detail": "위 배수혈로 중완(CV12)과 함께 소화불량 해소"
+      },
+      {
+        "symptom_code": "gastritis_heartburn",
+        "relevance": 3,
+        "efficacy_detail": "위염·속쓰림 및 명치 배후 통증 완화"
+      }
     ]
   },
   {
@@ -368,7 +713,9 @@
     "name_ko": "신수",
     "name_hanja": "腎兪",
     "name_en": "Shenshu",
-    "aliases": ["허리 양옆 신장혈"],
+    "aliases": [
+      "허리 양옆 신장혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "허리 제2요추 극돌기 아래(배꼽 반대편 명문 높이)에서 양옆으로 1.5촌",
     "location_method": "배꼽 정반대편 등(명문)에서 양옆으로 손가락 두 마디 떨어진 허리 기립근 부위",
@@ -376,12 +723,37 @@
     "stimulation_method": "양손을 허리에 얹고 엄지로 1~2분간 지그시 누르거나 따뜻하게 비벼줌",
     "cautions": "신장 결석·급성 염증 통증 시 강한 타격 금지",
     "summary": "요통, 만성피로, 부종, 이명 및 생리통 완화의 최핵심 허리 요혈",
-    "coordinates": [{"view_code": "body_back", "x": 0.46, "y": 0.43, "side": "bilateral", "precision": "exact", "anchor_landmark": "제2요추 양옆 1.5촌"}],
+    "coordinates": [
+      {
+        "view_code": "body_back",
+        "x": 0.46,
+        "y": 0.43,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "제2요추 양옆 1.5촌"
+      }
+    ],
     "effects": [
-      {"symptom_code": "low_back_pain", "relevance": 3, "efficacy_detail": "만성 요통과 허리 피로 완화의 최대표 허리 경혈"},
-      {"symptom_code": "edema_urinary", "relevance": 3, "efficacy_detail": "신장 기능 보조 및 부종 완화"},
-      {"symptom_code": "fatigue_vitality", "relevance": 3, "efficacy_detail": "원기 보강과 만성 피로 회복"},
-      {"symptom_code": "tinnitus_ear", "relevance": 2, "efficacy_detail": "피로성 이명 보조 완화"}
+      {
+        "symptom_code": "low_back_pain",
+        "relevance": 3,
+        "efficacy_detail": "만성 요통과 허리 피로 완화의 최대표 허리 경혈"
+      },
+      {
+        "symptom_code": "edema_urinary",
+        "relevance": 3,
+        "efficacy_detail": "신장 기능 보조 및 부종 완화"
+      },
+      {
+        "symptom_code": "fatigue_vitality",
+        "relevance": 3,
+        "efficacy_detail": "원기 보강과 만성 피로 회복"
+      },
+      {
+        "symptom_code": "tinnitus_ear",
+        "relevance": 2,
+        "efficacy_detail": "피로성 이명 보조 완화"
+      }
     ]
   },
   {
@@ -392,7 +764,9 @@
     "name_ko": "대장수",
     "name_hanja": "大腸兪",
     "name_en": "Dachangshu",
-    "aliases": ["허리띠 높이 양옆 혈"],
+    "aliases": [
+      "허리띠 높이 양옆 혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "허리 제4요추 극돌기 아래(양 골반 뼈 상단 연결선 높이)에서 양옆으로 1.5촌",
     "location_method": "양쪽 골반 윗선(장골능)을 연결한 높이에서 척추 양옆 손가락 두 마디",
@@ -400,10 +774,27 @@
     "stimulation_method": "양손 엄지로 허리 아래를 1~2분간 지압",
     "cautions": "급성 요추 디스크 방사통 시 부드럽게 자극",
     "summary": "하부 요통, 좌골신경통, 변비 및 복통 완화 핵심 요혈",
-    "coordinates": [{"view_code": "body_back", "x": 0.46, "y": 0.47, "side": "bilateral", "precision": "exact", "anchor_landmark": "제4요추 양옆 1.5촌"}],
+    "coordinates": [
+      {
+        "view_code": "body_back",
+        "x": 0.46,
+        "y": 0.47,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "제4요추 양옆 1.5촌"
+      }
+    ],
     "effects": [
-      {"symptom_code": "low_back_pain", "relevance": 3, "efficacy_detail": "요추 4~5번 부근 하부 요통 완화의 대표 경혈"},
-      {"symptom_code": "constipation", "relevance": 2, "efficacy_detail": "대장 배수혈로 변비 보조 완화"}
+      {
+        "symptom_code": "low_back_pain",
+        "relevance": 3,
+        "efficacy_detail": "요추 4~5번 부근 하부 요통 완화의 대표 경혈"
+      },
+      {
+        "symptom_code": "constipation",
+        "relevance": 2,
+        "efficacy_detail": "대장 배수혈로 변비 보조 완화"
+      }
     ]
   },
   {
@@ -414,7 +805,10 @@
     "name_ko": "위중",
     "name_hanja": "委中",
     "name_en": "Weizhong",
-    "aliases": ["요배위중구", "오금 정중앙"],
+    "aliases": [
+      "요배위중구",
+      "오금 정중앙"
+    ],
     "is_key_point": true,
     "anatomical_location": "무릎 뒤쪽 오금 주름(슬와횡문)의 정중앙",
     "location_method": "무릎을 살짝 구부렸을 때 뒤쪽 접히는 주름의 정확히 한가운데",
@@ -422,10 +816,27 @@
     "stimulation_method": "양손 중지·검지로 무릎 뒤 오금을 1분간 부드럽게 지압",
     "cautions": "슬와동맥·신경이 지나므로 너무 강하게 찌르지 않음",
     "summary": "요통, 등 통증, 좌골신경통 및 무릎·종아리 당김 완화의 대표 사총혈",
-    "coordinates": [{"view_code": "body_back", "x": 0.42, "y": 0.72, "side": "bilateral", "precision": "exact", "anchor_landmark": "무릎 뒤 오금 주름 정중앙"}],
+    "coordinates": [
+      {
+        "view_code": "body_back",
+        "x": 0.42,
+        "y": 0.72,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "무릎 뒤 오금 주름 정중앙"
+      }
+    ],
     "effects": [
-      {"symptom_code": "low_back_pain", "relevance": 3, "efficacy_detail": "요배위중구(허리·등 통증 대표 사총혈)로 요통 즉각 완화"},
-      {"symptom_code": "knee_leg_pain", "relevance": 3, "efficacy_detail": "오금 당김·종아리 경련·좌골신경통 완화"}
+      {
+        "symptom_code": "low_back_pain",
+        "relevance": 3,
+        "efficacy_detail": "요배위중구(허리·등 통증 대표 사총혈)로 요통 즉각 완화"
+      },
+      {
+        "symptom_code": "knee_leg_pain",
+        "relevance": 3,
+        "efficacy_detail": "오금 당김·종아리 경련·좌골신경통 완화"
+      }
     ]
   },
   {
@@ -436,7 +847,9 @@
     "name_ko": "승산",
     "name_hanja": "承山",
     "name_en": "Chengshan",
-    "aliases": ["종아리 알 중앙 혈"],
+    "aliases": [
+      "종아리 알 중앙 혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "종아리 뒤쪽 중앙, 발끝을 세웠을 때 종아리 근육(비복근)이 역V자(人자)로 갈라지는 정점",
     "location_method": "까치발을 들면 종아리 한가운데 근육이 갈라지며 쏙 들어가는 지점",
@@ -444,11 +857,32 @@
     "stimulation_method": "엄지로 종아리 근육을 위로 들어올리듯 1~2분간 지압",
     "cautions": "심부정맥혈전 의심 시 마사지 금지",
     "summary": "종아리 쥐(경련), 다리 부종, 요통 및 좌골신경통 완화 핵심 요혈",
-    "coordinates": [{"view_code": "body_back", "x": 0.42, "y": 0.81, "side": "bilateral", "precision": "exact", "anchor_landmark": "종아리 비복근 갈라지는 정점"}],
+    "coordinates": [
+      {
+        "view_code": "body_back",
+        "x": 0.42,
+        "y": 0.81,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "종아리 비복근 갈라지는 정점"
+      }
+    ],
     "effects": [
-      {"symptom_code": "knee_leg_pain", "relevance": 3, "efficacy_detail": "종아리 쥐·근육 뭉침·하지 피로 완화의 최대표 경혈"},
-      {"symptom_code": "low_back_pain", "relevance": 2, "efficacy_detail": "허리에서 다리로 당기는 통증 완화"},
-      {"symptom_code": "edema_urinary", "relevance": 2, "efficacy_detail": "종아리 붓기 완화"}
+      {
+        "symptom_code": "knee_leg_pain",
+        "relevance": 3,
+        "efficacy_detail": "종아리 쥐·근육 뭉침·하지 피로 완화의 최대표 경혈"
+      },
+      {
+        "symptom_code": "low_back_pain",
+        "relevance": 2,
+        "efficacy_detail": "허리에서 다리로 당기는 통증 완화"
+      },
+      {
+        "symptom_code": "edema_urinary",
+        "relevance": 2,
+        "efficacy_detail": "종아리 붓기 완화"
+      }
     ]
   },
   {
@@ -459,7 +893,9 @@
     "name_ko": "곤륜",
     "name_hanja": "崑崙",
     "name_en": "Kunlun",
-    "aliases": ["바깥 복사뼈 뒤 오목점"],
+    "aliases": [
+      "바깥 복사뼈 뒤 오목점"
+    ],
     "is_key_point": true,
     "anatomical_location": "바깥쪽 복사뼈(외과첨)와 아킬레스건 사이의 오목하게 들어간 정중앙",
     "location_method": "외측 복사뼈 뒤쪽과 아킬레스건 사이 함몰부",
@@ -468,13 +904,39 @@
     "cautions": "임산부는 자궁 수축 우려로 강한 자극 금기",
     "summary": "요통, 좌골신경통, 뒷목 결림, 두통 및 발목 통증 완화 핵심 요혈",
     "coordinates": [
-      {"view_code": "body_back", "x": 0.40, "y": 0.91, "side": "bilateral", "precision": "exact", "anchor_landmark": "바깥 복사뼈-아킬레스건 사이"},
-      {"view_code": "foot_dorsum", "x": 0.72, "y": 0.84, "side": "bilateral", "precision": "exact", "anchor_landmark": "바깥 복사뼈 뒤"}
+      {
+        "view_code": "body_back",
+        "x": 0.4,
+        "y": 0.91,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "바깥 복사뼈-아킬레스건 사이"
+      },
+      {
+        "view_code": "foot_dorsum",
+        "x": 0.635,
+        "y": 0.825,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "바깥 복사뼈 뒤"
+      }
     ],
     "effects": [
-      {"symptom_code": "low_back_pain", "relevance": 3, "efficacy_detail": "허리 통증과 좌골신경통 완화의 대표 원위혈"},
-      {"symptom_code": "neck_shoulder_pain", "relevance": 2, "efficacy_detail": "뒷목 뻣뻣함과 후두부 통증 완화"},
-      {"symptom_code": "knee_leg_pain", "relevance": 2, "efficacy_detail": "발목·아킬레스건 통증 완화"}
+      {
+        "symptom_code": "low_back_pain",
+        "relevance": 3,
+        "efficacy_detail": "허리 통증과 좌골신경통 완화의 대표 원위혈"
+      },
+      {
+        "symptom_code": "neck_shoulder_pain",
+        "relevance": 2,
+        "efficacy_detail": "뒷목 뻣뻣함과 후두부 통증 완화"
+      },
+      {
+        "symptom_code": "knee_leg_pain",
+        "relevance": 2,
+        "efficacy_detail": "발목·아킬레스건 통증 완화"
+      }
     ]
   },
   {
@@ -485,7 +947,9 @@
     "name_ko": "신맥",
     "name_hanja": "申脈",
     "name_en": "Shenmai",
-    "aliases": ["바깥 복사뼈 바로 아래"],
+    "aliases": [
+      "바깥 복사뼈 바로 아래"
+    ],
     "is_key_point": false,
     "anatomical_location": "바깥쪽 복사뼈(외과첨) 바로 직하 오목한 곳",
     "location_method": "외측 복사뼈 끝에서 아래로 약 0.5촌 내려간 함몰부",
@@ -493,10 +957,27 @@
     "stimulation_method": "엄지 끝으로 1분간 부드럽게 지압",
     "cautions": "발목 급성 염좌 부종 시 강압 피함",
     "summary": "불면증(조해와 배합), 두통, 어지럼증 및 발목 외측 통증 완화 요혈",
-    "coordinates": [{"view_code": "foot_dorsum", "x": 0.73, "y": 0.82, "side": "bilateral", "precision": "exact", "anchor_landmark": "바깥 복사뼈 직하"}],
+    "coordinates": [
+      {
+        "view_code": "foot_dorsum",
+        "x": 0.64,
+        "y": 0.795,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "바깥 복사뼈 직하"
+      }
+    ],
     "effects": [
-      {"symptom_code": "insomnia", "relevance": 2, "efficacy_detail": "조해(KI6)와 함께 수면 리듬 조절"},
-      {"symptom_code": "headache", "relevance": 2, "efficacy_detail": "두통 및 어지럼증 완화"}
+      {
+        "symptom_code": "insomnia",
+        "relevance": 2,
+        "efficacy_detail": "조해(KI6)와 함께 수면 리듬 조절"
+      },
+      {
+        "symptom_code": "headache",
+        "relevance": 2,
+        "efficacy_detail": "두통 및 어지럼증 완화"
+      }
     ]
   },
   {
@@ -507,7 +988,10 @@
     "name_ko": "용천",
     "name_hanja": "湧泉",
     "name_en": "Yongquan",
-    "aliases": ["발바닥 ㅅ자 오목점", "원기 샘물혈"],
+    "aliases": [
+      "발바닥 ㅅ자 오목점",
+      "원기 샘물혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "발바닥에서 발가락을 오므렸을 때 사람 인(人)자 모양으로 가장 깊게 패이는 앞 1/3 정중앙",
     "location_method": "발가락을 제외한 발바닥 길이의 앞 1/3과 뒤 2/3 경계 정중앙 오목부",
@@ -515,12 +999,37 @@
     "stimulation_method": "양손 엄지를 겹쳐 발바닥 중앙을 1~2분간 깊고 리드미컬하게 지압",
     "cautions": "족저근막염 급성 통증 시 부드럽게 자극",
     "summary": "만성피로 회복, 불면증, 혈압 안정, 두통, 수족냉증 및 부종의 최대표 발바닥 요혈",
-    "coordinates": [{"view_code": "foot_sole", "x": 0.49, "y": 0.38, "side": "bilateral", "precision": "exact", "anchor_landmark": "발바닥 앞 1/3 人자 오목부"}],
+    "coordinates": [
+      {
+        "view_code": "foot_sole",
+        "x": 0.49,
+        "y": 0.38,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "발바닥 앞 1/3 人자 오목부"
+      }
+    ],
     "effects": [
-      {"symptom_code": "fatigue_vitality", "relevance": 3, "efficacy_detail": "기운이 샘솟는 곳으로 만성 피로 회복의 최대표 경혈"},
-      {"symptom_code": "insomnia", "relevance": 3, "efficacy_detail": "상열감을 아래로 내려 불면증 완화"},
-      {"symptom_code": "hypertension_support", "relevance": 3, "efficacy_detail": "머리 열감과 혈압 상승 안정 보조"},
-      {"symptom_code": "cold_extremities", "relevance": 2, "efficacy_detail": "발 시림과 말초 순환 개선"}
+      {
+        "symptom_code": "fatigue_vitality",
+        "relevance": 3,
+        "efficacy_detail": "기운이 샘솟는 곳으로 만성 피로 회복의 최대표 경혈"
+      },
+      {
+        "symptom_code": "insomnia",
+        "relevance": 3,
+        "efficacy_detail": "상열감을 아래로 내려 불면증 완화"
+      },
+      {
+        "symptom_code": "hypertension_support",
+        "relevance": 3,
+        "efficacy_detail": "머리 열감과 혈압 상승 안정 보조"
+      },
+      {
+        "symptom_code": "cold_extremities",
+        "relevance": 2,
+        "efficacy_detail": "발 시림과 말초 순환 개선"
+      }
     ]
   },
   {
@@ -531,7 +1040,10 @@
     "name_ko": "태계",
     "name_hanja": "太谿",
     "name_en": "Taixi",
-    "aliases": ["안쪽 복사뼈 뒤 오목점", "신원혈"],
+    "aliases": [
+      "안쪽 복사뼈 뒤 오목점",
+      "신원혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "안쪽 복사뼈(내과첨)와 아킬레스건 사이의 오목하게 들어간 정중앙",
     "location_method": "내측 복사뼈 뒤쪽과 아킬레스건 사이 맥이 만져지는 함몰부",
@@ -540,14 +1052,44 @@
     "cautions": "과도한 강압 피함",
     "summary": "만성피로, 신장 기능 보강, 부종, 요통, 이명 및 수족냉증 핵심 요혈",
     "coordinates": [
-      {"view_code": "body_back", "x": 0.44, "y": 0.91, "side": "bilateral", "precision": "exact", "anchor_landmark": "안쪽 복사뼈-아킬레스건 사이"},
-      {"view_code": "foot_dorsum", "x": 0.28, "y": 0.84, "side": "bilateral", "precision": "exact", "anchor_landmark": "안쪽 복사뼈 뒤"}
+      {
+        "view_code": "body_back",
+        "x": 0.428,
+        "y": 0.9225,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "안쪽 복사뼈-아킬레스건 사이"
+      },
+      {
+        "view_code": "foot_dorsum",
+        "x": 0.37,
+        "y": 0.825,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "안쪽 복사뼈 뒤"
+      }
     ],
     "effects": [
-      {"symptom_code": "fatigue_vitality", "relevance": 3, "efficacy_detail": "신장 원혈로 기력 보강 및 만성 피로 회복"},
-      {"symptom_code": "edema_urinary", "relevance": 3, "efficacy_detail": "하체 부종 및 배뇨 기능 개선"},
-      {"symptom_code": "low_back_pain", "relevance": 2, "efficacy_detail": "만성 신허 요통 완화"},
-      {"symptom_code": "tinnitus_ear", "relevance": 2, "efficacy_detail": "이명 및 귀 먹먹함 보조 완화"}
+      {
+        "symptom_code": "fatigue_vitality",
+        "relevance": 3,
+        "efficacy_detail": "신장 원혈로 기력 보강 및 만성 피로 회복"
+      },
+      {
+        "symptom_code": "edema_urinary",
+        "relevance": 3,
+        "efficacy_detail": "하체 부종 및 배뇨 기능 개선"
+      },
+      {
+        "symptom_code": "low_back_pain",
+        "relevance": 2,
+        "efficacy_detail": "만성 신허 요통 완화"
+      },
+      {
+        "symptom_code": "tinnitus_ear",
+        "relevance": 2,
+        "efficacy_detail": "이명 및 귀 먹먹함 보조 완화"
+      }
     ]
   },
   {
@@ -558,7 +1100,9 @@
     "name_ko": "조해",
     "name_hanja": "照海",
     "name_en": "Zhaohai",
-    "aliases": ["안쪽 복사뼈 바로 아래"],
+    "aliases": [
+      "안쪽 복사뼈 바로 아래"
+    ],
     "is_key_point": true,
     "anatomical_location": "안쪽 복사뼈(내과첨) 바로 아래로 1촌 오목하게 패인 곳",
     "location_method": "내측 복사뼈 가장 튀어나온 곳 바로 밑 오목부",
@@ -566,10 +1110,27 @@
     "stimulation_method": "엄지 끝으로 잠들기 전 1~2분 부드럽게 지압",
     "cautions": "과압박 지양",
     "summary": "불면증, 목 건조·인후통, 생리불순 및 부종 완화 요혈",
-    "coordinates": [{"view_code": "foot_dorsum", "x": 0.27, "y": 0.82, "side": "bilateral", "precision": "exact", "anchor_landmark": "안쪽 복사뼈 직하 1촌"}],
+    "coordinates": [
+      {
+        "view_code": "foot_dorsum",
+        "x": 0.365,
+        "y": 0.795,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "안쪽 복사뼈 직하 1촌"
+      }
+    ],
     "effects": [
-      {"symptom_code": "insomnia", "relevance": 3, "efficacy_detail": "음교맥 통혈로 만성 불면증과 밤중 각성 완화"},
-      {"symptom_code": "cough_asthma", "relevance": 2, "efficacy_detail": "목 마름과 만성 인후 불편감 완화"}
+      {
+        "symptom_code": "insomnia",
+        "relevance": 3,
+        "efficacy_detail": "음교맥 통혈로 만성 불면증과 밤중 각성 완화"
+      },
+      {
+        "symptom_code": "cough_asthma",
+        "relevance": 2,
+        "efficacy_detail": "목 마름과 만성 인후 불편감 완화"
+      }
     ]
   },
   {
@@ -580,7 +1141,9 @@
     "name_ko": "환도",
     "name_hanja": "環跳",
     "name_en": "Huantiao",
-    "aliases": ["엉덩이 보조개 혈"],
+    "aliases": [
+      "엉덩이 보조개 혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "옆으로 누워 다리를 살짝 굽혔을 때 엉덩이 바깥쪽에 생기는 깊은 보조개(대전자와 천골열공 외 1/3 지점)",
     "location_method": "엉덩이 힘을 주었을 때 옆쪽에 움푹 패이는 부위",
@@ -588,10 +1151,27 @@
     "stimulation_method": "마사지볼이나 주먹으로 1~2분간 지그시 압박",
     "cautions": "좌골신경 바로 위이므로 찌릿한 방사통이 강하면 강도 조절",
     "summary": "좌골신경통, 허리~엉덩이 통증 및 다리 저림 완화 대표 경혈",
-    "coordinates": [{"view_code": "body_back", "x": 0.39, "y": 0.53, "side": "bilateral", "precision": "exact", "anchor_landmark": "엉덩이 외측 깊은 오목부"}],
+    "coordinates": [
+      {
+        "view_code": "body_back",
+        "x": 0.39,
+        "y": 0.53,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "엉덩이 외측 깊은 오목부"
+      }
+    ],
     "effects": [
-      {"symptom_code": "low_back_pain", "relevance": 3, "efficacy_detail": "허리·둔부 통증 완화"},
-      {"symptom_code": "knee_leg_pain", "relevance": 3, "efficacy_detail": "좌골신경통과 엉덩이~다리 저림 완화의 대표 경혈"}
+      {
+        "symptom_code": "low_back_pain",
+        "relevance": 3,
+        "efficacy_detail": "허리·둔부 통증 완화"
+      },
+      {
+        "symptom_code": "knee_leg_pain",
+        "relevance": 3,
+        "efficacy_detail": "좌골신경통과 엉덩이~다리 저림 완화의 대표 경혈"
+      }
     ]
   },
   {
@@ -602,7 +1182,10 @@
     "name_ko": "양릉천",
     "name_hanja": "陽陵泉",
     "name_en": "Yanglingquan",
-    "aliases": ["근회혈", "무릎 바깥 뼈 아래"],
+    "aliases": [
+      "근회혈",
+      "무릎 바깥 뼈 아래"
+    ],
     "is_key_point": true,
     "anatomical_location": "무릎 바깥쪽 아래, 툭 튀어나온 종아리뼈 머리(비골두) 바로 앞아래 오목한 곳",
     "location_method": "무릎 외측 아래 만져지는 동그란 뼈(비골두) 앞밑 오목부",
@@ -610,11 +1193,32 @@
     "stimulation_method": "엄지로 1~2분간 지그시 지압",
     "cautions": "비골신경 통과 부위이므로 지나친 강압 피함",
     "summary": "전신 근육 뭉침·담결림, 무릎 외측 통증, 어깨결림 및 좌골신경통 핵심 요혈",
-    "coordinates": [{"view_code": "body_front", "x": 0.38, "y": 0.75, "side": "bilateral", "precision": "exact", "anchor_landmark": "무릎 외측 비골두 앞아래"}],
+    "coordinates": [
+      {
+        "view_code": "body_front",
+        "x": 0.38,
+        "y": 0.75,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "무릎 외측 비골두 앞아래"
+      }
+    ],
     "effects": [
-      {"symptom_code": "knee_leg_pain", "relevance": 3, "efficacy_detail": "근회혈(근육·힘줄 총괄)로 무릎 통증·종아리 쥐 완화"},
-      {"symptom_code": "neck_shoulder_pain", "relevance": 2, "efficacy_detail": "전신 근육 긴장과 담결림 이완"},
-      {"symptom_code": "low_back_pain", "relevance": 2, "efficacy_detail": "측면 요통 및 좌골신경통 보조"}
+      {
+        "symptom_code": "knee_leg_pain",
+        "relevance": 3,
+        "efficacy_detail": "근회혈(근육·힘줄 총괄)로 무릎 통증·종아리 쥐 완화"
+      },
+      {
+        "symptom_code": "neck_shoulder_pain",
+        "relevance": 2,
+        "efficacy_detail": "전신 근육 긴장과 담결림 이완"
+      },
+      {
+        "symptom_code": "low_back_pain",
+        "relevance": 2,
+        "efficacy_detail": "측면 요통 및 좌골신경통 보조"
+      }
     ]
   },
   {
@@ -625,7 +1229,10 @@
     "name_ko": "현종(절골)",
     "name_hanja": "懸鍾(絕骨)",
     "name_en": "Xuanzhong",
-    "aliases": ["절골", "바깥 복사뼈 위 3촌"],
+    "aliases": [
+      "절골",
+      "바깥 복사뼈 위 3촌"
+    ],
     "is_key_point": false,
     "anatomical_location": "바깥쪽 복사뼈(외과첨)에서 위로 3촌, 종아리 바깥 뼈(비골) 앞 가장자리",
     "location_method": "삼음교의 바깥쪽 대칭 높이(외과첨 위 손가락 네 마디)",
@@ -633,10 +1240,27 @@
     "stimulation_method": "삼음교와 동시에 안팎으로 잡아 1분간 지압",
     "cautions": "과압박 지양",
     "summary": "낙침(자고 일어난 목 뻐근함), 편두통 및 발목·다리 통증 완화 요혈",
-    "coordinates": [{"view_code": "body_front", "x": 0.39, "y": 0.87, "side": "bilateral", "precision": "exact", "anchor_landmark": "바깥 복사뼈 위 3촌"}],
+    "coordinates": [
+      {
+        "view_code": "body_front",
+        "x": 0.39,
+        "y": 0.87,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "바깥 복사뼈 위 3촌"
+      }
+    ],
     "effects": [
-      {"symptom_code": "neck_shoulder_pain", "relevance": 3, "efficacy_detail": "자고 일어난 뒤 목이 안 돌아가는 낙침 완화에 활용"},
-      {"symptom_code": "knee_leg_pain", "relevance": 2, "efficacy_detail": "발목 외측과 하퇴 통증 완화"}
+      {
+        "symptom_code": "neck_shoulder_pain",
+        "relevance": 3,
+        "efficacy_detail": "자고 일어난 뒤 목이 안 돌아가는 낙침 완화에 활용"
+      },
+      {
+        "symptom_code": "knee_leg_pain",
+        "relevance": 2,
+        "efficacy_detail": "발목 외측과 하퇴 통증 완화"
+      }
     ]
   },
   {
@@ -647,7 +1271,9 @@
     "name_ko": "족임읍",
     "name_hanja": "足臨泣",
     "name_en": "Zulinqi",
-    "aliases": ["4·5발가락 사이 발등"],
+    "aliases": [
+      "4·5발가락 사이 발등"
+    ],
     "is_key_point": true,
     "anatomical_location": "발등 넷째·다섯째 발등뼈(중족골)가 만나는 갈라진 오목한 곳",
     "location_method": "4·5번째 발가락 사이를 발목 쪽으로 쓸어올려 뼈가 합쳐지며 멈추는 오목부",
@@ -655,11 +1281,32 @@
     "stimulation_method": "엄지 끝으로 1분간 지그시 압박",
     "cautions": "임산부 강한 자극 주의",
     "summary": "편두통, 눈 피로, 이명 및 옆구리·발등 통증 완화 핵심 요혈",
-    "coordinates": [{"view_code": "foot_dorsum", "x": 0.67, "y": 0.45, "side": "bilateral", "precision": "exact", "anchor_landmark": "발등 4·5중족골 합쳐지는 오목부"}],
+    "coordinates": [
+      {
+        "view_code": "foot_dorsum",
+        "x": 0.67,
+        "y": 0.45,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "발등 4·5중족골 합쳐지는 오목부"
+      }
+    ],
     "effects": [
-      {"symptom_code": "migraine", "relevance": 3, "efficacy_detail": "외관(TE5)과 배합해 편두통 완화에 대표적으로 활용"},
-      {"symptom_code": "eye_fatigue", "relevance": 2, "efficacy_detail": "눈 충혈과 눈 피로 완화"},
-      {"symptom_code": "tinnitus_ear", "relevance": 2, "efficacy_detail": "이명 보조 완화"}
+      {
+        "symptom_code": "migraine",
+        "relevance": 3,
+        "efficacy_detail": "외관(TE5)과 배합해 편두통 완화에 대표적으로 활용"
+      },
+      {
+        "symptom_code": "eye_fatigue",
+        "relevance": 2,
+        "efficacy_detail": "눈 충혈과 눈 피로 완화"
+      },
+      {
+        "symptom_code": "tinnitus_ear",
+        "relevance": 2,
+        "efficacy_detail": "이명 보조 완화"
+      }
     ]
   },
   {
@@ -670,7 +1317,9 @@
     "name_ko": "행간",
     "name_hanja": "行間",
     "name_en": "Xingjian",
-    "aliases": ["엄지·둘째 발가락 사이"],
+    "aliases": [
+      "엄지·둘째 발가락 사이"
+    ],
     "is_key_point": false,
     "anatomical_location": "발등 엄지·둘째 발가락 사이 물갈퀴 끝 오목한 곳",
     "location_method": "1·2번째 발가락이 갈라지는 경계 지점",
@@ -678,10 +1327,27 @@
     "stimulation_method": "엄지 끝으로 1분간 지압",
     "cautions": "과압박 지양",
     "summary": "스트레스 상열감, 눈 충혈, 두통 및 숙취 해소 요혈",
-    "coordinates": [{"view_code": "foot_dorsum", "x": 0.40, "y": 0.24, "side": "bilateral", "precision": "exact", "anchor_landmark": "1·2발가락 사이 물갈퀴"}],
+    "coordinates": [
+      {
+        "view_code": "foot_dorsum",
+        "x": 0.4,
+        "y": 0.24,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "1·2발가락 사이 물갈퀴"
+      }
+    ],
     "effects": [
-      {"symptom_code": "stress_anxiety", "relevance": 2, "efficacy_detail": "간화(화·짜증·상열감) 진정"},
-      {"symptom_code": "eye_fatigue", "relevance": 2, "efficacy_detail": "눈 충혈과 건조 완화"}
+      {
+        "symptom_code": "stress_anxiety",
+        "relevance": 2,
+        "efficacy_detail": "간화(화·짜증·상열감) 진정"
+      },
+      {
+        "symptom_code": "eye_fatigue",
+        "relevance": 2,
+        "efficacy_detail": "눈 충혈과 건조 완화"
+      }
     ]
   },
   {
@@ -692,7 +1358,10 @@
     "name_ko": "태충",
     "name_hanja": "太衝",
     "name_en": "Taichong",
-    "aliases": ["사관혈", "발등 간원혈"],
+    "aliases": [
+      "사관혈",
+      "발등 간원혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "발등 엄지·둘째 발등뼈(제1·2중족골)가 만나는 갈라진 오목한 곳",
     "location_method": "엄지와 둘째 발가락 사이를 발목 방향으로 쓸어올려 뼈가 맞닿아 멈추는 오목부",
@@ -701,16 +1370,54 @@
     "cautions": "임산부는 강한 사관혈(합곡+태충) 동시 자극 피함",
     "summary": "스트레스·화병, 두통, 혈압 관리, 간 피로·숙취, 눈 피로 및 생리통의 최대표 발등 요혈",
     "coordinates": [
-      {"view_code": "foot_dorsum", "x": 0.41, "y": 0.41, "side": "bilateral", "precision": "exact", "anchor_landmark": "발등 1·2중족골 합쳐지는 오목부"},
-      {"view_code": "body_front", "x": 0.43, "y": 0.94, "side": "bilateral", "precision": "approximate", "anchor_landmark": "발등 태충"}
+      {
+        "view_code": "foot_dorsum",
+        "x": 0.41,
+        "y": 0.41,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "발등 1·2중족골 합쳐지는 오목부"
+      },
+      {
+        "view_code": "body_front",
+        "x": 0.422,
+        "y": 0.94,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "발등 태충"
+      }
     ],
     "effects": [
-      {"symptom_code": "stress_anxiety", "relevance": 3, "efficacy_detail": "간기 울결을 풀어주는 스트레스·분노·불안 최대표 경혈"},
-      {"symptom_code": "headache", "relevance": 3, "efficacy_detail": "두통·편두통 및 스트레스성 두통 완화"},
-      {"symptom_code": "hypertension_support", "relevance": 3, "efficacy_detail": "혈압 상승 및 상열감 안정 보조"},
-      {"symptom_code": "liver_detox", "relevance": 3, "efficacy_detail": "간 원혈로 간 피로와 숙취 해소"},
-      {"symptom_code": "eye_fatigue", "relevance": 2, "efficacy_detail": "안구 피로와 눈 충혈 완화"},
-      {"symptom_code": "menstrual_pain", "relevance": 2, "efficacy_detail": "기체성 생리통 완화"}
+      {
+        "symptom_code": "stress_anxiety",
+        "relevance": 3,
+        "efficacy_detail": "간기 울결을 풀어주는 스트레스·분노·불안 최대표 경혈"
+      },
+      {
+        "symptom_code": "headache",
+        "relevance": 3,
+        "efficacy_detail": "두통·편두통 및 스트레스성 두통 완화"
+      },
+      {
+        "symptom_code": "hypertension_support",
+        "relevance": 3,
+        "efficacy_detail": "혈압 상승 및 상열감 안정 보조"
+      },
+      {
+        "symptom_code": "liver_detox",
+        "relevance": 3,
+        "efficacy_detail": "간 원혈로 간 피로와 숙취 해소"
+      },
+      {
+        "symptom_code": "eye_fatigue",
+        "relevance": 2,
+        "efficacy_detail": "안구 피로와 눈 충혈 완화"
+      },
+      {
+        "symptom_code": "menstrual_pain",
+        "relevance": 2,
+        "efficacy_detail": "기체성 생리통 완화"
+      }
     ]
   },
   {
@@ -721,7 +1428,10 @@
     "name_ko": "기문",
     "name_hanja": "期門",
     "name_en": "Qimen",
-    "aliases": ["간모혈", "유두 직하 제6늑간"],
+    "aliases": [
+      "간모혈",
+      "유두 직하 제6늑간"
+    ],
     "is_key_point": true,
     "anatomical_location": "유두 수직선 아래, 제6늑간(갈비뼈 아래 가장자리 부근)",
     "location_method": "유두에서 바로 아래로 두 갈비뼈 사이 내려간 지점",
@@ -729,10 +1439,27 @@
     "stimulation_method": "손바닥으로 갈비뼈 아래를 부드럽게 쓸어주며 마사지",
     "cautions": "깊은 침 주의, 지압은 부드럽게 시행",
     "summary": "간 피로, 옆구리 결림, 스트레스성 소화불량 및 가슴 답답함 완화 간 모혈",
-    "coordinates": [{"view_code": "body_front", "x": 0.43, "y": 0.35, "side": "bilateral", "precision": "exact", "anchor_landmark": "유두 직하 제6늑간"}],
+    "coordinates": [
+      {
+        "view_code": "body_front",
+        "x": 0.43,
+        "y": 0.35,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "유두 직하 제6늑간"
+      }
+    ],
     "effects": [
-      {"symptom_code": "liver_detox", "relevance": 3, "efficacy_detail": "간 모혈로 간 피로 및 숙취 회복 보조"},
-      {"symptom_code": "stress_anxiety", "relevance": 2, "efficacy_detail": "옆구리·흉부 울체감 완화"}
+      {
+        "symptom_code": "liver_detox",
+        "relevance": 3,
+        "efficacy_detail": "간 모혈로 간 피로 및 숙취 회복 보조"
+      },
+      {
+        "symptom_code": "stress_anxiety",
+        "relevance": 2,
+        "efficacy_detail": "옆구리·흉부 울체감 완화"
+      }
     ]
   },
   {
@@ -743,7 +1470,9 @@
     "name_ko": "명문",
     "name_hanja": "命門",
     "name_en": "Mingmen",
-    "aliases": ["배꼽 반대편 허리 중앙"],
+    "aliases": [
+      "배꼽 반대편 허리 중앙"
+    ],
     "is_key_point": true,
     "anatomical_location": "허리 정중앙, 제2요추 극돌기 바로 아래(배꼽의 정반대편 등)",
     "location_method": "배꼽에서 수평으로 허리를 감아 뒤 척추 정중앙과 만나는 곳",
@@ -751,11 +1480,32 @@
     "stimulation_method": "따뜻한 손바닥으로 허리 중앙을 문질러 온열 자극",
     "cautions": "척추 극돌기를 강하게 누르지 않음",
     "summary": "요통, 하복부·수족 냉증, 만성피로 및 원기 보강 핵심 요혈",
-    "coordinates": [{"view_code": "body_back", "x": 0.50, "y": 0.43, "side": "midline", "precision": "exact", "anchor_landmark": "배꼽 반대편 척추 정중앙"}],
+    "coordinates": [
+      {
+        "view_code": "body_back",
+        "x": 0.5,
+        "y": 0.43,
+        "side": "midline",
+        "precision": "exact",
+        "anchor_landmark": "배꼽 반대편 척추 정중앙"
+      }
+    ],
     "effects": [
-      {"symptom_code": "low_back_pain", "relevance": 3, "efficacy_detail": "허리 중앙 지지력과 만성 요통 개선"},
-      {"symptom_code": "cold_extremities", "relevance": 3, "efficacy_detail": "양기를 보충해 수족냉증과 하체 시림 완화"},
-      {"symptom_code": "fatigue_vitality", "relevance": 3, "efficacy_detail": "생명의 문으로 원기 회복 핵심 혈"}
+      {
+        "symptom_code": "low_back_pain",
+        "relevance": 3,
+        "efficacy_detail": "허리 중앙 지지력과 만성 요통 개선"
+      },
+      {
+        "symptom_code": "cold_extremities",
+        "relevance": 3,
+        "efficacy_detail": "양기를 보충해 수족냉증과 하체 시림 완화"
+      },
+      {
+        "symptom_code": "fatigue_vitality",
+        "relevance": 3,
+        "efficacy_detail": "생명의 문으로 원기 회복 핵심 혈"
+      }
     ]
   },
   {
@@ -766,7 +1516,9 @@
     "name_ko": "요안",
     "name_hanja": "腰眼",
     "name_en": "Yaoyan",
-    "aliases": ["허리 보조개 혈"],
+    "aliases": [
+      "허리 보조개 혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "허리 제4요추 아래 높이에서 척추 양옆 3.5~4촌, 허리 아래 움푹 들어간 보조개 부위",
     "location_method": "허리를 펴고 섰을 때 엉덩이 위 허리 양쪽에 오목하게 패이는 보조개 지점",
@@ -774,10 +1526,27 @@
     "stimulation_method": "양손을 따뜻하게 비빈 뒤 주먹이나 엄지로 1~2분간 부드럽게 문지름",
     "cautions": "급성 디스크 파열 시 무리한 압박 피함",
     "summary": "만성 요통, 허리 뻐근함, 생리통 동반 허리 통증 완화 경외기혈",
-    "coordinates": [{"view_code": "body_back", "x": 0.43, "y": 0.48, "side": "bilateral", "precision": "exact", "anchor_landmark": "허리 하부 양쪽 보조개"}],
+    "coordinates": [
+      {
+        "view_code": "body_back",
+        "x": 0.43,
+        "y": 0.48,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "허리 하부 양쪽 보조개"
+      }
+    ],
     "effects": [
-      {"symptom_code": "low_back_pain", "relevance": 3, "efficacy_detail": "허리 피로와 만성 요통 완화의 대표 경외기혈"},
-      {"symptom_code": "menstrual_pain", "relevance": 2, "efficacy_detail": "생리 기간 허리 묵직함 완화"}
+      {
+        "symptom_code": "low_back_pain",
+        "relevance": 3,
+        "efficacy_detail": "허리 피로와 만성 요통 완화의 대표 경외기혈"
+      },
+      {
+        "symptom_code": "menstrual_pain",
+        "relevance": 2,
+        "efficacy_detail": "생리 기간 허리 묵직함 완화"
+      }
     ]
   },
   {
@@ -788,7 +1557,9 @@
     "name_ko": "팔사",
     "name_hanja": "八邪",
     "name_en": "Baxie",
-    "aliases": ["손가락 사이 물갈퀴 8혈"],
+    "aliases": [
+      "손가락 사이 물갈퀴 8혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "주먹을 가볍게 쥐었을 때 손등 각 손가락 사이 갈라진 물갈퀴 끝(양손 총 8개 지점)",
     "location_method": "엄지~소지 사이 4개 손가락 갈라짐 부위 적백육제",
@@ -796,10 +1567,27 @@
     "stimulation_method": "반대편 엄지·검지로 각 손가락 사이를 30초씩 집어 지압",
     "cautions": "피부 상처 주의",
     "summary": "수족냉증, 손 저림, 손가락 관절 뻣뻣함 및 두통 완화 경외기혈",
-    "coordinates": [{"view_code": "hand_dorsum", "x": 0.59, "y": 0.45, "side": "bilateral", "precision": "approximate", "anchor_landmark": "손등 손가락 사이 물갈퀴"}],
+    "coordinates": [
+      {
+        "view_code": "hand_dorsum",
+        "x": 0.575,
+        "y": 0.468,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "손등 손가락 사이 물갈퀴"
+      }
+    ],
     "effects": [
-      {"symptom_code": "cold_extremities", "relevance": 3, "efficacy_detail": "손 말초 혈액순환 촉진으로 손 시림 완화"},
-      {"symptom_code": "arm_wrist_pain", "relevance": 3, "efficacy_detail": "손 저림 및 손가락 관절 뻣뻣함 완화"}
+      {
+        "symptom_code": "cold_extremities",
+        "relevance": 3,
+        "efficacy_detail": "손 말초 혈액순환 촉진으로 손 시림 완화"
+      },
+      {
+        "symptom_code": "arm_wrist_pain",
+        "relevance": 3,
+        "efficacy_detail": "손 저림 및 손가락 관절 뻣뻣함 완화"
+      }
     ]
   },
   {
@@ -810,7 +1598,9 @@
     "name_ko": "십선",
     "name_hanja": "十宣",
     "name_en": "Shixuan",
-    "aliases": ["열 손가락 끝 혈"],
+    "aliases": [
+      "열 손가락 끝 혈"
+    ],
     "is_key_point": true,
     "anatomical_location": "양손 열 손가락의 가장 끝단 지문 최선단(손톱 끝에서 0.1촌)",
     "location_method": "열 손가락 끝부분을 서로 마주 대고 톡톡 두드리거나 지압",
@@ -818,11 +1608,32 @@
     "stimulation_method": "양손 손가락 끝을 서로 맞부딪혀 1~2분간 박수치듯 자극",
     "cautions": "감염 위험이 있으므로 사혈 대신 비침습 지압·타법 권장",
     "summary": "손끝 저림, 수족냉증, 뇌 혈류 각성, 피로회복 및 열 내림 경외기혈",
-    "coordinates": [{"view_code": "hand_palm", "x": 0.50, "y": 0.06, "side": "bilateral", "precision": "approximate", "anchor_landmark": "열 손가락 최선단"}],
+    "coordinates": [
+      {
+        "view_code": "hand_palm",
+        "x": 0.496,
+        "y": 0.088,
+        "side": "bilateral",
+        "precision": "approximate",
+        "anchor_landmark": "열 손가락 최선단"
+      }
+    ],
     "effects": [
-      {"symptom_code": "cold_extremities", "relevance": 3, "efficacy_detail": "말초 모세혈관 순환 활성화"},
-      {"symptom_code": "dizziness", "relevance": 2, "efficacy_detail": "어지럼증 및 정신 각성 보조"},
-      {"symptom_code": "fatigue_vitality", "relevance": 2, "efficacy_detail": "두뇌 피로와 졸음 해소"}
+      {
+        "symptom_code": "cold_extremities",
+        "relevance": 3,
+        "efficacy_detail": "말초 모세혈관 순환 활성화"
+      },
+      {
+        "symptom_code": "dizziness",
+        "relevance": 2,
+        "efficacy_detail": "어지럼증 및 정신 각성 보조"
+      },
+      {
+        "symptom_code": "fatigue_vitality",
+        "relevance": 2,
+        "efficacy_detail": "두뇌 피로와 졸음 해소"
+      }
     ]
   },
   {
@@ -833,7 +1644,9 @@
     "name_ko": "슬안",
     "name_hanja": "膝眼",
     "name_en": "Xiyan",
-    "aliases": ["무릎 눈 혈자리"],
+    "aliases": [
+      "무릎 눈 혈자리"
+    ],
     "is_key_point": true,
     "anatomical_location": "무릎을 90도 구부렸을 때 무릎뼈(슬개골) 바로 아래 양옆으로 오목하게 들어간 두 곳(내·외슬안)",
     "location_method": "무릎 아래 양쪽 보조개처럼 패이는 두 오목부",
@@ -841,9 +1654,22 @@
     "stimulation_method": "양손 엄지나 검지로 무릎 양쪽 오목부를 1~2분간 부드럽게 지압",
     "cautions": "관절강 내 급성 부종·열감 시 강한 압박 피함",
     "summary": "무릎 관절 통증, 시큰거림, 계단 오르내릴 때 통증 완화 대표 경외기혈",
-    "coordinates": [{"view_code": "body_front", "x": 0.42, "y": 0.72, "side": "bilateral", "precision": "exact", "anchor_landmark": "슬개골 아래 양쪽 오목부"}],
+    "coordinates": [
+      {
+        "view_code": "body_front",
+        "x": 0.42,
+        "y": 0.72,
+        "side": "bilateral",
+        "precision": "exact",
+        "anchor_landmark": "슬개골 아래 양쪽 오목부"
+      }
+    ],
     "effects": [
-      {"symptom_code": "knee_leg_pain", "relevance": 3, "efficacy_detail": "무릎 관절 통증과 뻣뻣함 완화의 최대표 경외기혈"}
+      {
+        "symptom_code": "knee_leg_pain",
+        "relevance": 3,
+        "efficacy_detail": "무릎 관절 통증과 뻣뻣함 완화의 최대표 경외기혈"
+      }
     ]
   }
 ]
