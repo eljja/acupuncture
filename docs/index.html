@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>수지침·경혈·지압 인터랙티브 인체 아틀라스</title>
-  <meta name="description" content="WHO 표준 361경혈, 고려수지침 345혈, 발바닥 반사구 48구역, 이혈 48혈의 자극 위치와 오장육부 효능 부위·부작용·PubMed 근거를 실사 인체 도판에서 한눈에 탐색하는 아틀라스" />
+  <title>Acupuncture, KHT &amp; Acupressure Interactive Human Atlas</title>
+  <meta name="description" content="Interactive photorealistic human atlas for 361 WHO standard acupoints, 345 Koryo Hand Therapy (KHT) points, 48 foot reflexology zones, and 48 auricular points with internal organ targets, safety profiles, and PubMed evidence." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -15,78 +15,84 @@
     <div class="brand">
       <div class="brand-mark" aria-hidden="true"></div>
       <div>
-        <h1>경혈 · 수지침 · 지압 인체 아틀라스</h1>
-        <p id="header-stats" class="subtitle">데이터 로딩 중...</p>
+        <h1 id="brand-title">Acupuncture · KHT · Acupressure Human Atlas</h1>
+        <p id="header-stats" class="subtitle">Loading atlas data...</p>
       </div>
     </div>
 
-    <nav class="view-tabs" id="view-tabs" aria-label="신체 도판 선택"></nav>
+    <div class="topbar-actions">
+      <nav class="view-tabs" id="view-tabs" aria-label="Body view selector"></nav>
+      <div class="lang-switch" id="lang-switch" role="group" aria-label="Language switch">
+        <button class="lang-btn" data-lang="ko" type="button">한국어</button>
+        <button class="lang-btn active" data-lang="en" type="button">EN</button>
+      </div>
+    </div>
   </header>
 
-  <!-- Mobile Pane Switcher (visible <= 920px) -->
-  <nav class="mobile-pane-nav" id="mobile-pane-nav" aria-label="모바일 화면 전환">
-    <button class="mobile-pane-btn active" data-pane="atlas" type="button">1. 자극 도판</button>
-    <button class="mobile-pane-btn" data-pane="organ" type="button">2. 오장육부</button>
-    <button class="mobile-pane-btn" data-pane="inspector" type="button">3. 상세 · 검색</button>
+  <!-- Mobile Pane Switcher (visible <= 1020px) -->
+  <nav class="mobile-pane-nav" id="mobile-pane-nav" aria-label="Mobile view switcher">
+    <button id="mobile-btn-atlas" class="mobile-pane-btn active" data-pane="atlas" type="button">1. Atlas</button>
+    <button id="mobile-btn-organ" class="mobile-pane-btn" data-pane="organ" type="button">2. Organs</button>
+    <button id="mobile-btn-inspector" class="mobile-pane-btn" data-pane="inspector" type="button">3. Details</button>
   </nav>
 
   <main class="workspace" data-mobile-pane="atlas">
     <!-- COLUMN 1 (LEFT): Stimulation Site Realistic Viewport -->
-    <section class="atlas-pane" aria-label="수지침·지압 자극 부위 도판">
+    <section class="atlas-pane" aria-label="Acupoint stimulation atlas viewport">
       <div class="atlas-controls">
         <div class="control-group">
-          <span class="pane-kicker">1. 자극 위치</span>
-          <button id="btn-mode-key" class="chip active" type="button" title="핵심 요혈만 깔끔하게 표시">핵심 요혈</button>
-          <button id="btn-mode-all" class="chip" type="button" title="현재 도판의 전체 혈자리 표시">전체 보기</button>
-          <button id="btn-toggle-lines" class="chip active" type="button" title="경맥/기맥 연결선 표시">경맥선</button>
-          <button id="btn-toggle-labels" class="chip" type="button" title="혈자리 이름 라벨 표시">라벨</button>
-          <button id="btn-toggle-bilateral" class="chip active" type="button" title="인체 양측 대칭 혈자리 표시">양측</button>
+          <span id="pane-kicker-atlas" class="pane-kicker">1. Stimulation Site</span>
+          <button id="btn-mode-key" class="chip active" type="button">Key Points</button>
+          <button id="btn-mode-all" class="chip" type="button">All Points</button>
+          <button id="btn-toggle-lines" class="chip active" type="button">Meridians</button>
+          <button id="btn-toggle-labels" class="chip" type="button">Labels</button>
+          <button id="btn-toggle-bilateral" class="chip active" type="button">Bilateral</button>
         </div>
 
         <div class="control-group">
-          <div id="foot-side-group" class="foot-side-group hidden" role="group" aria-label="발 좌우 필터">
-            <button class="chip active" data-foot-side="all" type="button">양발</button>
-            <button class="chip" data-foot-side="right" type="button">오른발(간)</button>
-            <button class="chip" data-foot-side="left" type="button">왼발(심장)</button>
+          <div id="foot-side-group" class="foot-side-group hidden" role="group" aria-label="Foot side filter">
+            <button id="foot-btn-all" class="chip active" data-foot-side="all" type="button">Both Feet</button>
+            <button id="foot-btn-right" class="chip" data-foot-side="right" type="button">Right (Liver)</button>
+            <button id="foot-btn-left" class="chip" data-foot-side="left" type="button">Left (Heart)</button>
           </div>
-          <select id="meridian-filter" class="select-input" aria-label="경맥/기맥 필터">
-            <option value="">전체 경맥 · 기맥</option>
+          <select id="meridian-filter" class="select-input" aria-label="Meridian filter">
+            <option value="">All Meridians</option>
           </select>
-          <button id="btn-clear-highlight" class="chip chip-warn hidden" type="button">필터 해제</button>
+          <button id="btn-clear-highlight" class="chip chip-warn hidden" type="button">Clear Filter</button>
         </div>
       </div>
 
       <!-- Active Prescription Step-by-Step Bar -->
       <div id="rx-banner" class="rx-banner hidden" aria-live="polite"></div>
 
-      <div id="viewport" class="viewport" tabindex="0" aria-label="확대 및 드래그 가능한 인체 도판">
+      <div id="viewport" class="viewport" tabindex="0" aria-label="Zoomable anatomical atlas">
         <div id="stage" class="stage">
-          <img id="atlas-image" class="atlas-image" src="" alt="인체 해부학 도판" draggable="false" />
+          <img id="atlas-image" class="atlas-image" src="" alt="Human anatomical atlas" draggable="false" />
           <svg id="atlas-svg" class="atlas-svg" viewBox="0 0 1000 1000" preserveAspectRatio="none"></svg>
         </div>
 
         <div id="hover-tooltip" class="tooltip hidden" role="tooltip"></div>
 
-        <div class="zoom-bar" aria-label="확대 축소 도구">
-          <button id="btn-zoom-in" class="icon-btn" type="button" title="확대 (+)">+</button>
+        <div class="zoom-bar" aria-label="Zoom controls">
+          <button id="btn-zoom-in" class="icon-btn" type="button" title="Zoom in (+)">+</button>
           <span id="zoom-readout" class="zoom-readout">100%</span>
-          <button id="btn-zoom-out" class="icon-btn" type="button" title="축소 (-)">−</button>
-          <button id="btn-zoom-reset" class="icon-btn icon-btn-text" type="button" title="화면 맞춤 (0)">맞춤</button>
+          <button id="btn-zoom-out" class="icon-btn" type="button" title="Zoom out (-)">−</button>
+          <button id="btn-zoom-reset" class="icon-btn icon-btn-text" type="button" title="Fit to view (0)">Fit</button>
         </div>
 
-        <div class="viewport-hint">휠/+/-: 확대 · 드래그: 이동 · /: 검색 · Esc: 해제</div>
+        <div id="viewport-hint" class="viewport-hint">Wheel/+/-: Zoom · Drag: Pan · /: Search · Esc: Clear</div>
       </div>
     </section>
 
-    <!-- COLUMN 2 (MIDDLE): Translucent Internal Organs (오장육부) Efficacy Visual Map -->
-    <section class="organ-pane" aria-label="오장육부 효능 작용 부위 인체 맵">
+    <!-- COLUMN 2 (MIDDLE): Translucent Internal Organs (Zang-Fu / 오장육부) Efficacy Visual Map -->
+    <section class="organ-pane" aria-label="Target internal organs efficacy map">
       <div class="organ-header">
         <div class="organ-header-top">
-          <span class="pane-kicker pane-kicker-emerald">2. 효능 작용 부위 (오장육부)</span>
+          <span id="pane-kicker-organ" class="pane-kicker pane-kicker-emerald">2. Target Organs &amp; Systems</span>
           <div class="organ-header-right">
             <span id="organ-risk-badge" class="tag tag-risk-high hidden"></span>
-            <button id="btn-organ-reset" class="chip chip-warn hidden" type="button">장기 필터 해제</button>
-            <span id="organ-active-point" class="organ-point-badge">혈자리 선택</span>
+            <button id="btn-organ-reset" class="chip chip-warn hidden" type="button">Clear Organ</button>
+            <span id="organ-active-point" class="organ-point-badge">Select a point</span>
           </div>
         </div>
         <div id="organ-summary-pills" class="organ-summary-pills"></div>
@@ -94,35 +100,37 @@
 
       <div id="organ-viewport" class="organ-viewport">
         <div id="organ-stage" class="organ-stage">
-          <img id="organ-image" class="organ-image" src="assets/body_organs.jpg" alt="오장육부 투시 인체 도판" draggable="false" />
+          <img id="organ-image" class="organ-image" src="assets/body_organs.jpg" alt="Translucent internal organs anatomical map" draggable="false" />
           <svg id="organ-svg" class="organ-svg" viewBox="0 0 560 1000"></svg>
         </div>
-        <div class="organ-hint">장기를 클릭하면 왼쪽 도판에서 관련 혈자리를 바로 찾아줍니다</div>
+        <div id="organ-hint" class="organ-hint">Click any organ to highlight related acupoints on the atlas</div>
       </div>
     </section>
 
     <!-- COLUMN 3 (RIGHT): Clinical Efficacy, Side Effects & Search Inspector -->
-    <aside class="inspector-pane" aria-label="혈자리 효능 및 부작용 상세 패널">
+    <aside class="inspector-pane" aria-label="Acupoint efficacy, safety, and search panel">
       <div class="search-header">
         <div class="search-box">
           <input
             id="search-input"
             type="search"
-            placeholder="증상(두통, 체함, 불면), 혈자리(합곡, A12, 용천) 검색... (/)"
+            placeholder="Search symptoms (headache, insomnia), points (LI4, A12)... (/)"
             autocomplete="off"
           />
-          <button id="btn-search-clear" class="search-clear hidden" type="button" aria-label="검색어 지우기">×</button>
+          <button id="btn-search-clear" class="search-clear hidden" type="button" aria-label="Clear search">×</button>
         </div>
 
         <div class="quick-symptoms" id="quick-symptoms"></div>
 
         <div class="panel-tabs" role="tablist">
-          <button class="panel-tab active" data-tab="detail" role="tab" aria-selected="true">상세</button>
+          <button class="panel-tab active" data-tab="detail" role="tab" aria-selected="true">
+            <span id="tab-label-detail">Details</span>
+          </button>
           <button class="panel-tab" data-tab="search" role="tab" aria-selected="false">
-            검색 <span id="search-count" class="badge-count">0</span>
+            <span id="tab-label-search">Search</span> <span id="search-count" class="badge-count">0</span>
           </button>
           <button class="panel-tab" data-tab="prescriptions" role="tab" aria-selected="false">
-            처방 <span id="rx-count" class="badge-count">0</span>
+            <span id="tab-label-rx">Formulas</span> <span id="rx-count" class="badge-count">0</span>
           </button>
           <button class="panel-tab" data-tab="favorites" role="tab" aria-selected="false">
             ★ <span id="fav-count" class="badge-count">0</span>
@@ -135,8 +143,8 @@
       <div id="tab-prescriptions" class="panel-body hidden"></div>
       <div id="tab-favorites" class="panel-body hidden"></div>
 
-      <footer class="disclaimer">
-        본 아틀라스는 WHO 표준 경혈·고려수지침·족부 반사요법·이혈 및 공개 학술 지식그래프(AcuKG·PubMed) 참고 자료이며 의학적 진단이나 전문 치료를 대체하지 않습니다.
+      <footer id="disclaimer-text" class="disclaimer">
+        Reference atlas compiled from WHO Standard Acupuncture Points, Koryo Hand Therapy (KHT), Foot Reflexology, Auriculotherapy, AcuKG, and PubMed. For educational reference only; not a substitute for professional medical diagnosis or treatment.
       </footer>
     </aside>
   </main>

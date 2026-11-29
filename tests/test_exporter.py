@@ -74,3 +74,62 @@ def test_export_web_atlas_generates_complete_static_json(tmp_path: Path) -> None
     assert len(li4["coordinates"]) >= 1
     assert 0.0 <= li4["coordinates"][0]["x"] <= 1.0
     assert 0.0 <= li4["coordinates"][0]["y"] <= 1.0
+
+
+def test_export_web_atlas_includes_complete_bilingual_english_fields(tmp_path: Path) -> None:
+    li4_safety = build_safety_profile(
+        code="LI4",
+        tradition_code="tcm_acupressure",
+        region_code="hand_dorsum",
+        base_caution="임산부는 자궁 수축 유발 우려가 있어 강한 자극 금기",
+    )
+    assert any("pregnan" in s.lower() for s in li4_safety.get("contraindications_en", []))
+    assert len(li4_safety.get("side_effects_en", [])) >= 1
+    assert len(li4_safety.get("precautions_en", [])) >= 1
+
+    lu1_safety = build_safety_profile(
+        code="LU1",
+        tradition_code="tcm_acupressure",
+        region_code="chest",
+        base_caution="",
+    )
+    assert any("pneumothorax" in s.lower() for s in lu1_safety.get("side_effects_en", []))
+
+    db_path = tmp_path / "acupuncture.db"
+    out_path = tmp_path / "atlas.json"
+    build_database(data_dir=DATA_DIR, db_path=db_path)
+    export_web_atlas(db_path=db_path, out_path=out_path)
+    payload = json.loads(out_path.read_text(encoding="utf-8"))
+
+    # All 19 effect organs must have English labels
+    for o in payload["effect_organs"]:
+        assert o.get("name_en"), f"Missing organ name_en: {o['code']}"
+        assert o.get("short_en"), f"Missing organ short_en: {o['code']}"
+        assert o.get("category_en"), f"Missing organ category_en: {o['code']}"
+
+    # Every point must have bilingual metadata, English summary, English target_organs & safety
+    for code, pt in payload["points"].items():
+        assert pt.get("name_en"), f"{code} missing name_en"
+        assert pt.get("tradition_name_en"), f"{code} missing tradition_name_en"
+        assert pt.get("meridian_name_en"), f"{code} missing meridian_name_en"
+        assert pt.get("region_name_en"), f"{code} missing region_name_en"
+        assert pt.get("summary_en"), f"{code} missing summary_en"
+        assert pt.get("stimulation_method_en"), f"{code} missing stimulation_method_en"
+        assert pt["safety"].get("side_effects_en") is not None
+        assert pt["safety"].get("precautions_en") is not None
+        for t in pt["target_organs"]:
+            assert t.get("organ_name_en") and t.get("short_en")
+            assert isinstance(t.get("symptoms_en"), list)
+        for ef in pt["effects"]:
+            assert ef.get("symptom_name_en") and ef.get("category_en")
+        for c in pt["correspondences"]:
+            assert c.get("related_name_en")
+
+    # Every prescription must have English name, description, protocol, and point names/roles
+    for rx in payload["prescriptions"]:
+        assert rx.get("name_en"), f"{rx['code']} missing name_en"
+        assert rx.get("description_en"), f"{rx['code']} missing description_en"
+        assert rx.get("protocol_en"), f"{rx['code']} missing protocol_en"
+        for rp in rx["points"]:
+            assert rp.get("name_en") and rp.get("role_en")
+

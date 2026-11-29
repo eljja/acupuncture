@@ -192,6 +192,7 @@ class AcupunctureDB:
                     SELECT
                         a.code,
                         a.name_ko,
+                        a.name_en,
                         a.name_hanja,
                         a.tradition_code,
                         a.meridian_code,
@@ -316,9 +317,12 @@ class AcupunctureDB:
                 SELECT
                     a.*,
                     t.name_ko AS tradition_name_ko,
+                    t.name_en AS tradition_name_en,
                     m.name_ko AS meridian_name_ko,
+                    m.name_en AS meridian_name_en,
                     m.name_hanja AS meridian_name_hanja,
-                    r.name_ko AS region_name_ko
+                    r.name_ko AS region_name_ko,
+                    r.name_en AS region_name_en
                 FROM acupoints a
                 JOIN traditions t ON t.code = a.tradition_code
                 JOIN meridians m ON m.code = a.meridian_code
@@ -340,6 +344,7 @@ class AcupunctureDB:
                 SELECT
                     pc.view_code,
                     bv.name_ko AS view_name_ko,
+                    bv.name_en AS view_name_en,
                     pc.x,
                     pc.y,
                     pc.z,
@@ -368,6 +373,7 @@ class AcupunctureDB:
                     s.code AS symptom_code,
                     s.category,
                     s.name_ko AS symptom_name_ko,
+                    s.name_en AS symptom_name_en,
                     ae.relevance,
                     ae.efficacy_detail
                 FROM acupoint_effects ae
@@ -391,6 +397,10 @@ class AcupunctureDB:
                         ELSE src.name_ko
                     END AS related_name_ko,
                     CASE
+                        WHEN pc.source_point_id = ? THEN tgt.name_en
+                        ELSE src.name_en
+                    END AS related_name_en,
+                    CASE
                         WHEN pc.source_point_id = ? THEN tgt.tradition_code
                         ELSE src.tradition_code
                     END AS related_tradition_code,
@@ -403,7 +413,7 @@ class AcupunctureDB:
                 WHERE pc.source_point_id = ? OR pc.target_point_id = ?
                 ORDER BY pc.relation_type, related_code
                 """,
-                (pid, pid, pid, pid, pid),
+                (pid, pid, pid, pid, pid, pid),
             ).fetchall()
             detail["correspondences"] = [dict(cr) for cr in corr_rows]
 
@@ -458,7 +468,7 @@ class AcupunctureDB:
 
             rx_rows = conn.execute(
                 """
-                SELECT p.code, p.name_ko, pp.role
+                SELECT p.code, p.name_ko, p.name_en, pp.role
                 FROM prescription_points pp
                 JOIN prescriptions p ON p.code = pp.prescription_code
                 WHERE pp.acupoint_id = ?

@@ -48,6 +48,56 @@ MAJOR_VESSEL_NERVE_POINTS: dict[str, str] = {
     "EX-HN5": "측두동맥 및 얇은 관자놀이 뼈 — 세게 누르지 않고 부드럽게 원형 마사지",
 }
 
+MAJOR_VESSEL_NERVE_POINTS_EN: dict[str, str] = {
+    "ST9": "Adjacent to the carotid sinus — simultaneous bilateral pressure can trigger bradycardia, sudden hypotension, or syncope; never press firmly.",
+    "GB20": "Near the suboccipital vertebral artery and medulla — avoid deep needling toward the brainstem; use gentle upward finger pressure only.",
+    "GV15": "Adjacent to the medulla oblongata and cervical spinal cord — deep needling carries severe risk; limit home care to light fingertip touch.",
+    "GV16": "Over the foramen magnum and medulla — deep needling is hazardous; apply only gentle superficial massage.",
+    "PC6": "Directly over the median nerve — immediately reduce pressure if electric tingling radiates into the fingers.",
+    "BL40": "Near the popliteal artery and tibial nerve — strong pressure or deep needling may cause hematoma or nerve irritation.",
+    "LU9": "Adjacent to the radial artery pulse — avoid forceful direct compression over the vessel.",
+    "HT7": "Adjacent to the ulnar artery and ulnar nerve — avoid pressure strong enough to provoke numbness or tingling.",
+    "GB34": "Close to the common peroneal nerve — ease pressure immediately if numbness radiates to the dorsum of the foot.",
+    "TE17": "Over the facial nerve trunk — excessive point pressure may cause facial discomfort or irritation.",
+    "EX-HN5": "Over the superficial temporal artery and thin temporal bone — apply only gentle circular massage without deep force.",
+}
+
+SYMPTOM_CATEGORY_EN: dict[str, str] = {
+    "근골격": "Musculoskeletal",
+    "비뇨/생식": "Urogenital & Gynecology",
+    "소화기": "Digestive",
+    "순환기": "Cardiovascular & Circulation",
+    "신경/정신": "Neurological & Mental",
+    "안이비인후": "Eyes, ENT & Dental",
+    "전신/면역": "Systemic & Immunity",
+    "호흡기": "Respiratory",
+}
+
+RX_ROLE_EN: dict[str, str] = {
+    "기본": "Foundation",
+    "기본방": "Core Base",
+    "뇌혈류점": "Cerebral Flow",
+    "마무리": "Closing Point",
+    "발반사구": "Foot Reflex",
+    "배혈": "Supporting",
+    "상응점": "Correspondence",
+    "수지침": "KHT Hand",
+    "실면부": "Sleep Zone",
+    "원위혈": "Distal Point",
+    "응급점": "Acute Relief",
+    "이혈": "Auricular",
+    "전신주혈": "Primary Body",
+    "주혈": "Primary",
+    "특효혈": "Empirical Key",
+}
+
+STIMULATION_EN_BY_TRADITION: dict[str, str] = {
+    "tcm_acupressure": "Apply steady, comfortable thumb or fingertip pressure for 30 seconds to 2 minutes (5-second hold/release cycles) bilaterally.",
+    "kht": "Apply gentle micro-pellet (pressure pellet) or fingertip stimulation on the corresponding hand point for 1–2 minutes; keep pellets on for up to 4–6 hours.",
+    "foot_reflexology": "Warm the foot first, then glide or press the reflex zone with the thumb pad or reflexology stick for 1–2 minutes at comfortable intensity.",
+    "auricular": "Gently press with a cotton swab, fingertip, or ear seed patch for 30–60 seconds; rotate or remove patches within 3–4 days.",
+}
+
 # Anatomical target organs & body systems plotted on the translucent 오장육부 body_organs map
 EFFECT_ORGANS: list[dict[str, Any]] = [
     {
@@ -55,6 +105,9 @@ EFFECT_ORGANS: list[dict[str, Any]] = [
         "name_ko": "뇌 · 자율신경",
         "short_ko": "뇌·신경",
         "category": "두부·신경",
+        "name_en": "Brain & Autonomic Nerves",
+        "short_en": "Brain & Nerve",
+        "category_en": "Neurological",
         "x": 0.500,
         "y": 0.080,
         "r": 0.052,
@@ -66,6 +119,9 @@ EFFECT_ORGANS: list[dict[str, Any]] = [
         "name_ko": "눈 (안구)",
         "short_ko": "눈",
         "category": "안이비인후",
+        "name_en": "Eyes & Vision",
+        "short_en": "Eyes",
+        "category_en": "Sensory / ENT",
         "x": 0.458,
         "y": 0.104,
         "r": 0.026,
@@ -77,6 +133,9 @@ EFFECT_ORGANS: list[dict[str, Any]] = [
         "name_ko": "코 · 부비동",
         "short_ko": "코·비강",
         "category": "호흡·이비인후",
+        "name_en": "Nose & Sinuses",
+        "short_en": "Nose & Sinus",
+        "category_en": "Respiratory / ENT",
         "x": 0.500,
         "y": 0.118,
         "r": 0.025,
@@ -88,6 +147,9 @@ EFFECT_ORGANS: list[dict[str, Any]] = [
         "name_ko": "귀 · 평형기관",
         "short_ko": "귀",
         "category": "안이비인후",
+        "name_en": "Ears & Balance",
+        "short_en": "Ears",
+        "category_en": "Sensory / ENT",
         "x": 0.572,
         "y": 0.114,
         "r": 0.025,
@@ -99,6 +161,9 @@ EFFECT_ORGANS: list[dict[str, Any]] = [
         "name_ko": "치아 · 턱관절",
         "short_ko": "치아·턱",
         "category": "안이비인후",
+        "name_en": "Teeth & Jaw (TMJ)",
+        "short_en": "Jaw & Teeth",
+        "category_en": "Dental / ENT",
         "x": 0.500,
         "y": 0.142,
         "r": 0.027,
@@ -110,6 +175,9 @@ EFFECT_ORGANS: list[dict[str, Any]] = [
         "name_ko": "목 · 어깨 (승모근)",
         "short_ko": "목·어깨",
         "category": "근골격",
+        "name_en": "Neck & Shoulders",
+        "short_en": "Neck & Shoulder",
+        "category_en": "Musculoskeletal",
         "x": 0.340,
         "y": 0.208,
         "r": 0.048,
@@ -121,6 +189,9 @@ EFFECT_ORGANS: list[dict[str, Any]] = [
         "name_ko": "폐 · 기관지",
         "short_ko": "폐·기관지",
         "category": "오장(肺)",
+        "name_en": "Lungs & Bronchi",
+        "short_en": "Lungs",
+        "category_en": "Zang Organ (Lung)",
         "x": 0.435,
         "y": 0.268,
         "r": 0.056,
@@ -132,6 +203,9 @@ EFFECT_ORGANS: list[dict[str, Any]] = [
         "name_ko": "심장 · 혈액순환",
         "short_ko": "심장",
         "category": "오장(心)",
+        "name_en": "Heart & Circulation",
+        "short_en": "Heart",
+        "category_en": "Zang Organ (Heart)",
         "x": 0.516,
         "y": 0.282,
         "r": 0.044,
@@ -143,6 +217,9 @@ EFFECT_ORGANS: list[dict[str, Any]] = [
         "name_ko": "간 · 담낭(쓸개)",
         "short_ko": "간·담",
         "category": "오장육부(肝膽)",
+        "name_en": "Liver & Gallbladder",
+        "short_en": "Liver & GB",
+        "category_en": "Zang-Fu (Liver/GB)",
         "x": 0.445,
         "y": 0.340,
         "r": 0.050,
@@ -154,6 +231,9 @@ EFFECT_ORGANS: list[dict[str, Any]] = [
         "name_ko": "위장",
         "short_ko": "위장",
         "category": "육부(胃)",
+        "name_en": "Stomach",
+        "short_en": "Stomach",
+        "category_en": "Fu Organ (Stomach)",
         "x": 0.545,
         "y": 0.355,
         "r": 0.048,
@@ -165,6 +245,9 @@ EFFECT_ORGANS: list[dict[str, Any]] = [
         "name_ko": "비장 · 췌장",
         "short_ko": "비·췌장",
         "category": "오장(脾)",
+        "name_en": "Spleen & Pancreas",
+        "short_en": "Spleen/Pancreas",
+        "category_en": "Zang Organ (Spleen)",
         "x": 0.595,
         "y": 0.352,
         "r": 0.036,
@@ -176,6 +259,9 @@ EFFECT_ORGANS: list[dict[str, Any]] = [
         "name_ko": "신장 · 방광",
         "short_ko": "신장·방광",
         "category": "오장육부(腎膀胱)",
+        "name_en": "Kidneys & Bladder",
+        "short_en": "Kidney/Bladder",
+        "category_en": "Zang-Fu (Kidney)",
         "x": 0.500,
         "y": 0.510,
         "r": 0.044,
@@ -187,6 +273,9 @@ EFFECT_ORGANS: list[dict[str, Any]] = [
         "name_ko": "소장",
         "short_ko": "소장",
         "category": "육부(小腸)",
+        "name_en": "Small Intestine",
+        "short_en": "Small Intestine",
+        "category_en": "Fu Organ (SI)",
         "x": 0.500,
         "y": 0.440,
         "r": 0.052,
@@ -198,6 +287,9 @@ EFFECT_ORGANS: list[dict[str, Any]] = [
         "name_ko": "대장 (결장)",
         "short_ko": "대장",
         "category": "육부(大腸)",
+        "name_en": "Large Intestine (Colon)",
+        "short_en": "Colon",
+        "category_en": "Fu Organ (LI)",
         "x": 0.585,
         "y": 0.425,
         "r": 0.048,
@@ -209,6 +301,9 @@ EFFECT_ORGANS: list[dict[str, Any]] = [
         "name_ko": "허리 · 척추(요추)",
         "short_ko": "허리·척추",
         "category": "근골격",
+        "name_en": "Lower Back & Spine",
+        "short_en": "Spine & Back",
+        "category_en": "Musculoskeletal",
         "x": 0.500,
         "y": 0.398,
         "r": 0.044,
@@ -220,6 +315,9 @@ EFFECT_ORGANS: list[dict[str, Any]] = [
         "name_ko": "자궁 · 골반(하복부)",
         "short_ko": "자궁·골반",
         "category": "비뇨·생식",
+        "name_en": "Pelvis & Uterus",
+        "short_en": "Pelvis/Uterus",
+        "category_en": "Reproductive",
         "x": 0.500,
         "y": 0.532,
         "r": 0.046,
@@ -231,6 +329,9 @@ EFFECT_ORGANS: list[dict[str, Any]] = [
         "name_ko": "팔 · 손목 · 말초순환",
         "short_ko": "팔·손",
         "category": "상지·순환",
+        "name_en": "Arms, Wrists & Hands",
+        "short_en": "Arms & Hands",
+        "category_en": "Upper Limb",
         "x": 0.175,
         "y": 0.488,
         "r": 0.046,
@@ -242,6 +343,9 @@ EFFECT_ORGANS: list[dict[str, Any]] = [
         "name_ko": "무릎 · 다리 · 발",
         "short_ko": "무릎·다리",
         "category": "하지·순환",
+        "name_en": "Knees, Legs & Feet",
+        "short_en": "Knees & Legs",
+        "category_en": "Lower Limb",
         "x": 0.415,
         "y": 0.700,
         "r": 0.052,
@@ -253,6 +357,9 @@ EFFECT_ORGANS: list[dict[str, Any]] = [
         "name_ko": "전신 면역 · 피부",
         "short_ko": "전신·면역",
         "category": "전신",
+        "name_en": "Systemic Immunity & Skin",
+        "short_en": "Immunity/Skin",
+        "category_en": "Systemic",
         "x": 0.665,
         "y": 0.258,
         "r": 0.042,
@@ -314,11 +421,13 @@ def compute_target_organs(detail: dict[str, Any]) -> list[dict[str, Any]]:
     organ_meta = {o["code"]: o for o in EFFECT_ORGANS}
     scores: dict[str, int] = {}
     sym_names_by_organ: dict[str, list[str]] = {}
+    sym_names_en_by_organ: dict[str, list[str]] = {}
 
     for ef in detail.get("effects", []):
         sc = ef["symptom_code"]
         rel = int(ef.get("relevance", 1))
         sname = ef.get("symptom_name_ko", sc)
+        sname_en = ef.get("symptom_name_en") or sc.replace("_", " ").title()
         primaries = SYMPTOM_PRIMARY_ORGAN.get(sc, [])
         for idx, ocode in enumerate(primaries):
             weight = rel * (10 if idx == 0 else 5)
@@ -326,6 +435,9 @@ def compute_target_organs(detail: dict[str, Any]) -> list[dict[str, Any]]:
             lst = sym_names_by_organ.setdefault(ocode, [])
             if sname not in lst:
                 lst.append(sname)
+            lst_en = sym_names_en_by_organ.setdefault(ocode, [])
+            if sname_en not in lst_en:
+                lst_en.append(sname_en)
 
     # Boost exact meridian-organ or explicit point-organ affinity
     hint = MERIDIAN_ORGAN_HINT.get(detail.get("meridian_code", ""))
@@ -341,12 +453,14 @@ def compute_target_organs(detail: dict[str, Any]) -> list[dict[str, Any]]:
         eo = explicit_organ_codes[code]
         scores[eo] = scores.get(eo, 0) + 45
         sym_names_by_organ.setdefault(eo, ["비장·췌장 소화 대사"])
+        sym_names_en_by_organ.setdefault(eo, ["Spleen & Pancreas Digestion"])
     elif hint:
         if hint in scores:
             scores[hint] += 18 if hint == "spleen_pancreas" else 5
         elif hint == "spleen_pancreas":
             scores[hint] = 16
             sym_names_by_organ.setdefault(hint, ["비위 소화·대사"])
+            sym_names_en_by_organ.setdefault(hint, ["Digestive & Metabolic Balance"])
 
     ranked = sorted(scores.items(), key=lambda kv: (-kv[1], kv[0]))[:4]
     out: list[dict[str, Any]] = []
@@ -357,8 +471,11 @@ def compute_target_organs(detail: dict[str, Any]) -> list[dict[str, Any]]:
                 "organ_code": ocode,
                 "organ_name_ko": meta["name_ko"],
                 "short_ko": meta["short_ko"],
+                "organ_name_en": meta["name_en"],
+                "short_en": meta["short_en"],
                 "score": sc_val,
                 "symptoms": sym_names_by_organ.get(ocode, [])[:3],
+                "symptoms_en": sym_names_en_by_organ.get(ocode, [])[:3],
             }
         )
     return out
@@ -370,10 +487,13 @@ def build_safety_profile(
     region_code: str,
     base_caution: str | None = None,
 ) -> dict[str, Any]:
-    """Return structured safety, side-effects, contraindications, and precautions."""
+    """Return structured safety, side-effects, contraindications, and precautions (KO & EN)."""
     side_effects: list[str] = []
     contraindications: list[str] = []
     precautions: list[str] = []
+    side_effects_en: list[str] = []
+    contraindications_en: list[str] = []
+    precautions_en: list[str] = []
     risk_level = "low"
 
     if base_caution and base_caution.strip():
@@ -384,22 +504,30 @@ def build_safety_profile(
         risk_level = "high"
         contraindications.append("임산부 금기(자궁 수축·유산/조산 유발 우려가 보고된 혈자리)")
         side_effects.append("임신 중 강한 자극 시 하복부 수축감 또는 불편감 유발 가능")
+        contraindications_en.append("Contraindicated during pregnancy (reported risk of stimulating uterine contractions).")
+        side_effects_en.append("Strong stimulation during pregnancy may provoke lower-abdominal cramping or uterine contractions.")
 
     if code in PNEUMOTHORAX_RISK_POINTS:
         risk_level = "high"
         side_effects.append("심부 침술 시 기흉(폐 천공) 및 흉막 자극 위험이 보고된 흉·배부 영역")
         precautions.append("가정에서는 피부 표면의 부드러운 손지압·온찜질만 안전하게 시행")
+        side_effects_en.append("Thoracic/dorsal region with documented risk of pneumothorax or pleural injury under deep needling.")
+        precautions_en.append("For home care, use only gentle superficial finger acupressure or warm compresses.")
 
     if code in PERIORBITAL_POINTS:
         risk_level = "high"
         side_effects.append("안구 직접 압박 또는 심부 침 자극 시 안와 내 출혈·멍·안구 손상 위험")
         contraindications.append("급성 안질환·안과 수술 직후 직접 자극 금지")
         precautions.append("눈알(안구)을 절대 누르지 말고 눈 주위 뼈 가장자리만 부드럽게 압박")
+        side_effects_en.append("Direct pressure on the eyeball or deep needling risks orbital hematoma, bruising, or ocular injury.")
+        contraindications_en.append("Avoid direct stimulation with acute eye infections or recent ophthalmic surgery.")
+        precautions_en.append("Never press the eyeball itself; apply gentle pressure only along the bony orbital rim.")
 
     if code in MAJOR_VESSEL_NERVE_POINTS:
         if risk_level != "high":
             risk_level = "high" if code in ("ST9", "GV15", "GV16", "GB20") else "moderate"
         side_effects.append(MAJOR_VESSEL_NERVE_POINTS[code])
+        side_effects_en.append(MAJOR_VESSEL_NERVE_POINTS_EN[code])
 
     # 2. Tradition-specific evidence-based side effects & precautions
     if tradition_code == "kht":
@@ -416,6 +544,19 @@ def build_safety_profile(
             "수지침 도구 사용 시 반드시 일회용 멸균침 및 알코올 소독 준수",
             "압봉은 4~6시간 부착 후 제거하고 피부 휴식 시간을 둠",
         ])
+        side_effects_en.extend([
+            "Micro-needling may cause localized minor bleeding, bruising, or brief stinging.",
+            "Excessive stimulation, fasting, or severe fatigue may trigger vasovagal dizziness, cold sweat, or nausea.",
+            "Prolonged wear of pressure pellets can cause contact dermatitis, redness, or skin irritation.",
+        ])
+        contraindications_en.extend([
+            "Do not stimulate over infected, lacerated, eczematous, or burned skin on the hand.",
+            "Individuals with diabetic peripheral neuropathy, bleeding disorders, or anticoagulant therapy should use non-invasive acupressure rather than needling.",
+        ])
+        precautions_en.extend([
+            "Always use single-use sterile hand needles and alcohol skin disinfection when needling.",
+            "Remove adhesive pressure pellets after 4–6 hours to let the skin recover.",
+        ])
     elif tradition_code == "tcm_acupressure":
         side_effects.extend([
             "강한 지압 시 근막 미세손상·국소 멍·일시적 근육통(압통 악화) 발생 가능",
@@ -426,7 +567,16 @@ def build_safety_profile(
         ])
         if region_code in ("lower_leg", "thigh", "knee", "foot_sole"):
             contraindications.append("하지 심부정맥혈전증(DVT)·급성 정맥류 염증 의심 시 마사지 금지")
+            contraindications_en.append("Avoid leg massage if deep vein thrombosis (DVT) or acute phlebitis is suspected.")
         precautions.append("지압은 1회 30초~2분 내외, '시원하게 뻐근한' 적정 강도 유지")
+        side_effects_en.extend([
+            "Excessive finger pressure may cause localized bruising, myofascial soreness, or temporary tenderness.",
+            "Acupuncture rarely reports vasovagal dizziness, minor subcutaneous bleeding, or infection if non-sterile.",
+        ])
+        contraindications_en.extend([
+            "Avoid deep pressure if taking anticoagulants, having bleeding disorders, or over infection, swelling, or fractures.",
+        ])
+        precautions_en.append("Keep acupressure to 30 seconds–2 minutes per point at a comfortable 'firm-yet-pleasant' intensity.")
     elif tradition_code == "foot_reflexology":
         side_effects.extend([
             "과도한 압박 시 족저 근막 자극·국소 멍·지압 후 일시적 피로감 가능",
@@ -437,6 +587,15 @@ def build_safety_profile(
             "급성 족저근막염 통증이 심한 시기에는 강한 지압봉 자극 지양",
         ])
         precautions.append("지압 후 노폐물 순환을 돕기 위해 미지근한 물을 충분히 섭취")
+        side_effects_en.extend([
+            "Overly forceful pressure can irritate the plantar fascia, cause local bruising, or leave brief post-session fatigue.",
+            "Strong foot massage within 30 minutes after a heavy meal may cause digestive discomfort.",
+        ])
+        contraindications_en.extend([
+            "Contraindicated in diabetic foot neuropathy/ulcers, acute gout flare, DVT, or acute ankle sprain/fracture.",
+            "Avoid stiff reflexology sticks during acute plantar fasciitis flares.",
+        ])
+        precautions_en.append("Drink warm water after foot reflexology to support hydration and comfort.")
     elif tradition_code == "auricular":
         side_effects.extend([
             "귀 연골은 혈류가 적어 비멸균 침·장시간 강압 시 이개 연골막염(감염·부종) 위험",
@@ -448,6 +607,17 @@ def build_safety_profile(
         precautions.extend([
             "패치가 귓구멍(외이도) 안으로 떨어지지 않도록 주의하고 3~4일 이내 교체·휴식",
             "귀는 연골과 피부가 얇으므로 면봉·손끝으로 약하고 부드럽게 자극",
+        ])
+        side_effects_en.extend([
+            "Ear cartilage has limited blood supply; non-sterile needling or prolonged excessive pressure risks auricular perichondritis.",
+            "Long-term ear-seed adhesives can cause contact dermatitis, itching, or irritation near the ear canal.",
+        ])
+        contraindications_en.extend([
+            "Do not apply ear seeds or patches over open skin wounds, otitis externa, frostbite, or eczema.",
+        ])
+        precautions_en.extend([
+            "Prevent patches from slipping into the ear canal and remove/rotate within 3–4 days.",
+            "Because auricular skin and cartilage are thin, stimulate gently with a fingertip or cotton swab.",
         ])
 
     # Deduplicate while preserving order
@@ -465,7 +635,115 @@ def build_safety_profile(
         "side_effects": dedup(side_effects),
         "contraindications": dedup(contraindications),
         "precautions": dedup(precautions),
+        "side_effects_en": dedup(side_effects_en),
+        "contraindications_en": dedup(contraindications_en),
+        "precautions_en": dedup(precautions_en),
     }
+
+
+def _enrich_point_english(detail: dict[str, Any]) -> None:
+    """Add natural, self-contained English summary, location, effect, and role labels."""
+    trad_en = detail.get("tradition_name_en") or detail["tradition_code"]
+    merid_en = detail.get("meridian_name_en") or detail["meridian_code"]
+    reg_en = detail.get("region_name_en") or detail["region_code"]
+
+    # Enrich each effect with English category and clean English detail
+    top_syms_en: list[str] = []
+    for ef in detail.get("effects", []):
+        ef["category_en"] = SYMPTOM_CATEGORY_EN.get(ef.get("category", ""), "General")
+        sname_en = ef.get("symptom_name_en") or ef["symptom_code"].replace("_", " ").title()
+        if sname_en not in top_syms_en:
+            top_syms_en.append(sname_en)
+        rel = int(ef.get("relevance", 1))
+        rel_phrase = "Primary clinical target" if rel == 3 else "Key supportive target" if rel == 2 else "Adjunctive reference target"
+        ef["efficacy_detail_en"] = f"{rel_phrase} for {sname_en.lower()} along the {merid_en}."
+
+    # Enrich English summary from clinical indications + top symptoms
+    top_inds_en = [ind["indication_en"] for ind in detail.get("indications", [])[:4] if ind.get("indication_en")]
+    focus_items = top_syms_en[:3] or top_inds_en[:3]
+    if focus_items:
+        focus_str = ", ".join(focus_items)
+        detail["summary_en"] = f"{trad_en} point on the {merid_en} ({reg_en}), commonly used for {focus_str}."
+    else:
+        detail["summary_en"] = f"{trad_en} point located along the {merid_en} in the {reg_en} region."
+
+    # Enrich English anatomical location using UBERON/SNOMED-CT relations when available
+    anat_rels = detail.get("anatomical_relations", [])
+    if anat_rels:
+        anat_phrases = [
+            f"{ar['relation_detail']} {ar['anatomy_name']}"
+            for ar in anat_rels[:4]
+            if ar.get("anatomy_name")
+        ]
+        detail["anatomical_location_en"] = (
+            f"Located in the {reg_en} region along the {merid_en} — " + "; ".join(anat_phrases) + "."
+        )
+    else:
+        coords = detail.get("coordinates", [])
+        view_en = coords[0].get("view_name_en", reg_en) if coords else reg_en
+        side = coords[0].get("side", "bilateral") if coords else "bilateral"
+        side_txt = "left side" if side == "left" else "right side" if side == "right" else "midline" if side == "midline" else "bilateral"
+        detail["anatomical_location_en"] = (
+            f"{merid_en} point in the {reg_en} area ({view_en}, {side_txt}). See the interactive atlas marker for exact placement."
+        )
+
+    detail["stimulation_method_en"] = STIMULATION_EN_BY_TRADITION.get(
+        detail["tradition_code"],
+        "Apply gentle, steady finger acupressure for 30–60 seconds.",
+    )
+
+    # Enrich correspondence relation labels and prescription roles
+    corr_type_en = {
+        "kht_equivalent": "KHT Hand Equivalent",
+        "organ_reflex": "Cross-System Organ Reflex",
+        "synergistic_pair": "Synergistic Clinical Pair",
+        "near_acupoint": "Adjacent Anatomical Point",
+    }
+    for c in detail.get("correspondences", []):
+        c["relation_label_en"] = corr_type_en.get(c.get("relation_type", ""), "Related Point")
+    for rx in detail.get("prescriptions", []):
+        rx["role_en"] = RX_ROLE_EN.get(rx.get("role", ""), rx.get("role", "Point"))
+
+
+def _enrich_prescription_english(rx: dict[str, Any], symptoms_by_code: dict[str, dict[str, Any]]) -> None:
+    """Populate clean English description, protocol, cautions, and point roles for each prescription."""
+    for p in rx.get("points", []):
+        p["role_en"] = RX_ROLE_EN.get(p.get("role", ""), p.get("role", "Point"))
+
+    pt_labels = [f"{p.get('name_en') or p['code']} ({p['code']})" for p in rx.get("points", [])]
+    sym_labels = [
+        symptoms_by_code[sc]["name_en"]
+        for sc in rx.get("target_symptoms", [])
+        if sc in symptoms_by_code and symptoms_by_code[sc].get("name_en")
+    ]
+    target_str = ", ".join(sym_labels) if sym_labels else "general wellness and balance"
+    trad = rx.get("tradition_code")
+    trad_label = {
+        "kht": "Koryo Hand Therapy (KHT)",
+        "tcm_acupressure": "WHO Standard Acupressure",
+        "foot_reflexology": "Foot Reflexology",
+        "auricular": "Auriculotherapy",
+    }.get(trad, "4-System Integrated (Body + Hand + Foot + Ear)")
+
+    rx["description_en"] = (
+        f"{trad_label} combination targeting {target_str}, pairing {', '.join(pt_labels[:4])}"
+        + (f" and {len(pt_labels) - 4} more." if len(pt_labels) > 4 else ".")
+    )
+    rx["protocol_en"] = {
+        "kht": "Stimulate each hand point sequentially for 1–2 minutes with fingertips or pressure pellets (remove pellets after 4–6 hours).",
+        "tcm_acupressure": "Press each point bilaterally in numbered order for 30–60 seconds with steady, comfortable thumb pressure.",
+        "foot_reflexology": "Warm the feet first, then massage each reflex zone in sequence for 1–2 minutes; drink warm water afterward.",
+        "auricular": "Gently press each auricular point with a fingertip, cotton swab, or ear seed patch for 30–60 seconds.",
+    }.get(
+        trad,
+        "Stimulate the body, hand (KHT), foot reflex, and auricular points in numbered sequence for 30–60 seconds each.",
+    )
+    has_preg = any(p["code"] in PREGNANCY_CONTRAINDICATED for p in rx.get("points", []))
+    rx["cautions_en"] = (
+        "Contains points contraindicated during pregnancy — avoid strong stimulation if pregnant or consult a clinician."
+        if has_preg
+        else "Keep stimulation gentle and stop immediately if dizziness, pain, or skin irritation occurs."
+    )
 
 
 def _apply_calibration(
@@ -510,8 +788,10 @@ def export_web_atlas(
         symptoms = []
         for r in conn.execute("SELECT * FROM symptoms ORDER BY category, code").fetchall():
             item = dict(r)
+            item["category_en"] = SYMPTOM_CATEGORY_EN.get(item.get("category", ""), "General")
             item["keywords"] = json.loads(item.pop("keywords_json") or "[]")
             symptoms.append(item)
+        symptoms_by_code = {s["code"]: s for s in symptoms}
 
         views = []
         for r in conn.execute("SELECT * FROM body_views ORDER BY code").fetchall():
@@ -548,9 +828,12 @@ def export_web_atlas(
             base_caution=detail.get("cautions"),
         )
         detail["target_organs"] = compute_target_organs(detail)
+        _enrich_point_english(detail)
         points_map[code] = detail
 
     prescriptions = db.list_prescriptions()
+    for rx in prescriptions:
+        _enrich_prescription_english(rx, symptoms_by_code)
 
     organ_cal = calibrations.get("body_organs", {})
     effect_organs = []
