@@ -204,6 +204,9 @@ def test_search_console_and_seo_assets_valid() -> None:
     assert 'rel="canonical"' in html
     assert 'hreflang="ko"' in html and 'hreflang="en"' in html and 'hreflang="x-default"' in html
     assert 'application/ld+json' in html
+    assert 'href="favicon.svg"' in html and 'href="favicon.ico"' in html and 'href="apple-touch-icon.png"' in html
+    for fname in ("favicon.svg", "favicon.ico", "favicon-48x48.png", "apple-touch-icon.png", "site.webmanifest"):
+        assert (docs_dir / fname).exists() and (docs_dir / fname).stat().st_size > 0, f"Missing {fname}"
 
     robots = (docs_dir / "robots.txt").read_text(encoding="utf-8")
     assert "User-agent: *" in robots

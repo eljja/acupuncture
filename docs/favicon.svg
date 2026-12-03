@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Acupuncture and KHT Atlas">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="#1b2d4e" />
+      <stop offset="100%" stop-color="#0b1220" />
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.95" />
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="handGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.14" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded dark navy badge -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="2" />
+
+  <!-- Stylized open hand palm silhouette (KHT & Acupressure emblem) -->
+  <path
+    d="M15 36.5 C12.5 34.5 11.8 31.3 13.7 29.5 C15.6 27.7 18.2 29.2 20.5 32.2
+       L22 33.8 L22 17.8 C22 15.6 25.6 15.6 25.6 17.8 L25.6 29.5
+       L29.6 29.5 L29.6 12.2 C29.6 9.8 33.6 9.8 33.6 12.2 L33.6 29.5
+       L37.4 29.5 L37.4 15.8 C37.4 13.6 41.0 13.6 41.0 15.8 L41.0 30.8
+       L44.4 30.8 L44.4 22.0 C44.4 19.9 47.8 19.9 47.8 22.0 L47.8 39.2
+       C47.8 48.2 41.8 54.0 32.8 54.0 C24.6 54.0 20.2 48.8 18.4 43.2 Z"
+    fill="url(#handGrad)"
+    stroke="#7dd3fc"
+    stroke-width="2.1"
+    stroke-linejoin="round"
+    stroke-linecap="round"
+  />
+
+  <!-- Central meridian axis line (KHT A-meridian) -->
+  <line x1="31.6" y1="14.5" x2="31.6" y2="51.2" stroke="#38bdf8" stroke-opacity="0.7" stroke-width="1.6" stroke-dasharray="2.5 2.5" />
+
+  <!-- Glowing central acupoint halo (A12 / Core point) -->
+  <circle cx="31.6" cy="40.5" r="10.5" fill="url(#halo)" />
+  <circle cx="31.6" cy="40.5" r="5.6" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-opacity="0.85" />
+  <circle cx="31.6" cy="40.5" r="3.4" fill="#fbbf24" stroke="#0b1220" stroke-width="1.2" />
+
+  <!-- Secondary meridian acupoint nodes -->
+  <circle cx="31.6" cy="14.8" r="2.2" fill="#38bdf8" />
+  <circle cx="31.6" cy="27.5" r="2.2" fill="#34d399" />
+  <circle cx="39.2" cy="23.5" r="2.0" fill="#38bdf8" />
+  <circle cx="23.8" cy="24.5" r="2.0" fill="#fb7185" />
+</svg>
