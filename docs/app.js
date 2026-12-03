@@ -444,6 +444,15 @@ function applyHashNavigation() {
 function applyStaticLanguage() {
   document.documentElement.lang = state.lang;
   document.title = t("pageTitle");
+  const canon = $("canonical-link");
+  if (canon) {
+    canon.setAttribute(
+      "href",
+      state.lang === "ko"
+        ? "https://eljja.github.io/acupuncture/?lang=ko"
+        : "https://eljja.github.io/acupuncture/"
+    );
+  }
 
   document.querySelectorAll(".lang-btn").forEach((btn) => {
     const active = btn.dataset.lang === state.lang;

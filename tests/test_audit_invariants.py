@@ -194,3 +194,25 @@ def test_kht_special_points_and_multitradition_pubmed_evidence(tmp_path: Path) -
             f"PubMed evidence missing traditions: {trads_with_pm}"
         )
 
+
+def test_search_console_and_seo_assets_valid() -> None:
+    import xml.etree.ElementTree as ET
+
+    docs_dir = ROOT / "docs"
+    html = (docs_dir / "index.html").read_text(encoding="utf-8")
+    assert '<meta name="google-site-verification" content="tQU4ms4HtuSSnlNO14YJO8OMyy59mqlFixqXl3Lhlbw" />' in html
+    assert 'rel="canonical"' in html
+    assert 'hreflang="ko"' in html and 'hreflang="en"' in html and 'hreflang="x-default"' in html
+    assert 'application/ld+json' in html
+
+    robots = (docs_dir / "robots.txt").read_text(encoding="utf-8")
+    assert "User-agent: *" in robots
+    assert "Sitemap: https://eljja.github.io/acupuncture/sitemap.xml" in robots
+
+    sitemap_text = (docs_dir / "sitemap.xml").read_text(encoding="utf-8")
+    tree = ET.fromstring(sitemap_text)
+    locs = [el.text for el in tree.iter() if el.tag.endswith("loc")]
+    assert "https://eljja.github.io/acupuncture/" in locs
+    assert "https://eljja.github.io/acupuncture/?lang=ko" in locs
+
+
