@@ -167,6 +167,28 @@ def test_kht_exact_hand_proportions_and_zero_off_skin_points(tmp_path: Path) -> 
                     off_skin.append(f"{vcode}:{code}@({c['x']:.3f},{c['y']:.3f}) rgb={(r,g,b)}")
     assert off_skin == [], f"{len(off_skin)} points floating in dark background: {off_skin[:15]}"
 
+    # 4. ZERO points floating in dark navy background on female plates too (using x_female/y_female when present)
+    off_skin_female: list[str] = []
+    for vmeta in atlas["views"]:
+        fem_img_rel = vmeta.get("image_female")
+        if not fem_img_rel:
+            continue
+        vcode = vmeta["code"]
+        img = Image.open(ROOT / "docs" / fem_img_rel).convert("RGB")
+        W, H = img.size
+        for code, pt in pts.items():
+            for c in pt["coordinates"]:
+                if c["view_code"] != vcode:
+                    continue
+                fx = c.get("x_female", c["x"])
+                fy = c.get("y_female", c["y"])
+                px = min(W - 1, max(0, int(fx * W)))
+                py = min(H - 1, max(0, int(fy * H)))
+                r, g, b = img.getpixel((px, py))
+                if r < 32 and (b - r) >= 8:
+                    off_skin_female.append(f"{vcode}_female:{code}@({fx:.3f},{fy:.3f}) rgb={(r,g,b)}")
+    assert off_skin_female == [], f"{len(off_skin_female)} points floating on female plates: {off_skin_female[:15]}"
+
 
 def test_kht_special_points_and_multitradition_pubmed_evidence(tmp_path: Path) -> None:
     db_path, _ = _build_temp(tmp_path)

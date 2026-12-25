@@ -1,6 +1,7 @@
 {
   "body_front": {
     "image": "assets/body_front.jpg",
+    "image_female": "assets/body_front_female.jpg",
     "aspect_ratio": 0.558,
     "center_x": 0.50,
     "center_y": 0.50,
@@ -11,6 +12,7 @@
   },
   "body_back": {
     "image": "assets/body_back.jpg",
+    "image_female": "assets/body_back_female.jpg",
     "aspect_ratio": 0.558,
     "center_x": 0.50,
     "center_y": 0.50,
@@ -81,6 +83,7 @@
   },
   "body_organs": {
     "image": "assets/body_organs.jpg",
+    "image_female": "assets/body_organs_female.jpg",
     "aspect_ratio": 0.558,
     "center_x": 0.50,
     "center_y": 0.50,

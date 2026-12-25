@@ -2,10 +2,10 @@
   {
     "code": "RX-KHT-BASIC",
     "tradition_code": "kht",
-    "name_ko": "고려수지침 기본방 (전신 면역·원기)",
-    "name_en": "KHT Basic Prescription",
+    "name_ko": "고려수지침 통합 기본방 (전신 면역·원기)",
+    "name_en": "KHT General Basic Prescription",
     "target_symptoms": ["fatigue_vitality", "indigestion", "cold_extremities"],
-    "description": "고려수지침에서 내장기 기능 조절과 원기 보강을 위해 모든 처방의 바탕이 되는 핵심 기본방",
+    "description": "고려수지침에서 내장기 기능 조절과 원기 보강을 위해 모든 처방의 바탕이 되는 남녀 공용 기본방",
     "protocol": "양손 손바닥 정중선 A1·A4·A6·A8·A12·A16·A30에 서암봉을 부착하거나 지압봉으로 각 30초씩 자극",
     "cautions": "임산부는 A1~A6 강한 자극 피함",
     "points": [
@@ -16,6 +16,41 @@
       {"code": "KHT-A12", "role": "기본방"},
       {"code": "KHT-A16", "role": "기본방"},
       {"code": "KHT-A30", "role": "기본방"}
+    ]
+  },
+  {
+    "code": "RX-KHT-BASIC-MALE",
+    "tradition_code": "kht",
+    "name_ko": "고려수지침 남성 제1기본방 (A1·A3·A8·A12·A16)",
+    "name_en": "KHT Male Basic Formula (A1·A3·A8·A12·A16)",
+    "target_symptoms": ["fatigue_vitality", "edema_urinary", "indigestion"],
+    "description": "남성의 방광·전립선·요도 등 하초 기능과 소화·심장 원기를 함께 조절하는 공식 남성 제1기본방 (한 손 우선 시 왼손·양손 병행 권장)",
+    "protocol": "왼손(또는 양손) 손바닥 정중선 A1·A3·A8·A12·A16에 서암봉·압봉 부착 또는 각 1분 지압",
+    "cautions": "급성 비뇨기 감염·혈뇨 동반 시 비뇨의학과 진료 병행",
+    "points": [
+      {"code": "KHT-A1", "role": "기본방"},
+      {"code": "KHT-A3", "role": "주혈"},
+      {"code": "KHT-A8", "role": "기본방"},
+      {"code": "KHT-A12", "role": "기본방"},
+      {"code": "KHT-A16", "role": "기본방"}
+    ]
+  },
+  {
+    "code": "RX-KHT-BASIC-FEMALE",
+    "tradition_code": "kht",
+    "name_ko": "고려수지침 여성 제1기본방 (A1·A5·A6·A8·A12·A16)",
+    "name_en": "KHT Female Basic Formula (A1·A5·A6·A8·A12·A16)",
+    "target_symptoms": ["menstrual_pain", "cold_extremities", "fatigue_vitality"],
+    "description": "여성의 자궁·하복부 보온과 혈류 순환, 생리 건강 및 소화·원기를 조절하는 공식 여성 제1기본방 (한 손 우선 시 오른손·양손 병행 권장)",
+    "protocol": "오른손(또는 양손) 손바닥 정중선 A1·A5·A6·A8·A12·A16에 서암봉·서암뜸 또는 각 1분 부드럽게 지압",
+    "cautions": "임산부는 A1~A6 강한 자극 및 뜸 자극 금기",
+    "points": [
+      {"code": "KHT-A1", "role": "기본방"},
+      {"code": "KHT-A5", "role": "주혈"},
+      {"code": "KHT-A6", "role": "주혈"},
+      {"code": "KHT-A8", "role": "기본방"},
+      {"code": "KHT-A12", "role": "기본방"},
+      {"code": "KHT-A16", "role": "기본방"}
     ]
   },
   {

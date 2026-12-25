@@ -88,6 +88,21 @@ const I18N = {
     toastLinkFallback: "주소창의 URL을 복사해 공유하세요",
     toastFavHighlighted: (n) => `즐겨찾기 ${n}혈을 도판에 표시했습니다`,
     toastLangSwitched: "한국어로 전환되었습니다",
+    sexMale: "남성",
+    sexFemale: "여성",
+    pelvisMaleName: "전립선 · 골반(하복부)",
+    pelvisMaleShort: "전립선·골반",
+    pelvisMaleCat: "비뇨·생식(남성)",
+    pelvisFemaleName: "자궁 · 난소 · 골반",
+    pelvisFemaleShort: "자궁·골반",
+    pelvisFemaleCat: "자궁·생식(여성)",
+    secSexGuidance: "성별 맞춤 취혈 · 수지침 가이드",
+    khtHandPriorityMale: "고려수지침 남좌여우 원칙: 남성은 왼손(좌수) 우선 자극, 양손 병행 권장 · 남성 제1기본방(A1·A3·A8·A12·A16).",
+    khtHandPriorityFemale: "고려수지침 남좌여우 원칙: 여성은 오른손(우수) 우선 자극, 양손 병행 권장 · 여성 제1기본방(A1·A5·A6·A8·A12·A16).",
+    rxBadgeMale: "남성 추천",
+    rxBadgeFemale: "여성 추천",
+    toastSexMale: "남성 인체 · 수지침 모드로 전환되었습니다",
+    toastSexFemale: "여성 인체 · 수지침 모드로 전환되었습니다",
     secEffects: "주요 효능 및 증상별 적응",
     noEffects: "등록된 효능 정보가 없습니다.",
     relevanceTitle: (r) => `적응 핵심도 ${r}/3`,
@@ -198,6 +213,21 @@ const I18N = {
     toastLinkFallback: "Copy the URL from your browser address bar",
     toastFavHighlighted: (n) => `Highlighted ${n} bookmarked points on atlas`,
     toastLangSwitched: "Switched to English",
+    sexMale: "Male",
+    sexFemale: "Female",
+    pelvisMaleName: "Pelvis & Prostate",
+    pelvisMaleShort: "Pelvis/Prostate",
+    pelvisMaleCat: "Male Urogenital",
+    pelvisFemaleName: "Pelvis, Uterus & Ovaries",
+    pelvisFemaleShort: "Uterus/Pelvis",
+    pelvisFemaleCat: "Female Pelvic & Uterine",
+    secSexGuidance: "Sex-Specific Clinical Guidance",
+    khtHandPriorityMale: "KHT Hand Priority (Male): Stimulate the left hand first if unilateral; bilateral stimulation is recommended. Male Basic Formula: A1·A3·A8·A12·A16.",
+    khtHandPriorityFemale: "KHT Hand Priority (Female): Stimulate the right hand first if unilateral; bilateral stimulation is recommended. Female Basic Formula: A1·A5·A6·A8·A12·A16.",
+    rxBadgeMale: "Male Formula",
+    rxBadgeFemale: "Female Formula",
+    toastSexMale: "Switched to Male model & guidance",
+    toastSexFemale: "Switched to Female model & guidance",
     secEffects: "Primary Indications & Symptom Efficacy",
     noEffects: "No structured symptom mappings recorded.",
     relevanceTitle: (r) => `Clinical relevance ${r}/3`,
@@ -264,9 +294,23 @@ function detectInitialLang() {
   return "en";
 }
 
+function detectInitialSex() {
+  const qp = new URLSearchParams(window.location.search);
+  const qSex = (qp.get("sex") || "").toLowerCase();
+  if (qSex === "male" || qSex === "female") return qSex;
+
+  const hp = new URLSearchParams(window.location.hash.replace(/^#/, ""));
+  const hSex = (hp.get("sex") || "").toLowerCase();
+  if (hSex === "male" || hSex === "female") return hSex;
+
+  return "male";
+}
+
 const state = {
   lang: detectInitialLang(),
   explicitLang: new URLSearchParams(window.location.search).has("lang"),
+  sex: detectInitialSex(),
+  explicitSex: new URLSearchParams(window.location.search).has("sex"),
   data: null,
   currentView: "body_front",
   selectedCode: null,
@@ -307,6 +351,37 @@ function $(id) {
 
 function isEn() {
   return state.lang === "en";
+}
+
+function isFemale() {
+  return state.sex === "female";
+}
+
+function coordX(coord) {
+  return isFemale() && typeof coord.x_female === "number" ? coord.x_female : coord.x;
+}
+
+function coordY(coord) {
+  return isFemale() && typeof coord.y_female === "number" ? coord.y_female : coord.y;
+}
+
+function organX(o) {
+  return isFemale() && typeof o.x_female === "number" ? o.x_female : o.x;
+}
+
+function organY(o) {
+  return isFemale() && typeof o.y_female === "number" ? o.y_female : o.y;
+}
+
+function getViewImage(view) {
+  if (!view) return "";
+  return isFemale() && view.image_female ? view.image_female : view.image;
+}
+
+function getOrganImage() {
+  const ov = state.data && state.data.organ_view;
+  if (!ov) return isFemale() ? "assets/body_organs_female.jpg" : "assets/body_organs.jpg";
+  return isFemale() && ov.image_female ? ov.image_female : ov.image;
 }
 
 function t(key) {
@@ -353,15 +428,38 @@ function rxName(rx) {
 }
 
 function organName(o) {
+  if (o.code === "pelvis_uterus") {
+    return isFemale() ? t("pelvisFemaleName") : t("pelvisMaleName");
+  }
   return isEn() ? o.name_en || o.name_ko : o.name_ko;
 }
 
 function organShort(o) {
+  if (o.code === "pelvis_uterus") {
+    return isFemale() ? t("pelvisFemaleShort") : t("pelvisMaleShort");
+  }
   return isEn() ? o.short_en || o.short_ko : o.short_ko;
 }
 
 function organCategory(o) {
+  if (o.code === "pelvis_uterus") {
+    return isFemale() ? t("pelvisFemaleCat") : t("pelvisMaleCat");
+  }
   return isEn() ? o.category_en || o.category : o.category;
+}
+
+function targetOrganName(tItem) {
+  if (tItem.organ_code === "pelvis_uterus") {
+    return isFemale() ? t("pelvisFemaleName") : t("pelvisMaleName");
+  }
+  return isEn() ? tItem.organ_name_en || tItem.organ_name_ko : tItem.organ_name_ko;
+}
+
+function targetOrganShort(tItem) {
+  if (tItem.organ_code === "pelvis_uterus") {
+    return isFemale() ? t("pelvisFemaleShort") : t("pelvisMaleShort");
+  }
+  return isEn() ? tItem.short_en || tItem.short_ko : tItem.short_ko;
 }
 
 function showToast(msg) {
@@ -397,6 +495,9 @@ function syncUrlState() {
   const qp = new URLSearchParams(window.location.search);
   if (state.explicitLang) {
     qp.set("lang", state.lang);
+  }
+  if (state.explicitSex) {
+    qp.set("sex", state.sex);
   }
   const searchStr = qp.toString() ? `?${qp.toString()}` : "";
 
@@ -447,6 +548,14 @@ function applyStaticLanguage() {
 
   document.querySelectorAll(".lang-btn").forEach((btn) => {
     const active = btn.dataset.lang === state.lang;
+    btn.classList.toggle("active", active);
+    btn.setAttribute("aria-pressed", active ? "true" : "false");
+  });
+
+  $("sex-btn-male").textContent = t("sexMale");
+  $("sex-btn-female").textContent = t("sexFemale");
+  document.querySelectorAll(".sex-btn").forEach((btn) => {
+    const active = btn.dataset.sex === state.sex;
     btn.classList.toggle("active", active);
     btn.setAttribute("aria-pressed", active ? "true" : "false");
   });
@@ -550,6 +659,44 @@ function setLanguage(lang, { syncUrl = true, notify = false } = {}) {
 
   if (notify) {
     showToast(t("toastLangSwitched"));
+  }
+}
+
+function setSex(sex, { syncUrl = true, notify = false } = {}) {
+  const next = sex === "female" ? "female" : "male";
+  state.sex = next;
+  if (syncUrl) {
+    state.explicitSex = true;
+    syncUrlState();
+  }
+  document.querySelectorAll(".sex-btn").forEach((btn) => {
+    const active = btn.dataset.sex === state.sex;
+    btn.classList.toggle("active", active);
+    btn.setAttribute("aria-pressed", active ? "true" : "false");
+  });
+
+  if (!state.data) return;
+
+  const curView = getViewMeta(state.currentView);
+  if (curView && els.atlasImage) {
+    els.atlasImage.src = getViewImage(curView);
+  }
+  if (els.organImage) {
+    els.organImage.src = getOrganImage();
+  }
+
+  renderSvgLayer();
+  renderPrescriptionsTab();
+  if (state.activeOrganFilter) {
+    filterByOrgan(state.activeOrganFilter);
+  } else if (state.selectedCode && state.data.points[state.selectedCode]) {
+    const pt = state.data.points[state.selectedCode];
+    renderOrganEffectMap(pt);
+    renderPointDetail(pt);
+  }
+
+  if (notify) {
+    showToast(isFemale() ? t("toastSexFemale") : t("toastSexMale"));
   }
 }
 
@@ -661,8 +808,8 @@ function focusOnPoint(code, targetScale = 2.3) {
   if (!coord) return;
 
   const rect = els.viewport.getBoundingClientRect();
-  const px = coord.x * state.stageW;
-  const py = coord.y * state.stageH;
+  const px = coordX(coord) * state.stageW;
+  const py = coordY(coord) * state.stageH;
   state.scale = Math.max(state.scale, targetScale);
   state.tx = rect.width / 2 - px * state.scale;
   state.ty = rect.height / 2 - py * state.scale;
@@ -716,7 +863,7 @@ function switchView(viewCode, selectCodeAfter = null, shouldZoom = false) {
   populateMeridianFilter();
   updateViewSpecificControls();
 
-  els.atlasImage.src = view.image;
+  els.atlasImage.src = getViewImage(view);
   els.atlasImage.alt = isEn() ? view.name_en || view.name_ko : view.name_ko;
   fitStageToViewport();
 
@@ -788,14 +935,14 @@ function renderSvgLayer() {
       if (list.length < 2) continue;
       list.sort((a, b) => extractPointNumber(a.point.code) - extractPointNumber(b.point.code));
       const ptsAttr = list
-        .map(({ coord }) => `${(coord.x * W).toFixed(1)},${(coord.y * H).toFixed(1)}`)
+        .map(({ coord }) => `${(coordX(coord) * W).toFixed(1)},${(coordY(coord) * H).toFixed(1)}`)
         .join(" ");
       const col = colorForMeridian(mc);
       parts.push(`<polyline class="meridian-line" points="${ptsAttr}" stroke="${col}"></polyline>`);
 
       if (allowMirror && mc !== "CV" && mc !== "GV") {
         const mirAttr = list
-          .map(({ coord }) => `${((1 - coord.x) * W).toFixed(1)},${(coord.y * H).toFixed(1)}`)
+          .map(({ coord }) => `${((1 - coordX(coord)) * W).toFixed(1)},${(coordY(coord) * H).toFixed(1)}`)
           .join(" ");
         parts.push(`<polyline class="meridian-line" points="${mirAttr}" stroke="${col}" style="opacity:0.28"></polyline>`);
       }
@@ -811,7 +958,7 @@ function renderSvgLayer() {
 
   const drawPoint = (point, coord, xNorm, isMirror) => {
     const cx = (xNorm * W).toFixed(1);
-    const cy = (coord.y * H).toFixed(1);
+    const cy = (coordY(coord) * H).toFixed(1);
     const isSelected = point.code === state.selectedCode;
     const isHighlighted = state.highlightedCodes.has(point.code);
     const isUnilateralFoot = state.currentView === "foot_sole" && (coord.side === "left" || coord.side === "right");
@@ -854,9 +1001,10 @@ function renderSvgLayer() {
   };
 
   for (const { point, coord } of visible) {
-    drawPoint(point, coord, coord.x, false);
-    if (allowMirror && coord.side === "bilateral" && Math.abs(coord.x - 0.5) > 0.015) {
-      drawPoint(point, coord, 1 - coord.x, true);
+    const xBase = coordX(coord);
+    drawPoint(point, coord, xBase, false);
+    if (allowMirror && coord.side === "bilateral" && Math.abs(xBase - 0.5) > 0.015) {
+      drawPoint(point, coord, 1 - xBase, true);
     }
   }
 
@@ -994,8 +1142,8 @@ function renderOrganEffectMap(pt, focusedOrganCode = null) {
     .map((tItem) => {
       const meta = organByCode.get(tItem.organ_code);
       const col = meta ? meta.color : "#38bdf8";
-      const oName = isEn() ? tItem.organ_name_en || tItem.organ_name_ko : tItem.organ_name_ko;
-      const oShort = isEn() ? tItem.short_en || tItem.short_ko : tItem.short_ko;
+      const oName = targetOrganName(tItem);
+      const oShort = targetOrganShort(tItem);
       const symsArr = isEn() ? tItem.symptoms_en || tItem.symptoms || [] : tItem.symptoms || [];
       const syms = symsArr.slice(0, 2).join(" · ");
       return `<button class="organ-pill" data-organ="${escapeHtml(tItem.organ_code)}" type="button" title="${escapeHtml(t("organPillTitle")(oName))}">
@@ -1027,8 +1175,8 @@ function renderOrganEffectMap(pt, focusedOrganCode = null) {
   layers.push(`<defs>${defs.join("")}</defs>`);
 
   for (const o of organs) {
-    const cx = (o.x * W).toFixed(1);
-    const cy = (o.y * H).toFixed(1);
+    const cx = (organX(o) * W).toFixed(1);
+    const cy = (organY(o) * H).toFixed(1);
     const oLabel = organName(o);
     if (!targetMap.has(o.code)) {
       layers.push(
@@ -1047,16 +1195,16 @@ function renderOrganEffectMap(pt, focusedOrganCode = null) {
   const leftSlots = [];
   const rightSlots = [];
   for (const entry of activeEntries) {
-    if (entry.meta.x >= 0.50) rightSlots.push(entry);
+    if (organX(entry.meta) >= 0.50) rightSlots.push(entry);
     else leftSlots.push(entry);
   }
 
   function layoutSlotY(list) {
-    list.sort((a, b) => a.meta.y - b.meta.y);
+    list.sort((a, b) => organY(a.meta) - organY(b.meta));
     const minGap = 86;
     let prevY = 38;
     for (const item of list) {
-      let y = Math.max(54, Math.min(H - 68, item.meta.y * H));
+      let y = Math.max(54, Math.min(H - 68, organY(item.meta) * H));
       if (y < prevY + minGap) y = prevY + minGap;
       item.boxY = Math.min(H - 60, y);
       prevY = item.boxY;
@@ -1066,8 +1214,8 @@ function renderOrganEffectMap(pt, focusedOrganCode = null) {
   layoutSlotY(rightSlots);
 
   for (const { target, meta, boxY } of [...leftSlots, ...rightSlots]) {
-    const cx = meta.x * W;
-    const cy = meta.y * H;
+    const cx = organX(meta) * W;
+    const cy = organY(meta) * H;
     const glowR = Math.max(36, meta.r * W * 1.45);
     const isPrimary = target.rank === 0;
     const ringR = isPrimary ? 24 : 18;
@@ -1083,7 +1231,7 @@ function renderOrganEffectMap(pt, focusedOrganCode = null) {
       </g>`
     );
 
-    const isRight = meta.x >= 0.50;
+    const isRight = organX(meta) >= 0.50;
     const hasLine2 = syms.length >= 2;
     const boxW = 186;
     const boxH = hasLine2 ? 66 : 52;
@@ -1393,6 +1541,31 @@ function renderPointDetail(pt) {
       ${pt.stimulation_method ? `<div><span class="meta-label">${escapeHtml(t("metaStimMethod"))}</span>${escapeHtml(pt.stimulation_method)}</div>` : ""}
     `;
 
+  const sg = pt.sex_guidance || null;
+  const sgText = sg
+    ? isFemale()
+      ? isEn()
+        ? sg.female_en
+        : sg.female_ko
+      : isEn()
+      ? sg.male_en
+      : sg.male_ko
+    : "";
+  const khtPriorityNote =
+    pt.tradition_code === "kht"
+      ? isFemale()
+        ? t("khtHandPriorityFemale")
+        : t("khtHandPriorityMale")
+      : "";
+  const sexGuidanceHtml =
+    sgText || khtPriorityNote
+      ? `<div class="info-card sex-guidance-card ${isFemale() ? "sex-female" : ""}">
+          <h3>${escapeHtml(t("secSexGuidance"))} <span class="tag ${isFemale() ? "tag-sex-female" : "tag-sex-male"}">${escapeHtml(isFemale() ? t("sexFemale") : t("sexMale"))}</span></h3>
+          ${sgText ? `<p class="sex-guidance-note">${escapeHtml(sgText)}</p>` : ""}
+          ${khtPriorityNote ? `<div class="${sgText ? "sex-guidance-sub" : "sex-guidance-note"}">${escapeHtml(khtPriorityNote)}</div>` : ""}
+        </div>`
+      : "";
+
   els.tabDetail.innerHTML = `
     <div class="point-hero">
       <div class="badge-row">
@@ -1414,6 +1587,8 @@ function renderPointDetail(pt) {
         <button id="btn-focus-zoom" class="action-btn" type="button">${escapeHtml(t("focusZoom"))}</button>
       </div>
     </div>
+
+    ${sexGuidanceHtml}
 
     <div class="info-card">
       <h3>${escapeHtml(t("secEffects"))} <span>${(pt.effects || []).length}</span></h3>
@@ -1609,18 +1784,36 @@ function runSearch(query) {
 }
 
 function renderPrescriptionsTab() {
-  const list = state.data.prescriptions || [];
+  const rawList = state.data.prescriptions || [];
+  const list = [...rawList].sort((a, b) => {
+    const rank = (r) => {
+      const f = r.sex_focus || "all";
+      if (f === state.sex) return 0;
+      if (f === "all") return 1;
+      return 2;
+    };
+    return rank(a) - rank(b);
+  });
   els.rxCount.textContent = String(list.length);
   els.tabPrescriptions.innerHTML = list
     .map((rx) => {
       const desc = isEn() ? rx.description_en || rx.description : rx.description;
       const proto = isEn() ? rx.protocol_en || rx.protocol : rx.protocol;
       const caut = isEn() ? rx.cautions_en || rx.cautions : rx.cautions;
+      const sexBadge =
+        rx.sex_focus === "male"
+          ? `<span class="tag tag-sex-male">${escapeHtml(t("rxBadgeMale"))}</span>`
+          : rx.sex_focus === "female"
+          ? `<span class="tag tag-sex-female">${escapeHtml(t("rxBadgeFemale"))}</span>`
+          : "";
       return `
       <div class="list-card" data-rx="${escapeHtml(rx.code)}" role="button" tabindex="0">
         <div class="list-card-head">
           <span class="list-card-title">${escapeHtml(rxName(rx))}</span>
-          <span class="tag tag-emerald">${escapeHtml(t("rxPointUnit")(rx.points.length))}</span>
+          <span style="display:inline-flex;gap:5px;align-items:center;flex-shrink:0">
+            ${sexBadge}
+            <span class="tag tag-emerald">${escapeHtml(t("rxPointUnit")(rx.points.length))}</span>
+          </span>
         </div>
         <div class="list-card-desc" style="margin-bottom:8px">${escapeHtml(desc)}</div>
         <div class="chip-list">
@@ -1842,12 +2035,25 @@ async function init() {
     });
   });
 
+  // Sex switcher buttons (Male / Female)
+  document.querySelectorAll(".sex-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      if (btn.dataset.sex !== state.sex) {
+        setSex(btn.dataset.sex, { syncUrl: true, notify: true });
+      }
+    });
+  });
+
   loadFavorites();
   saveFavorites();
 
   const res = await fetch("data/atlas.json");
   if (!res.ok) throw new Error(`atlas.json load failed (${res.status})`);
   state.data = await res.json();
+
+  if (els.organImage) {
+    els.organImage.src = getOrganImage();
+  }
 
   els.headerStats.textContent = t("headerStats")(state.data.stats);
 

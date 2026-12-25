@@ -130,6 +130,47 @@ def test_export_web_atlas_includes_complete_bilingual_english_fields(tmp_path: P
         assert rx.get("name_en"), f"{rx['code']} missing name_en"
         assert rx.get("description_en"), f"{rx['code']} missing description_en"
         assert rx.get("protocol_en"), f"{rx['code']} missing protocol_en"
+        assert rx.get("sex_focus") in ("all", "male", "female")
         for rp in rx["points"]:
             assert rp.get("name_en") and rp.get("role_en")
+
+
+def test_export_web_atlas_includes_sex_specific_formulas_guidance_and_assets(tmp_path: Path) -> None:
+    db_path = tmp_path / "acupuncture.db"
+    out_path = tmp_path / "atlas.json"
+    build_database(data_dir=DATA_DIR, db_path=db_path)
+    export_web_atlas(
+        db_path=db_path,
+        out_path=out_path,
+        calibration_path=ROOT / "docs" / "data" / "view_calibration.json",
+    )
+    payload = json.loads(out_path.read_text(encoding="utf-8"))
+
+    # 1. Female anatomical plate assets exist for body_front, body_back, and organ_view
+    views_by_code = {v["code"]: v for v in payload["views"]}
+    for vcode in ("body_front", "body_back"):
+        fem_rel = views_by_code[vcode].get("image_female")
+        assert fem_rel, f"{vcode} missing image_female"
+        assert (ROOT / "docs" / fem_rel).exists(), f"Missing asset: {fem_rel}"
+    organ_fem = payload["organ_view"].get("image_female")
+    assert organ_fem and (ROOT / "docs" / organ_fem).exists()
+
+    # 2. Official KHT Male & Female basic formulas with sex_focus
+    rx_by_code = {r["code"]: r for r in payload["prescriptions"]}
+    assert "RX-KHT-BASIC-MALE" in rx_by_code
+    assert "RX-KHT-BASIC-FEMALE" in rx_by_code
+    male_rx = rx_by_code["RX-KHT-BASIC-MALE"]
+    fem_rx = rx_by_code["RX-KHT-BASIC-FEMALE"]
+    assert male_rx["sex_focus"] == "male"
+    assert fem_rx["sex_focus"] == "female"
+    assert [p["code"] for p in male_rx["points"]] == ["KHT-A1", "KHT-A3", "KHT-A8", "KHT-A12", "KHT-A16"]
+    assert [p["code"] for p in fem_rx["points"]] == ["KHT-A1", "KHT-A5", "KHT-A6", "KHT-A8", "KHT-A12", "KHT-A16"]
+
+    # 3. Sex-specific clinical/anatomical guidance exported on key points
+    for code in ("KHT-A1", "KHT-A3", "KHT-A5", "KHT-A6", "CV17", "ST17", "ST18"):
+        sg = payload["points"][code].get("sex_guidance")
+        assert sg, f"{code} missing sex_guidance"
+        for field in ("male_ko", "male_en", "female_ko", "female_en"):
+            assert sg.get(field), f"{code} sex_guidance missing {field}"
+
 

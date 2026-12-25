@@ -98,6 +98,65 @@ STIMULATION_EN_BY_TRADITION: dict[str, str] = {
     "auricular": "Gently press with a cotton swab, fingertip, or ear seed patch for 30–60 seconds; rotate or remove patches within 3–4 days.",
 }
 
+# Sex-specific anatomical & KHT clinical guidance (location coordinates are identical by proportional measure)
+SEX_GUIDANCE_BY_POINT: dict[str, dict[str, str]] = {
+    "KHT-A1": {
+        "male_ko": "남성: 회음·전립선·요도 하단 상응점. 남성 제1기본방(A1·A3·A8·A12·A16) 기점이며 한 손 우선 시 왼손(양손 병행 권장).",
+        "male_en": "Male: Corresponds to perineum, prostate, and urethra. Starting point of KHT Male Basic Formula (A1·A3·A8·A12·A16); left hand primary if unilateral (bilateral recommended).",
+        "female_ko": "여성: 회음·외음부·하초 상응점. 여성 제1기본방(A1·A5·A6·A8·A12·A16) 기점이며 한 손 우선 시 오른손(양손 병행 권장, 임신 중 강자극 금기).",
+        "female_en": "Female: Corresponds to perineum and pelvic floor. Starting point of KHT Female Basic Formula (A1·A5·A6·A8·A12·A16); right hand primary if unilateral (avoid strong stimulation in pregnancy).",
+    },
+    "KHT-A3": {
+        "male_ko": "남성 핵심: 방광·전립선·배뇨 조절을 위한 남성 제1기본방(A1·A3·A8·A12·A16) 핵심 혈자리.",
+        "male_en": "Male Key Point: Core point in KHT Male Basic Formula (A1·A3·A8·A12·A16) for bladder, prostate, and urinary support.",
+        "female_ko": "여성: 방광 기모혈(배뇨 조절). 여성 제1기본방에서는 A3 대신 자궁 상응점인 A5·A6을 주로 사용합니다.",
+        "female_en": "Female: Bladder Alarm-Mu point for urinary comfort. KHT Female Basic Formula emphasizes A5 and A6 (uterus) instead of A3.",
+    },
+    "KHT-A4": {
+        "male_ko": "남성: 단전(관원)·소장 기모혈 — 하복부 원기 보강 및 정력·배변 순환 보조.",
+        "male_en": "Male: Lower Dantian / Small Intestine Alarm-Mu for lower abdominal vitality and bowel balance.",
+        "female_ko": "여성 핵심: 자궁·하복부 중심 상응점. A4에서 좌우 양옆 4~5mm 지점이 양측 난소 상응 부위에 해당합니다 (임신 중 강자극 금기).",
+        "female_en": "Female Key Point: Central uterus correspondence; 4–5 mm lateral on both sides of A4 corresponds to the ovaries (contraindicated for strong stimulation during pregnancy).",
+    },
+    "KHT-A5": {
+        "male_ko": "남성: 삼초 기모혈(석문) — 하복부 수분 대사 및 부종 조절 보조.",
+        "male_en": "Male: Triple Energizer Alarm-Mu for lower abdominal fluid metabolism.",
+        "female_ko": "여성 핵심: 여성 제1기본방(A1·A5·A6·A8·A12·A16)의 핵심 자궁·하복부 보온 혈자리 (임신 중 강자극 금기).",
+        "female_en": "Female Key Point: Core point in KHT Female Basic Formula (A1·A5·A6·A8·A12·A16) for uterine warmth and pelvic circulation (avoid during pregnancy).",
+    },
+    "KHT-A6": {
+        "male_ko": "남성: 기해·부신 상응점 — 원기 회복 및 하복부 냉증 완화.",
+        "male_en": "Male: Qihai / adrenal correspondence for vitality and abdominal warmth.",
+        "female_ko": "여성 핵심: 여성 제1기본방(A1·A5·A6·A8·A12·A16)의 핵심 자궁·하복부 순환 및 생리통 완화 혈자리 (임신 중 강자극 금기).",
+        "female_en": "Female Key Point: Core point in KHT Female Basic Formula (A1·A5·A6·A8·A12·A16) for pelvic warmth and menstrual comfort (avoid during pregnancy).",
+    },
+    "CV17": {
+        "male_ko": "남성 취혈 기준: 양쪽 유두를 연결한 선과 앞정중선(흉골)이 만나는 제4늑간 높이.",
+        "male_en": "Male Landmark: Midpoint between the nipples on the anterior midline (level with the 4th intercostal space).",
+        "female_ko": "여성 취혈 기준: 유두 위치 변동이 크므로 흉골의 제4늑간(갈비뼈 4~5번 사이) 수평선과 앞정중선 교차점으로 정확히 취혈합니다.",
+        "female_en": "Female Landmark: Locate strictly by skeletal anatomy at the 4th intercostal space on the anterior midline rather than nipple height.",
+    },
+    "ST17": {
+        "male_ko": "남성: 제4늑간 유두 중앙(취혈 기준점, 침·뜸 금기).",
+        "male_en": "Male: Center of the nipple at the 4th intercostal space (anatomical landmark only; contraindicated for needling/moxa).",
+        "female_ko": "여성: 유방 중심부 기준점 — 흉부 취혈 시 골격(제4늑간)을 기준으로 삼으며 직접 침·강압 금지.",
+        "female_en": "Female: Anatomical reference point only — use the 4th intercostal rib landmark and avoid direct needling or forceful pressure.",
+    },
+    "ST18": {
+        "male_ko": "남성: 유두 바로 아래 제5늑간 부위.",
+        "male_en": "Male: Directly below the nipple in the 5th intercostal space.",
+        "female_ko": "여성: 유방 하연(밑주름) 제5늑간 부위 — 수유·유선 순환 보조 시 부드럽게 지압하며 깊은 자침 금지(기흉 주의).",
+        "female_en": "Female: At the inframammary crease in the 5th intercostal space — use gentle superficial touch only (avoid deep needling due to pneumothorax risk).",
+    },
+}
+
+RX_SEX_FOCUS: dict[str, str] = {
+    "RX-KHT-BASIC-MALE": "male",
+    "RX-KHT-BASIC-FEMALE": "female",
+    "RX-KHT-MENSTRUAL": "female",
+    "RX-TCM-MENSTRUAL": "female",
+}
+
 # Anatomical target organs & body systems plotted on the translucent 오장육부 body_organs map
 EFFECT_ORGANS: list[dict[str, Any]] = [
     {
@@ -765,6 +824,61 @@ def _apply_calibration(
     return round(max(0.02, min(0.98, nx)), 4), round(max(0.02, min(0.98, ny)), 4)
 
 
+ARM_MERIDIANS = {"LU", "LI", "PC", "HT", "SI", "TE"}
+FEMALE_ORGAN_OFFSETS: dict[str, tuple[float, float]] = {
+    "neck_shoulder": (0.352, 0.212),
+    "arms_hands": (0.232, 0.508),
+    "whole_body_immune": (0.652, 0.256),
+}
+
+
+def _compute_female_coord(
+    view_code: str,
+    meridian_code: str,
+    x: float,
+    y: float,
+    img: Any | None = None,
+) -> tuple[float, float]:
+    """Map calibrated male body coordinates onto the narrower-shoulder female anatomical plate."""
+    fx, fy = x, y
+    if view_code == "body_front":
+        if meridian_code in ARM_MERIDIANS and y >= 0.20 and x < 0.38:
+            fx = 0.50 - (0.50 - x) * 0.76
+            fy = y + 0.015 * max(0.0, (y - 0.22) / 0.30)
+        elif 0.16 <= y <= 0.22 and x < 0.45:
+            fx = 0.50 - (0.50 - x) * 0.65
+    elif view_code == "body_back":
+        if meridian_code in ARM_MERIDIANS and y >= 0.20 and x < 0.38:
+            fx = 0.50 - (0.50 - x) * 0.78
+            fy = y + 0.012 * max(0.0, (y - 0.22) / 0.30)
+        elif 0.16 <= y <= 0.22 and x < 0.45:
+            fx = 0.50 - (0.50 - x) * 0.68
+
+    if img is not None:
+        w, h = img.size
+
+        def is_bg(nx: float, ny: float) -> bool:
+            px = min(w - 1, max(0, int(nx * w)))
+            py = min(h - 1, max(0, int(ny * h)))
+            r, _g, b = img.getpixel((px, py))
+            return r < 32 and (b - r) >= 8
+
+        if is_bg(fx, fy):
+            step = 0.004
+            for k in range(1, 20):
+                moved = False
+                for dx in (k * step, -k * step):
+                    cand_x = fx + dx if fx < 0.50 else fx - dx
+                    if 0.05 <= cand_x <= 0.95 and not is_bg(cand_x, fy):
+                        fx = cand_x
+                        moved = True
+                        break
+                if moved:
+                    break
+
+    return round(max(0.02, min(0.98, fx)), 4), round(max(0.02, min(0.98, fy)), 4)
+
+
 def export_web_atlas(
     db_path: Path | str,
     out_path: Path | str,
@@ -776,8 +890,20 @@ def export_web_atlas(
     db = AcupunctureDB(db_path)
 
     calibrations: dict[str, Any] = {}
+    female_images: dict[str, Any] = {}
     if calibration_path and Path(calibration_path).exists():
-        calibrations = json.loads(Path(calibration_path).read_text(encoding="utf-8"))
+        cal_path = Path(calibration_path)
+        calibrations = json.loads(cal_path.read_text(encoding="utf-8"))
+        docs_root = cal_path.parent.parent
+        try:
+            from PIL import Image
+
+            for vcode in ("body_front", "body_back"):
+                fem_rel = calibrations.get(vcode, {}).get("image_female")
+                if fem_rel and (docs_root / fem_rel).exists():
+                    female_images[vcode] = Image.open(docs_root / fem_rel).convert("RGB")
+        except ImportError:
+            pass
 
     stats = db.get_summary_stats()
 
@@ -799,6 +925,8 @@ def export_web_atlas(
             v["landmarks"] = json.loads(v.pop("landmarks_json") or "{}")
             cal = calibrations.get(v["code"], {})
             v["image"] = cal.get("image", f"assets/{v['code']}.jpg")
+            if "image_female" in cal:
+                v["image_female"] = cal["image_female"]
             if "aspect_ratio" in cal:
                 v["aspect_ratio"] = cal["aspect_ratio"]
             views.append(v)
@@ -813,7 +941,8 @@ def export_web_atlas(
         detail.pop("id", None)
         # Apply per-view coordinate calibration if present
         for coord in detail["coordinates"]:
-            cal = calibrations.get(coord["view_code"])
+            vcode = coord["view_code"]
+            cal = calibrations.get(vcode)
             if cal:
                 coord["x"], coord["y"] = _apply_calibration(coord["x"], coord["y"], cal)
                 if coord.get("zone_polygon"):
@@ -821,6 +950,17 @@ def export_web_atlas(
                         list(_apply_calibration(vx, vy, cal))
                         for vx, vy in coord["zone_polygon"]
                     ]
+                if vcode in ("body_front", "body_back") and cal.get("image_female"):
+                    fx, fy = _compute_female_coord(
+                        vcode,
+                        detail.get("meridian_code", ""),
+                        coord["x"],
+                        coord["y"],
+                        female_images.get(vcode),
+                    )
+                    if fx != coord["x"] or fy != coord["y"]:
+                        coord["x_female"] = fx
+                        coord["y_female"] = fy
         detail["safety"] = build_safety_profile(
             code=detail["code"],
             tradition_code=detail["tradition_code"],
@@ -829,17 +969,23 @@ def export_web_atlas(
         )
         detail["target_organs"] = compute_target_organs(detail)
         _enrich_point_english(detail)
+        if code in SEX_GUIDANCE_BY_POINT:
+            detail["sex_guidance"] = SEX_GUIDANCE_BY_POINT[code]
         points_map[code] = detail
 
     prescriptions = db.list_prescriptions()
     for rx in prescriptions:
         _enrich_prescription_english(rx, symptoms_by_code)
+        rx["sex_focus"] = RX_SEX_FOCUS.get(rx["code"], "all")
 
     organ_cal = calibrations.get("body_organs", {})
     effect_organs = []
     for o in EFFECT_ORGANS:
         ox, oy = _apply_calibration(o["x"], o["y"], organ_cal)
-        effect_organs.append({**o, "x": ox, "y": oy})
+        item = {**o, "x": ox, "y": oy}
+        if o["code"] in FEMALE_ORGAN_OFFSETS:
+            item["x_female"], item["y_female"] = FEMALE_ORGAN_OFFSETS[o["code"]]
+        effect_organs.append(item)
 
     payload = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
@@ -848,6 +994,7 @@ def export_web_atlas(
         "views": views,
         "organ_view": {
             "image": organ_cal.get("image", "assets/body_organs.jpg"),
+            "image_female": organ_cal.get("image_female", "assets/body_organs_female.jpg"),
             "aspect_ratio": organ_cal.get("aspect_ratio", 0.558),
         },
         "effect_organs": effect_organs,
