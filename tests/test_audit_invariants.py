@@ -216,6 +216,24 @@ def test_search_console_and_seo_assets_valid() -> None:
     tree = ET.fromstring(sitemap_text)
     locs = [el.text for el in tree.iter() if el.tag.endswith("loc")]
     assert "https://eljja.github.io/acupuncture/" in locs
-    assert "https://eljja.github.io/acupuncture/?lang=ko" in locs
+    assert "https://eljja.github.io/acupuncture/ko/" in locs
+    assert len(locs) >= 880, f"Expected >= 880 crawlable URLs in sitemap, got {len(locs)}"
+
+    ko_html = (docs_dir / "ko" / "index.html").read_text(encoding="utf-8")
+    assert '<html lang="ko">' in ko_html
+    assert 'href="https://eljja.github.io/acupuncture/ko/"' in ko_html
+
+    for rel in (
+        "symptoms/index.html",
+        "symptoms/headache.html",
+        "symptoms/indigestion.html",
+        "points/index.html",
+        "points/LI4.html",
+        "points/KHT-A12.html",
+        "points/EAR-SHENMEN.html",
+        "points/FR-SOLAR-PLEXUS.html",
+    ):
+        p = docs_dir / rel
+        assert p.exists() and p.stat().st_size > 1500, f"Missing or thin SEO page: {rel}"
 
 
